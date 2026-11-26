@@ -1,0 +1,221 @@
+{
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Pourquoi « Nabati Fdar » existe",
+    "lead": "Beaucoup d'informations sur les plantes sont écrites dans une langue compliquée, ou traduites mot à mot de sites étrangers, et semblent loin du quotidien d'une maison et d'un jardin marocains. Ici, on essaie d'écrire simplement, en répondant aux vraies questions : d'une plante de salon à une tomate sur un balcon et un arbre au jardin.",
+    "blocks": [
+      { "type": "h2", "text": "Ce que tu trouves ici" },
+      {
+        "type": "ul",
+        "items": [
+          "Cinq sections : plantes d'intérieur, légumes, fruits, aromatiques et arbres.",
+          "Une fiche par plante : lumière, arrosage, sol, difficulté, et problèmes courants avec des premières solutions.",
+          "Pour les légumes et les fruits : saison de plantation, méthode, récolte et espacement.",
+          "Des articles qui expliquent les règles générales : arrosage, lumière et lecture des symptômes des feuilles.",
+          "Recherche, sections et filtres pour trouver vite les plantes adaptées à ton espace.",
+          "Diagnostic par photo : tu photographies ta plante et l'IA donne les problèmes probables et des conseils.",
+          "Quatre langues : darija, arabe, français et anglais.",
+          "Des informations sur les animaux, avec une mention claire quand nous n'avons pas de confirmation."
+        ]
+      },
+      { "type": "h2", "text": "Comment nous écrivons" },
+      {
+        "type": "ul",
+        "items": [
+          "On part des questions pratiques : que fait quelqu'un qui voit une feuille jaune ? De quoi a-t-il besoin pour ne pas perdre sa plante ?",
+          "On s'appuie sur des connaissances horticoles générales et sur l'expérience de l'entretien des plantes dans les maisons marocaines. On ne copie ni ne traduit mot à mot des articles.",
+          "Quand il n'y a pas de confirmation, on le dit clairement. Par exemple, on ne décrit pas une plante comme sûre pour les animaux sans source fiable.",
+          "Les informations évoluent. Si tu trouves une erreur ou une information datée, écris-nous et on corrigera."
+        ]
+      },
+      { "type": "h2", "text": "Ce qu'il n'y a pas ici" },
+      {
+        "type": "ul",
+        "items": [
+          "Nous ne proposons ni diagnostic ni traitement médical humain, ni conseil vétérinaire.",
+          "Nous n'affirmons pas que toutes les plantes sont sûres pour les animaux, ni que chaque information convient à chaque maison.",
+          "Nous ne garantissons aucun résultat précis. Les plantes dépendent du climat, de la lumière, du sol et de l'attention.",
+          "Nous n'affirmons pas que le site est validé par un organisme officiel. C'est une ressource éducative indépendante."
+        ]
+      },
+      { "type": "h2", "text": "Les images" },
+      {
+        "type": "p",
+        "text": "Les illustrations du site sont des SVG originaux et simplifiés, créés pour ce projet, sans images soumises à des droits d'auteur. Tu peux remplacer n'importe quelle illustration par ta propre photo plus tard ; le chemin du fichier est indiqué sur chaque fiche."
+      },
+      { "type": "h2", "text": "La publicité" },
+      {
+        "type": "p",
+        "text": "Le site contient des emplacements publicitaires réservés, mais aucune publicité réelle pour l'instant. Si un compte publicitaire est relié plus tard, nous ajouterons les informations sur la publicité et les cookies dans la politique de confidentialité. Aucune acceptation de compte publicitaire n'est garantie."
+      },
+      { "type": "h2", "text": "Qui gère le site" },
+      {
+        "type": "p",
+        "text": "Le site est développé par une petite équipe qui s'intéresse aux plantes et à la technique. Pas de faux noms ni de faux diplômes : nous préférons un contenu utile plutôt qu'une belle image."
+      },
+      {
+        "type": "tip",
+        "label": "Une suggestion ?",
+        "html": "Si tu penses qu'une plante devrait être ajoutée, qu'une information doit être corrigée, ou si tu as une question sur ta plante, <a href=\"/contact\">écris-nous depuis la page contact</a>, ou écris directement à <a href=\"mailto:{{email}}\" dir=\"ltr\">{{email}}</a>. Nous lisons tout, même si nous ne répondons pas toujours vite."
+      }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Mentions légales",
+    "title": "Politique de confidentialité",
+    "updated": "Dernière mise à jour : 17 novembre 2026",
+    "lead": "Cette page explique quelles informations nous traitons sur « Nabati Fdar », pourquoi, et comment nous contacter à ce sujet. Nous essayons de collecter le minimum.",
+    "blocks": [
+      { "type": "h2", "text": "Ce que nous traitons" },
+      {
+        "type": "p",
+        "text": "Le site ne demande pas de créer un compte. Les seules informations collectées directement sont celles que tu écris dans le formulaire de contact :"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Le nom que tu choisis de nous donner.",
+          "L'adresse e-mail que tu saisis.",
+          "Le texte du message.",
+          "La date et l'heure d'envoi du message."
+        ]
+      },
+      { "type": "h2", "text": "Pourquoi nous les utilisons" },
+      {
+        "type": "ul",
+        "items": [
+          "Pour lire le message et te répondre si nécessaire.",
+          "Pour utiliser les suggestions et remarques afin d'améliorer le contenu.",
+          "Nous ne vendons pas ces informations et ne les partageons pas avec des tiers commerciaux."
+        ]
+      },
+      { "type": "h2", "text": "Où sont stockées les informations" },
+      {
+        "type": "p",
+        "text": "Dans cette version, les messages sont enregistrés dans le fichier data/messages.json sur le serveur qui héberge le site. L'accès à ce fichier est limité à la personne qui gère le site. Si l'e-mail est activé, le message est aussi envoyé à la boîte du site via SMTP. Aucune sécurité n'est absolue sur Internet, mais nous essayons de protéger ces informations et de ne pas les utiliser à d'autres fins."
+      },
+      {
+        "type": "p",
+        "text": "Si le site est hébergé chez un service externe, ce service peut enregistrer des informations techniques courantes (adresse IP, type de navigateur) dans ses journaux, selon sa propre politique de confidentialité."
+      },
+      { "type": "h2", "text": "Analyse d'images par intelligence artificielle" },
+      {
+        "type": "p",
+        "text": "Sur la page de diagnostic, tu choisis une photo qui est envoyée au service Google Gemini pour analyse. La photo n'est pas stockée sur notre serveur, mais elle est transmise à un service externe soumis à sa propre politique de confidentialité. N'envoie pas de photos contenant des personnes, des documents ou des données personnelles."
+      },
+      { "type": "h2", "text": "Cookies et analyses" },
+      {
+        "type": "p",
+        "text": "Le site utilise un seul petit cookie pour mémoriser la langue choisie. Il n'utilise pas de cookies de suivi ni d'outils d'analyse comme Google Analytics. Les emplacements publicitaires visibles sont réservés, pas de vraies publicités, et ne chargent aucun code externe."
+      },
+      { "type": "h2", "text": "Publicité" },
+      {
+        "type": "p",
+        "text": "Le site contient des emplacements prévus pour la publicité. Dans son état actuel, il n'y a ni publicité ni code de suivi. Si un service publicitaire comme Google AdSense est activé plus tard, ce service et ses partenaires pourront utiliser des cookies ou des identifiants pour afficher des annonces adaptées. Cela peut nécessiter le consentement de l'utilisateur, et nous ajouterons les réglages nécessaires à ce moment-là. Aucune acceptation de compte publicitaire n'est garantie."
+      },
+      { "type": "h2", "text": "Liens externes" },
+      {
+        "type": "p",
+        "text": "Le site contient des liens vers d'autres sites. Ces sites ont leurs propres politiques de confidentialité ; nous ne sommes pas responsables de leur contenu ni de leurs pratiques."
+      },
+      { "type": "h2", "text": "Tes droits" },
+      {
+        "type": "html",
+        "html": "Tu peux nous demander quelles informations nous avons sur toi, ou demander leur suppression. Écris-nous depuis la <a href=\"/contact\">page contact</a> avec la même adresse e-mail, ou directement à <a href=\"mailto:{{email}}\" dir=\"ltr\">{{email}}</a> ; nous essaierons de répondre dans un délai raisonnable."
+      },
+      { "type": "h2", "text": "Enfants" },
+      {
+        "type": "p",
+        "text": "Le site est éducatif et général, et ne cible pas les enfants de moins de 13 ans. Si des informations concernant un enfant ont été enregistrées sans accord, contacte-nous pour les supprimer."
+      },
+      { "type": "h2", "text": "Modifications" },
+      {
+        "type": "p",
+        "text": "Si nous changeons la façon de collecter les informations, nous mettrons à jour cette page et sa date. Nous te conseillons d'y revenir de temps en temps."
+      },
+      { "type": "h2", "text": "Contact" },
+      {
+        "type": "html",
+        "html": "Pour toute question sur la confidentialité, écris-nous depuis la <a href=\"/contact\">page contact</a>, ou à <a href=\"mailto:{{email}}\" dir=\"ltr\">{{email}}</a>. Merci de ta confiance."
+      }
+    ]
+  },
+  "terms": {
+    "eyebrow": "Mentions légales",
+    "title": "Conditions d'utilisation",
+    "updated": "Dernière mise à jour : 17 novembre 2026",
+    "lead": "En utilisant « Nabati Fdar », tu acceptes ces conditions. Lis-les avant de te fier aux informations du site. Si tu n'es pas d'accord, n'utilise pas le site.",
+    "blocks": [
+      { "type": "h2", "text": "Nature du contenu" },
+      {
+        "type": "p",
+        "text": "Le site propose des informations éducatives générales sur l'entretien des plantes, des légumes, des fruits, des aromatiques et des arbres. Ce contenu n'est pas un conseil médical, vétérinaire ou nutritionnel, ni un diagnostic, ni un substitut à l'avis d'un professionnel qualifié. En cas de problème de santé, si un animal a mangé une plante, ou en cas de doute sur une maladie, consulte un professionnel."
+      },
+      { "type": "h2", "text": "Exactitude des informations" },
+      {
+        "type": "ul",
+        "items": [
+          "Nous essayons d'écrire des informations pratiques et exactes, sans garantir qu'elles soient complètes ni valables pour chaque situation.",
+          "Les plantes dépendent de la lumière, de la température, de l'humidité, du sol et du pot. Une même plante peut réagir différemment.",
+          "Les fréquences d'arrosage sont approximatives et doivent être ajustées selon la saison, le climat et le sol.",
+          "Nous n'affirmons pas qu'une plante est sûre pour les animaux sans source fiable.",
+          "Les informations sur l'alimentation et les usages des légumes et fruits sont générales et ne remplacent pas l'avis d'un médecin ou d'un nutritionniste."
+        ]
+      },
+      { "type": "h2", "text": "Analyse d'images par intelligence artificielle" },
+      {
+        "type": "p",
+        "text": "Le résultat de l'analyse photo est approximatif et peut être faux. Il ne constitue pas un diagnostic définitif et ne remplace pas un professionnel. Si un animal a mangé une plante, ou en cas de doute sur une maladie contagieuse, contacte rapidement un professionnel."
+      },
+      { "type": "h2", "text": "Publicité" },
+      {
+        "type": "p",
+        "text": "Le site contient des emplacements publicitaires réservés. Il n'y a aucune publicité réelle actuellement et aucune garantie d'acceptation d'un compte publicitaire. Si la publicité est activée plus tard, nous ne sommes pas responsables des produits ou services affichés, et nous ne soutenons pas leur contenu."
+      },
+      { "type": "h2", "text": "Ta responsabilité" },
+      {
+        "type": "p",
+        "text": "Tu es responsable des décisions que tu prends pour tes plantes. Utilise ces informations comme un guide, observe la plante et adapte selon la situation. Nous ne sommes pas responsables de la perte d'une plante ni d'un dommage lié à un mauvais usage des informations."
+      },
+      { "type": "h2", "text": "Usage acceptable" },
+      {
+        "type": "ul",
+        "items": [
+          "N'utilise pas le site pour envoyer des messages indésirables, du contenu illégal ou offensant.",
+          "N'essaie pas de pirater le serveur, ni de surcharger le site au point de nuire au service.",
+          "Ne republie pas tout le contenu du site comme s'il était le tien."
+        ]
+      },
+      { "type": "h2", "text": "Propriété intellectuelle" },
+      {
+        "type": "p",
+        "text": "Les textes et illustrations SVG du site ont été créés pour ce projet et sont protégés par le droit d'auteur. Tu peux citer un court extrait avec la source et le lien de la page. Tu ne peux pas republier tout le contenu ni le vendre sans autorisation écrite. Les noms scientifiques et les informations horticoles générales ne sont pas une propriété privée."
+      },
+      { "type": "h2", "text": "Liens externes" },
+      {
+        "type": "p",
+        "text": "Le site contient des liens vers d'autres sites. Nous ne les contrôlons pas et ne sommes pas responsables de leur contenu ni de leurs changements."
+      },
+      { "type": "h2", "text": "Limitation de responsabilité" },
+      {
+        "type": "p",
+        "text": "Le site est fourni « en l'état ». Dans les limites permises par la loi applicable, nous ne sommes pas responsables des dommages directs ou indirects liés à l'utilisation du site ou à l'impossibilité de l'utiliser."
+      },
+      { "type": "h2", "text": "Modifications" },
+      {
+        "type": "p",
+        "text": "Nous pouvons modifier ces conditions de temps en temps. Les changements s'appliquent dès leur publication sur cette page. Continuer à utiliser le site après un changement signifie que tu acceptes les nouvelles conditions."
+      },
+      { "type": "h2", "text": "Droit applicable" },
+      {
+        "type": "p",
+        "text": "Ces conditions sont soumises au droit en vigueur au Royaume du Maroc. Tout litige sera d'abord traité à l'amiable avant tout recours légal."
+      },
+      { "type": "h2", "text": "Contact" },
+      {
+        "type": "html",
+        "html": "Pour toute question sur ces conditions, écris-nous depuis la <a href=\"/contact\">page contact</a>, ou à <a href=\"mailto:{{email}}\" dir=\"ltr\">{{email}}</a>. Lis aussi la <a href=\"/privacy\">politique de confidentialité</a>."
+      }
+    ]
+  }
+}

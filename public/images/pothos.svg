@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">البوتس — أوراق قلبية متدلية من أصيص معلق</title>
+  <rect width="480" height="360" fill="#f4f9f5"/>
+  <circle cx="240" cy="168" r="128" fill="#e7f2ea"/>
+
+  <defs>
+    <path id="heartLeaf" d="M0 0C-14-13-26 2-1 24C22 2 12-13 0 0Z"/>
+  </defs>
+
+  <!-- الحبال -->
+  <g fill="none" stroke="#b99b74" stroke-width="2.5" stroke-linecap="round">
+    <path d="M205 0v142"/>
+    <path d="M275 0v142"/>
+  </g>
+
+  <!-- الأصيص المعلق -->
+  <rect x="194" y="140" width="92" height="16" rx="7" fill="#e7ddc9" stroke="#d3c4a8" stroke-width="1.5"/>
+  <path d="M200 156h80l-8 44a12 12 0 0 1-12 10h-40a12 12 0 0 1-12-10Z" fill="#f2ead9" stroke="#d3c4a8" stroke-width="1.5"/>
+  <path d="M206 160h12l-6 48h-5a8 8 0 0 1-8-7Z" fill="#ffffff" opacity="0.55"/>
+
+  <!-- الأغصان المتدلية -->
+  <g fill="none" stroke="#3c8a5a" stroke-width="2.5" stroke-linecap="round">
+    <path d="M208 205c-12 34-8 74-20 118"/>
+    <path d="M240 208c0 42-8 80 4 120"/>
+    <path d="M272 205c16 34 12 76 26 112"/>
+  </g>
+
+  <!-- الأوراق -->
+  <g>
+    <use href="#heartLeaf" transform="translate(199 224) rotate(-18) scale(1.05)" fill="#2f6b46"/>
+    <use href="#heartLeaf" transform="translate(192 254) rotate(14) scale(0.9)" fill="#4c9a6c"/>
+    <use href="#heartLeaf" transform="translate(190 284) rotate(-10) scale(1.1)" fill="#3c8a5a"/>
+    <use href="#heartLeaf" transform="translate(186 310) rotate(18) scale(0.85)" fill="#2f6b46"/>
+
+    <use href="#heartLeaf" transform="translate(245 234) rotate(12) scale(1.1)" fill="#4c9a6c"/>
+    <use href="#heartLeaf" transform="translate(233 264) rotate(-16) scale(0.95)" fill="#2f6b46"/>
+    <use href="#heartLeaf" transform="translate(242 292) rotate(10) scale(1.05)" fill="#57a876"/>
+    <use href="#heartLeaf" transform="translate(244 318) rotate(-10) scale(0.85)" fill="#3c8a5a"/>
+
+    <use href="#heartLeaf" transform="translate(285 222) rotate(20) scale(0.95)" fill="#3c8a5a"/>
+    <use href="#heartLeaf" transform="translate(293 252) rotate(-14) scale(1.05)" fill="#2f6b46"/>
+    <use href="#heartLeaf" transform="translate(296 282) rotate(12) scale(0.9)" fill="#4c9a6c"/>
+    <use href="#heartLeaf" transform="translate(300 308) rotate(-18) scale(1.05)" fill="#2f6b46"/>
+  </g>
+
+  <!-- أوراق قريبة من الأصيص -->
+  <use href="#heartLeaf" transform="translate(212 190) rotate(-40) scale(0.8)" fill="#57a876"/>
+  <use href="#heartLeaf" transform="translate(268 190) rotate(40) scale(0.8)" fill="#4c9a6c"/>
+
+  <!-- عروق خفيفة -->
+  <g stroke="#b7d2bc" stroke-width="1.2" fill="none" opacity="0.5">
+    <path d="M199 228c-2 6-3 12-4 18"/>
+    <path d="M245 238c-2 7-3 14-4 21"/>
+    <path d="M292 256c-2 7-3 13-4 20"/>
+  </g>
+</svg>

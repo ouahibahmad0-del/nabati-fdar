@@ -1,0 +1,66 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+            <path d="M16 28V15" stroke="#e8f3ec" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M16 17C11 17 7 13 7 7c5.5 0 9 3.5 9 8.5Z" fill="#8fd3a8" />
+            <path d="M16 15c4.5 0 8-3.5 8-9-5 0-8 3.5-8 8.5Z" fill="#ffffff" />
+            <path d="M9 27h14" stroke="#e0b58a" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong><%= siteName %></strong>
+          <small><%= siteTagline %></small>
+        </span>
+      </a>
+      <p><%= t('footer.about') %></p>
+      <p class="footer-contact">
+        <%= t('footer.contactLine') %>
+        <a href="mailto:<%= contactEmail %>" dir="ltr"><%= contactEmail %></a>
+      </p>
+    </div>
+
+    <nav class="footer-col" aria-label="<%= t('footer.site') %>">
+      <h2><%= t('footer.site') %></h2>
+      <ul>
+        <li><a href="/plants"><%= t('plants.allTitle') %></a></li>
+        <% sections.forEach(function (section) { %>
+          <li><a href="/plants?section=<%= section.id %>"><%= section.label %></a></li>
+        <% }); %>
+        <li><a href="/articles"><%= t('nav.articles') %></a></li>
+        <li><a href="/scan"><%= t('nav.scan') %></a></li>
+        <li><a href="/about"><%= t('nav.about') %></a></li>
+        <li><a href="/contact"><%= t('nav.contact') %></a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer-col" aria-label="<%= t('footer.categories') %>">
+      <h2><%= t('footer.categories') %></h2>
+      <ul>
+        <% categories.forEach(function (category) { %>
+          <li><a href="/plants?tag=<%= category.id %>"><%= category.label %></a></li>
+        <% }); %>
+      </ul>
+    </nav>
+
+    <div class="footer-col">
+      <h2><%= t('footer.legal') %></h2>
+      <ul>
+        <li><a href="/privacy"><%= t('footer.privacy') %></a></li>
+        <li><a href="/terms"><%= t('footer.terms') %></a></li>
+      </ul>
+      <p class="footer-note"><%= t('footer.note') %></p>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p><%= t('footer.rights', { year: year, site: siteName }) %></p>
+    <p><%= t('footer.madeIn') %></p>
+  </div>
+</footer>
+
+<script src="/js/main.js" defer></script>
+</body>
+</html>

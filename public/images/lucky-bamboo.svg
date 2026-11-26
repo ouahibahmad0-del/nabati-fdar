@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">البامبو المحظوظ — سيقان خضراء في إناء زجاجي فيه ماء</title>
+  <rect width="480" height="360" fill="#f4f9f5"/>
+  <circle cx="240" cy="168" r="128" fill="#e7f2ea"/>
+  <ellipse cx="240" cy="336" rx="72" ry="8" fill="#d8e8dd"/>
+
+  <!-- السيقان -->
+  <g>
+    <rect x="212" y="98" width="13" height="238" rx="6" fill="#3c8a5a"/>
+    <rect x="214" y="98" width="4" height="238" rx="2" fill="#7cc094" opacity="0.55"/>
+    <g stroke="#2a6e4a" stroke-width="2">
+      <path d="M212 142h13"/>
+      <path d="M212 190h13"/>
+      <path d="M212 238h13"/>
+      <path d="M212 286h13"/>
+    </g>
+  </g>
+  <g>
+    <rect x="237" y="70" width="13" height="266" rx="6" fill="#2f6b46"/>
+    <rect x="239" y="70" width="4" height="266" rx="2" fill="#7cc094" opacity="0.5"/>
+    <g stroke="#255e3f" stroke-width="2">
+      <path d="M237 116h13"/>
+      <path d="M237 166h13"/>
+      <path d="M237 216h13"/>
+      <path d="M237 266h13"/>
+    </g>
+  </g>
+  <g>
+    <rect x="262" y="122" width="13" height="214" rx="6" fill="#4c9a6c"/>
+    <rect x="264" y="122" width="4" height="214" rx="2" fill="#8fd3a8" opacity="0.6"/>
+    <g stroke="#35794f" stroke-width="2">
+      <path d="M262 164h13"/>
+      <path d="M262 212h13"/>
+      <path d="M262 260h13"/>
+    </g>
+  </g>
+
+  <!-- الأوراق -->
+  <g fill="#3c8a5a">
+    <ellipse cx="202" cy="94" rx="17" ry="5.5" transform="rotate(-26 202 94)"/>
+    <ellipse cx="228" cy="84" rx="16" ry="5.5" transform="rotate(22 228 84)"/>
+    <ellipse cx="252" cy="108" rx="14" ry="5" transform="rotate(-18 252 108)"/>
+  </g>
+  <g fill="#57a876">
+    <ellipse cx="226" cy="68" rx="16" ry="5" transform="rotate(-28 226 68)"/>
+    <ellipse cx="255" cy="60" rx="15" ry="5" transform="rotate(24 255 60)"/>
+    <ellipse cx="248" cy="88" rx="13" ry="4.5" transform="rotate(-10 248 88)"/>
+  </g>
+  <g fill="#4c9a6c">
+    <ellipse cx="250" cy="118" rx="15" ry="5" transform="rotate(-26 250 118)"/>
+    <ellipse cx="281" cy="110" rx="15" ry="5" transform="rotate(26 281 110)"/>
+    <ellipse cx="276" cy="138" rx="12" ry="4.5" transform="rotate(12 276 138)"/>
+  </g>
+
+  <!-- إناء زجاجي -->
+  <g>
+    <rect x="188" y="258" width="104" height="74" rx="14" fill="#ffffff" opacity="0.28"/>
+    <rect x="193" y="286" width="94" height="41" rx="10" fill="#9fd0dd" opacity="0.5"/>
+    <rect x="188" y="258" width="104" height="74" rx="14" fill="none" stroke="#a9c9d2" stroke-width="2"/>
+    <path d="M188 280h104" stroke="#a9c9d2" stroke-width="1.5" opacity="0.8"/>
+    <path d="M198 264h9v60h-9Z" fill="#ffffff" opacity="0.5"/>
+    <g fill="#b8a98d">
+      <circle cx="211" cy="325" r="5"/>
+      <circle cx="224" cy="328" r="4"/>
+      <circle cx="237" cy="324" r="5"/>
+      <circle cx="251" cy="328" r="4"/>
+      <circle cx="265" cy="324" r="5"/>
+      <circle cx="278" cy="327" r="4"/>
+    </g>
+    <ellipse cx="240" cy="258" rx="52" ry="6" fill="#b9d0d8" opacity="0.45"/>
+  </g>
+</svg>

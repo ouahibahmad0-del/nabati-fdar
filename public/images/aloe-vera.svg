@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">الألوة فيرا — أوراق سميكة خضراء في أصيص فخاري</title>
+  <rect width="480" height="360" fill="#f4f9f5"/>
+  <circle cx="240" cy="168" r="128" fill="#e7f2ea"/>
+  <ellipse cx="240" cy="334" rx="86" ry="9" fill="#d8e8dd"/>
+
+  <defs>
+    <path id="aloeLeaf" d="M240 252C231 216 217 172 209 126c19 45 35 90 40 126Z"/>
+    <path id="aloeLeafSmall" d="M240 252c-7-28-14-58-18-88 10 29 21 60 25 88Z"/>
+  </defs>
+
+  <!-- أوراق خارجية -->
+  <g>
+    <g transform="rotate(-64 240 252)"><use href="#aloeLeaf" fill="#2f6b46"/><path d="M240 252c-8-38-21-82-29-123" stroke="#7cc094" stroke-width="1.5" fill="none" opacity="0.45"/></g>
+    <g transform="rotate(-46 240 252)"><use href="#aloeLeaf" fill="#3c8a5a"/><path d="M240 252c-8-38-21-82-29-123" stroke="#7cc094" stroke-width="1.5" fill="none" opacity="0.45"/></g>
+    <g transform="rotate(-28 240 252)"><use href="#aloeLeaf" fill="#4c9a6c"/><path d="M240 252c-8-38-21-82-29-123" stroke="#7cc094" stroke-width="1.5" fill="none" opacity="0.45"/></g>
+    <g transform="rotate(-10 240 252)"><use href="#aloeLeaf" fill="#2f6b46"/><path d="M240 252c-8-38-21-82-29-123" stroke="#7cc094" stroke-width="1.5" fill="none" opacity="0.45"/></g>
+    <g transform="rotate(10 240 252)"><use href="#aloeLeaf" fill="#3c8a5a"/><path d="M240 252c-8-38-21-82-29-123" stroke="#7cc094" stroke-width="1.5" fill="none" opacity="0.45"/></g>
+    <g transform="rotate(28 240 252)"><use href="#aloeLeaf" fill="#4c9a6c"/><path d="M240 252c-8-38-21-82-29-123" stroke="#7cc094" stroke-width="1.5" fill="none" opacity="0.45"/></g>
+    <g transform="rotate(46 240 252)"><use href="#aloeLeaf" fill="#3c8a5a"/><path d="M240 252c-8-38-21-82-29-123" stroke="#7cc094" stroke-width="1.5" fill="none" opacity="0.45"/></g>
+    <g transform="rotate(64 240 252)"><use href="#aloeLeaf" fill="#2f6b46"/><path d="M240 252c-8-38-21-82-29-123" stroke="#7cc094" stroke-width="1.5" fill="none" opacity="0.45"/></g>
+  </g>
+
+  <!-- أوراق داخلية قصيرة -->
+  <g>
+    <g transform="rotate(-30 240 252)"><use href="#aloeLeafSmall" fill="#57a876"/></g>
+    <g transform="rotate(-12 240 252)"><use href="#aloeLeafSmall" fill="#4c9a6c"/></g>
+    <g transform="rotate(12 240 252)"><use href="#aloeLeafSmall" fill="#57a876"/></g>
+    <g transform="rotate(32 240 252)"><use href="#aloeLeafSmall" fill="#3c8a5a"/></g>
+  </g>
+
+  <!-- الأصيص -->
+  <ellipse cx="240" cy="250" rx="66" ry="9" fill="#8c6444"/>
+  <rect x="170" y="240" width="140" height="24" rx="8" fill="#c98a55"/>
+  <path d="M178 264h124l-12 50a10 10 0 0 1-10 8h-80a10 10 0 0 1-10-8Z" fill="#d9a06c"/>
+  <path d="M188 264h16l-6 58h-7a10 10 0 0 1-10-8Z" fill="#e3b183" opacity="0.6"/>
+  <rect x="196" y="282" width="88" height="3" rx="1.5" fill="#bc7c47" opacity="0.45"/>
+</svg>

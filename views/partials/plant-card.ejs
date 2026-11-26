@@ -1,0 +1,41 @@
+<%
+  const difficultyClass = plant.difficulty === 1 ? 'easy' : (plant.difficulty === 2 ? 'medium' : 'hard');
+%>
+<article class="plant-card">
+  <a class="plant-card-media" href="/plants/<%= plant.id %>" tabindex="-1" aria-hidden="true">
+    <img src="<%= plant.image %>" alt="" loading="lazy" width="480" height="360" />
+  </a>
+
+  <div class="plant-card-body">
+    <p class="plant-card-kicker">
+      <span class="plant-card-section"><%= sectionLabel(plant.section) %></span>
+      <span><%= plant.type %></span>
+    </p>
+    <h3 class="plant-card-title">
+      <a href="/plants/<%= plant.id %>"><%= plant.name %></a>
+    </h3>
+    <p class="scientific latin" dir="ltr"><%= plant.scientificName %></p>
+
+    <p class="plant-card-desc"><%= plant.shortDescription %></p>
+
+    <ul class="plant-facts" aria-label="<%= t('plant.quickCare') %>">
+      <li>
+        <span class="fact-icon" aria-hidden="true">💧</span>
+        <span><%= plant.watering.short %></span>
+      </li>
+      <li>
+        <span class="fact-icon" aria-hidden="true">☀️</span>
+        <span><%= plant.light.short %></span>
+      </li>
+    </ul>
+
+    <div class="plant-card-foot">
+      <span class="badge badge--<%= difficultyClass %>">
+        <%= t('difficulty.badge', { level: difficultyLabel(plant.difficulty) }) %>
+      </span>
+      <a class="link-arrow" href="/plants/<%= plant.id %>">
+        <%= t('common.details') %> <span aria-hidden="true">←</span>
+      </a>
+    </div>
+  </div>
+</article>

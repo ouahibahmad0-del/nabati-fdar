@@ -1,0 +1,70 @@
+<form class="filters" action="/plants" method="get" role="search">
+  <div class="search-row">
+    <label class="visually-hidden" for="q"><%= t('filters.label') %></label>
+    <div class="search-field">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input
+        id="q"
+        name="q"
+        type="search"
+        value="<%= q %>"
+        placeholder="<%= t('filters.placeholder') %>"
+        maxlength="60"
+        autocomplete="off"
+      />
+    </div>
+    <% if (tag) { %>
+      <input type="hidden" name="tag" value="<%= tag %>" />
+    <% } %>
+    <% if (section) { %>
+      <input type="hidden" name="section" value="<%= section %>" />
+    <% } %>
+    <button class="btn btn--primary" type="submit"><%= t('filters.button') %></button>
+  </div>
+
+  <div class="filter-group">
+    <p class="filter-label"><%= t('filters.section') %></p>
+    <div class="chips" role="group" aria-label="<%= t('nav.sections') %>">
+      <a
+        class="chip <%= !section ? 'is-active' : '' %>"
+        href="/plants<% if (q || tag) { %>?<% if (q) { %>q=<%= encodeURIComponent(q) %><% } %><% if (q && tag) { %>&amp;<% } %><% if (tag) { %>tag=<%= tag %><% } %><% } %>"
+        <% if (!section) { %>aria-current="page"<% } %>
+      ><%= t('filters.all') %></a>
+
+      <% sections.forEach(function (item) { %>
+        <a
+          class="chip <%= section === item.id ? 'is-active' : '' %>"
+          href="/plants?section=<%= item.id %><% if (q) { %>&amp;q=<%= encodeURIComponent(q) %><% } %><% if (tag) { %>&amp;tag=<%= tag %><% } %>"
+          <% if (section === item.id) { %>aria-current="page"<% } %>
+        >
+          <span aria-hidden="true"><%= item.emoji %></span>
+          <%= item.label %>
+        </a>
+      <% }); %>
+    </div>
+  </div>
+
+  <div class="filter-group">
+    <p class="filter-label"><%= t('filters.need') %></p>
+    <div class="chips" role="group" aria-label="<%= t('footer.categories') %>">
+      <a
+        class="chip <%= !tag ? 'is-active' : '' %>"
+        href="/plants<% if (q || section) { %>?<% if (q) { %>q=<%= encodeURIComponent(q) %><% } %><% if (q && section) { %>&amp;<% } %><% if (section) { %>section=<%= section %><% } %><% } %>"
+        <% if (!tag) { %>aria-current="page"<% } %>
+      ><%= t('filters.all') %></a>
+
+      <% categories.forEach(function (category) { %>
+        <a
+          class="chip <%= tag === category.id ? 'is-active' : '' %>"
+          href="/plants?tag=<%= category.id %><% if (q) { %>&amp;q=<%= encodeURIComponent(q) %><% } %><% if (section) { %>&amp;section=<%= section %><% } %>"
+          <% if (tag === category.id) { %>aria-current="page"<% } %>
+        >
+          <span aria-hidden="true"><%= category.emoji %></span>
+          <%= category.label %>
+        </a>
+      <% }); %>
+    </div>
+  </div>
+
+  <p class="search-hint"><%= t('filters.hint') %></p>
+</form>

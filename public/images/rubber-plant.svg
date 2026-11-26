@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">الفيكس المطاطي — أوراق كبيرة لامعة خضراء غامقة</title>
+  <rect width="480" height="360" fill="#f4f9f5"/>
+  <circle cx="240" cy="168" r="128" fill="#e7f2ea"/>
+  <ellipse cx="240" cy="334" rx="78" ry="9" fill="#d8e8dd"/>
+
+  <defs>
+    <path id="rubberLeaf" d="M0 0C-26-6-42-30-36-54C-30-78-6-90 12-80C32-70 38-42 30-20C25-6 14 4 0 0Z"/>
+  </defs>
+
+  <!-- الساق -->
+  <path d="M242 262c-2-52-4-112-6-178" fill="none" stroke="#4a6b3f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M242 262c-2-52-4-112-6-178" fill="none" stroke="#6d8f5d" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- الأوراق -->
+  <g transform="translate(236 218) rotate(-38) scale(0.95)">
+    <use href="#rubberLeaf" fill="#245c40"/>
+    <path d="M0-4C-2-28-3-52-2-74" stroke="#7cc094" stroke-width="2" fill="none" opacity="0.5"/>
+    <ellipse cx="-13" cy="-52" rx="7" ry="16" transform="rotate(-18 -13 -52)" fill="#ffffff" opacity="0.13"/>
+  </g>
+  <g transform="translate(242 186) rotate(38) scale(0.9)">
+    <use href="#rubberLeaf" fill="#2f6b46"/>
+    <path d="M0-4C-2-28-3-52-2-74" stroke="#7cc094" stroke-width="2" fill="none" opacity="0.5"/>
+    <ellipse cx="-13" cy="-52" rx="7" ry="15" transform="rotate(-18 -13 -52)" fill="#ffffff" opacity="0.14"/>
+  </g>
+  <g transform="translate(236 156) rotate(-32) scale(0.84)">
+    <use href="#rubberLeaf" fill="#2f6b46"/>
+    <path d="M0-4C-2-28-3-52-2-74" stroke="#7cc094" stroke-width="2" fill="none" opacity="0.5"/>
+  </g>
+  <g transform="translate(242 128) rotate(32) scale(0.78)">
+    <use href="#rubberLeaf" fill="#245c40"/>
+    <path d="M0-4C-2-28-3-52-2-74" stroke="#7cc094" stroke-width="2" fill="none" opacity="0.5"/>
+    <ellipse cx="-12" cy="-50" rx="6" ry="14" transform="rotate(-18 -12 -50)" fill="#ffffff" opacity="0.14"/>
+  </g>
+  <g transform="translate(237 102) rotate(2) scale(0.72)">
+    <use href="#rubberLeaf" fill="#3c8a5a"/>
+    <path d="M0-4C-2-28-3-52-2-74" stroke="#a6d6b8" stroke-width="2" fill="none" opacity="0.55"/>
+  </g>
+
+  <!-- الأصيص -->
+  <ellipse cx="240" cy="260" rx="56" ry="7" fill="#9b8a6a"/>
+  <rect x="186" y="252" width="108" height="20" rx="8" fill="#eee9db" stroke="#d8d0bc" stroke-width="1.5"/>
+  <path d="M193 272h94l-9 44a9 9 0 0 1-9 7h-58a9 9 0 0 1-9-7Z" fill="#f6f2e7" stroke="#d8d0bc" stroke-width="1.5"/>
+  <rect x="209" y="288" width="62" height="4" rx="2" fill="#d8d0bc"/>
+</svg>

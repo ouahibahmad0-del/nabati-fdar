@@ -1,0 +1,68 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<main id="main">
+  <div class="container container--narrow">
+    <nav class="breadcrumb" aria-label="<%= t('articles.breadcrumb') %>">
+      <a href="/"><%= t('nav.home') %></a>
+      <span aria-hidden="true">/</span>
+      <a href="/articles"><%= t('articles.breadcrumb') %></a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page"><%= article.title %></span>
+    </nav>
+
+    <article class="article">
+      <header class="article-head">
+        <p class="eyebrow"><%= t('article.eyebrow') %></p>
+        <h1><%= article.title %></h1>
+        <p class="lead"><%= article.excerpt %></p>
+        <p class="article-meta article-meta--head">
+          <time datetime="<%= article.date %>"><%= dateLabel %></time>
+          <span aria-hidden="true">·</span>
+          <span><%= t('common.minutes', { n: minutes }) %></span>
+        </p>
+      </header>
+
+      <% if (!article.isTranslated) { %>
+        <aside class="callout callout--warning fallback-notice">
+          <p><%= t('plant.fallbackNotice') %></p>
+        </aside>
+      <% } %>
+
+      <div class="prose">
+        <%- include('partials/article-blocks', { article: article }) %>
+      </div>
+
+      <footer class="article-foot">
+        <p><%= t('article.foot', { site: siteName }) %></p>
+        <p>
+          <a class="link-arrow" href="/contact"><%= t('nav.contact') %> <span aria-hidden="true">←</span></a>
+        </p>
+      </footer>
+    </article>
+
+    <%- include('partials/ad-slot', { slot: 'article', variant: 'inline' }) %>
+
+    <% if (otherArticles.length > 0) { %>
+      <section class="section" aria-labelledby="more-articles">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><%= t('home.articlesEyebrow') %></p>
+            <h2 id="more-articles"><%= t('article.relatedTitle') %></h2>
+          </div>
+          <a class="link-arrow" href="/articles"><%= t('home.articlesAll') %> <span aria-hidden="true">←</span></a>
+        </div>
+
+        <div class="article-grid">
+          <% otherArticles.forEach(function (item) { %>
+            <%- include('partials/article-card', { article: item }) %>
+          <% }); %>
+        </div>
+      </section>
+    <% } %>
+
+    <%- include('partials/ad-slot', { slot: 'article-bottom', variant: 'banner' }) %>
+  </div>
+</main>
+
+<%- include('partials/footer') %>

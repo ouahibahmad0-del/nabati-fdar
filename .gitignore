@@ -1,0 +1,7 @@
+node_modules/
+npm-debug.log*
+.DS_Store
+.env
+
+# رسائل فورم التواصل محلية. ما كنبغيوش نرفعوها لـGit.
+data/messages.json

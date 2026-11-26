@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" role="img" aria-labelledby="title desc">
+  <title id="title">نباتات منزلية حدا شرجم مضيء</title>
+  <desc id="desc">رسم توضيحي لشرجم مقوس وسhelf عليه ثلاث نباتات منزلية بأصيصات مختلفة.</desc>
+
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef8f0"/>
+      <stop offset="1" stop-color="#fbf6ec"/>
+    </linearGradient>
+    <linearGradient id="windowLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8f7ec"/>
+      <stop offset="1" stop-color="#d6ebdc"/>
+    </linearGradient>
+    <path id="heroHeartLeaf" d="M0 0C-14-13-26 2-1 24C22 2 12-13 0 0Z"/>
+  </defs>
+
+  <rect width="560" height="480" fill="url(#heroBg)"/>
+
+  <!-- لمسات خلفية -->
+  <circle cx="62" cy="88" r="9" fill="#cfe6d6"/>
+  <circle cx="500" cy="140" r="6" fill="#dbead9"/>
+  <circle cx="520" cy="72" r="12" fill="#e7f2e6"/>
+  <circle cx="88" cy="410" r="7" fill="#e2ded1"/>
+
+  <!-- الشرجم -->
+  <path d="M110 356V196a170 170 0 0 1 340 0v160Z" fill="url(#windowLight)" stroke="#c8e0d2" stroke-width="4"/>
+  <path d="M225 196v160M335 196v160M110 270h340" stroke="#c8e0d2" stroke-width="3"/>
+  <path d="M120 200a160 160 0 0 1 320 0" fill="none" stroke="#ffffff" stroke-width="7" opacity="0.55"/>
+  <circle cx="180" cy="112" r="30" fill="#f7e3b3" opacity="0.9"/>
+  <g stroke="#f2d99f" stroke-width="3" stroke-linecap="round" opacity="0.8">
+    <path d="M180 66v-10"/>
+    <path d="M214 82l7-7"/>
+    <path d="M146 82l-7-7"/>
+    <path d="M224 112h10"/>
+    <path d="M136 112h-10"/>
+  </g>
+  <path d="M200 90h58l-34 266h-34Z" fill="#ffffff" opacity="0.16"/>
+
+  <!-- الرف -->
+  <rect x="70" y="356" width="420" height="13" rx="6" fill="#d9b78d"/>
+  <rect x="70" y="369" width="420" height="4" rx="2" fill="#c19d72" opacity="0.7"/>
+  <path d="M110 373v18l16-18Z" fill="#c19d72" opacity="0.7"/>
+  <path d="M450 373v18l-16-18Z" fill="#c19d72" opacity="0.7"/>
+
+  <!-- نبتة 1: سنسيفيريا -->
+  <g>
+    <path d="M165 332c-5-36-7-82 3-126 8 44 6 90 1 126Z" fill="#2f6b46"/>
+    <path d="M159 332c-10-34-20-68-20-100 12 34 21 68 26 100Z" fill="#3c8a5a"/>
+    <path d="M171 332c10-32 20-64 22-96-10 32-20 64-28 96Z" fill="#4c9a6c"/>
+    <path d="M155 332c-14-26-24-52-28-78 12 26 23 52 32 78Z" fill="#35684a"/>
+    <g stroke="#b7d2bc" stroke-width="1.6" opacity="0.5" fill="none">
+      <path d="M160 294q5 3 10 0"/>
+      <path d="M162 270q4 2 8 0"/>
+      <path d="M149 278q4 3 8 1"/>
+      <path d="M178 284q4 2 8 0"/>
+    </g>
+    <rect x="128" y="322" width="74" height="16" rx="6" fill="#c98a55"/>
+    <path d="M134 338h62l-4 18h-54Z" fill="#d9a06c"/>
+    <ellipse cx="165" cy="356" rx="34" ry="3" fill="#b8834f" opacity="0.4"/>
+  </g>
+
+  <!-- نبتة 2: مونستيرا صغيرة -->
+  <g>
+    <path d="M285 336c-8-18-24-32-38-48M285 336c10-22 26-38 40-58M285 336c-2-30-4-62-6-88" fill="none" stroke="#2f6b46" stroke-width="3.5" stroke-linecap="round"/>
+    <g transform="translate(247 288) rotate(-25)">
+      <path d="M0 0C-20-4-32-22-20-38 4-50 26-36 26-18 26-6 12 4 0 0Z" fill="#2f6b46"/>
+      <path d="M0-2c-2-12-1-24 2-32" stroke="#1f4732" stroke-width="1.6" fill="none"/>
+      <path d="M-2-14c-7-3-12-8-16-14M2-22c7-3 12-8 16-14" stroke="#1f4732" stroke-width="1.4" fill="none" opacity="0.7"/>
+    </g>
+    <g transform="translate(325 278) rotate(22)">
+      <path d="M0 0C-20-4-32-22-20-38 4-50 26-36 26-18 26-6 12 4 0 0Z" fill="#3c8a5a"/>
+      <path d="M0-2c-2-12-1-24 2-32" stroke="#256040" stroke-width="1.6" fill="none"/>
+    </g>
+    <g transform="translate(279 248) rotate(4) scale(0.78)">
+      <path d="M0 0C-20-4-32-22-20-38 4-50 26-36 26-18 26-6 12 4 0 0Z" fill="#57a876"/>
+      <path d="M0-2c-2-12-1-24 2-32" stroke="#3c7a55" stroke-width="1.6" fill="none"/>
+    </g>
+    <rect x="245" y="330" width="80" height="15" rx="6" fill="#f4f1e7" stroke="#ddd3bf" stroke-width="1.5"/>
+    <path d="M252 345h66l-4 11h-58Z" fill="#faf7ef" stroke="#ddd3bf" stroke-width="1.5"/>
+  </g>
+
+  <!-- نبتة 3: بوتس معلق -->
+  <g>
+    <ellipse cx="408" cy="338" rx="30" ry="4" fill="#8caba0" opacity="0.5"/>
+    <path d="M386 348h44l-5 8h-34Z" fill="#4c9a6c"/>
+    <use href="#heroHeartLeaf" transform="translate(392 330) rotate(-30) scale(0.7)" fill="#2f6b46"/>
+    <use href="#heroHeartLeaf" transform="translate(414 326) rotate(25) scale(0.65)" fill="#3c8a5a"/>
+    <path d="M407 352c-10 22-14 46-28 68M414 352c8 24 10 46 20 66" fill="none" stroke="#3c8a5a" stroke-width="2.4" stroke-linecap="round"/>
+    <use href="#heroHeartLeaf" transform="translate(389 382) rotate(-18) scale(0.62)" fill="#3c8a5a"/>
+    <use href="#heroHeartLeaf" transform="translate(384 406) rotate(16) scale(0.55)" fill="#2f6b46"/>
+    <use href="#heroHeartLeaf" transform="translate(394 366) rotate(24) scale(0.5)" fill="#57a876"/>
+    <use href="#heroHeartLeaf" transform="translate(424 380) rotate(18) scale(0.6)" fill="#4c9a6c"/>
+    <use href="#heroHeartLeaf" transform="translate(430 404) rotate(-16) scale(0.52)" fill="#2f6b46"/>
+  </g>
+
+  <!-- أصيص صغير على الرف -->
+  <g>
+    <path d="M330 356c-8-16-6-34 2-48 8 14 10 34 2 48Z" fill="#4c9a6c"/>
+    <path d="M340 356c6-18 4-34-2-46" fill="none" stroke="#3c8a5a" stroke-width="2" stroke-linecap="round"/>
+    <rect x="326" y="344" width="24" height="12" rx="4" fill="#d9a06c"/>
+    <path d="M330 356h16l-2 8h-12Z" fill="#c98a55"/>
+  </g>
+
+  <!-- ظل خفيف تحت الرف -->
+  <ellipse cx="280" cy="386" rx="190" ry="10" fill="#d8e8dd" opacity="0.45"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">نبتة العنكبوت — أوراق رقيقة مخططة بالأبيض في أصيص</title>
+  <rect width="480" height="360" fill="#f4f9f5"/>
+  <circle cx="240" cy="168" r="128" fill="#e7f2ea"/>
+  <ellipse cx="240" cy="334" rx="82" ry="9" fill="#d8e8dd"/>
+
+  <!-- الأوراق: طبقة كريمية تحت وطبقة خضراء فوق -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#eef2d8" stroke-width="13">
+      <path d="M240 250C206 216 182 174 180 122"/>
+      <path d="M240 250C214 214 200 166 204 114"/>
+      <path d="M240 250C230 210 222 168 226 100"/>
+      <path d="M240 250C242 206 240 158 244 94"/>
+      <path d="M240 250C254 210 262 166 258 102"/>
+      <path d="M240 250C266 214 280 170 276 116"/>
+      <path d="M240 250C274 218 300 180 302 130"/>
+      <path d="M240 250C220 228 206 200 200 166"/>
+      <path d="M240 250C262 230 278 202 284 168"/>
+    </g>
+    <g stroke-width="6.5">
+      <path d="M240 250C206 216 182 174 180 122" stroke="#3c8a5a"/>
+      <path d="M240 250C214 214 200 166 204 114" stroke="#4c9a6c"/>
+      <path d="M240 250C230 210 222 168 226 100" stroke="#57a876"/>
+      <path d="M240 250C242 206 240 158 244 94" stroke="#3c8a5a"/>
+      <path d="M240 250C254 210 262 166 258 102" stroke="#4c9a6c"/>
+      <path d="M240 250C266 214 280 170 276 116" stroke="#2f6b46"/>
+      <path d="M240 250C274 218 300 180 302 130" stroke="#3c8a5a"/>
+      <path d="M240 250C220 228 206 200 200 166" stroke="#57a876"/>
+      <path d="M240 250C262 230 278 202 284 168" stroke="#2f6b46"/>
+    </g>
+  </g>
+
+  <!-- نبتة صغيرة معلقة -->
+  <path d="M278 150c18 8 26 24 26 42" fill="none" stroke="#4c9a6c" stroke-width="2.5" stroke-linecap="round"/>
+  <g stroke="#4c9a6c" stroke-width="4" stroke-linecap="round">
+    <path d="M304 194c-6 10-7 20-6 30"/>
+    <path d="M304 194c8 8 12 18 12 28"/>
+    <path d="M304 194c0 10-2 18-1 26"/>
+    <path d="M304 194c-8 6-12 14-14 22"/>
+  </g>
+  <g stroke="#eef2d8" stroke-width="2" stroke-linecap="round" opacity="0.85">
+    <path d="M304 194c-6 10-7 20-6 30"/>
+    <path d="M304 194c8 8 12 18 12 28"/>
+  </g>
+
+  <!-- الأصيص -->
+  <ellipse cx="240" cy="250" rx="64" ry="8" fill="#9b8a6a"/>
+  <rect x="172" y="242" width="136" height="22" rx="8" fill="#eee9db" stroke="#d8d0bc" stroke-width="1.5"/>
+  <path d="M180 264h120l-11 48a10 10 0 0 1-10 8h-78a10 10 0 0 1-10-8Z" fill="#f6f2e7" stroke="#d8d0bc" stroke-width="1.5"/>
+  <rect x="196" y="280" width="88" height="4" rx="2" fill="#d8d0bc"/>
+  <path d="M188 264h14l-5 56h-6a10 10 0 0 1-10-8Z" fill="#ffffff" opacity="0.7"/>
+</svg>

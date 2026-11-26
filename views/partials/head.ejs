@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="<%= htmlLang %>" dir="<%= dir %>">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title><%= pageTitle.includes(siteName) ? pageTitle : pageTitle + ' — ' + siteName %></title>
+  <meta name="description" content="<%= pageDescription %>" />
+  <link rel="canonical" href="<%= canonicalUrl %>" />
+
+  <% alternates.forEach(function (alternate) { %>
+    <link rel="alternate" hreflang="<%= alternate.htmlLang %>" href="<%= alternate.absolute %>" />
+  <% }); %>
+  <% const defaultAlternate = alternates.find(function (item) { return item.code === 'darija'; }); %>
+  <% if (defaultAlternate) { %>
+    <link rel="alternate" hreflang="x-default" href="<%= defaultAlternate.absolute %>" />
+  <% } %>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="<%= siteName %>" />
+  <meta property="og:title" content="<%= pageTitle %>" />
+  <meta property="og:description" content="<%= pageDescription %>" />
+  <meta property="og:locale" content="<%= ogLocale %>" />
+  <meta property="og:url" content="<%= currentUrl %>" />
+
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <meta name="theme-color" content="#2f6b46" />
+</head>
+<body>

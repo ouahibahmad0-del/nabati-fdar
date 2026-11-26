@@ -1,0 +1,44 @@
+{
+  "sections": {
+    "house": {
+      "label": "Houseplants",
+      "description": "Ornamental plants for the living room, balcony and desk: light, watering and soil, without the fuss."
+    },
+    "vegetables": {
+      "label": "Vegetables",
+      "description": "From tomato and onion to lettuce and carrot: in the ground or in a large pot."
+    },
+    "fruits": {
+      "label": "Fruits",
+      "description": "Strawberry, citrus, grape and fig: what they need to fruit at home or in the garden."
+    },
+    "herbs": {
+      "label": "Herbs",
+      "description": "Mint, parsley, coriander and thyme: Moroccan kitchen herbs in a pot or in the ground."
+    },
+    "trees": {
+      "label": "Trees",
+      "description": "Shade, ornamental and forest trees: choose the spot and spacing before planting."
+    }
+  },
+  "categories": {
+    "beginner": {
+      "label": "Beginner friendly",
+      "description": "Plants that forgive small mistakes and help you learn."
+    },
+    "low-water": {
+      "label": "Low water",
+      "description": "Handy if you travel or forget to water."
+    },
+    "bright-light": {
+      "label": "Needs light",
+      "description": "Gives the best result near a bright window."
+    },
+    "low-light": {
+      "label": "Tolerates shade",
+      "description": "Can live in a spot without direct sun."
+    }
+  },
+  "plants": {},
+  "articles": {}
+}

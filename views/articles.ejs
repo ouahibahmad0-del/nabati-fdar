@@ -1,0 +1,40 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="<%= t('articles.breadcrumb') %>">
+        <a href="/"><%= t('nav.home') %></a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page"><%= t('articles.breadcrumb') %></span>
+      </nav>
+
+      <h1><%= t('articles.title') %></h1>
+      <p class="lead"><%= t('articles.lead') %></p>
+    </div>
+  </section>
+
+  <section class="section section--flush">
+    <div class="container">
+      <%- include('partials/ad-slot', { slot: 'articles-top', variant: 'banner' }) %>
+
+      <div class="article-grid article-grid--wide">
+        <% articles.forEach(function (article) { %>
+          <%- include('partials/article-card', { article: article }) %>
+        <% }); %>
+      </div>
+
+      <%- include('partials/ad-slot', { slot: 'articles-list', variant: 'inline' }) %>
+
+      <aside class="callout callout--info section">
+        <h2><%= t('articles.ctaTitle') %></h2>
+        <p><%= t('articles.ctaText') %></p>
+        <p><a class="link-arrow" href="/plants"><%= t('articles.ctaLink') %> <span aria-hidden="true">←</span></a></p>
+      </aside>
+
+      <%- include('partials/ad-slot', { slot: 'articles-bottom', variant: 'banner' }) %>
+    </div>
+  </section>
+</main>
+<%- include('partials/footer') %>

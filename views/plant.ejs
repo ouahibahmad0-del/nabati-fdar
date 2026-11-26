@@ -1,0 +1,265 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<main id="main">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="<%= t('plants.breadcrumb') %>">
+      <a href="/"><%= t('nav.home') %></a>
+      <span aria-hidden="true">/</span>
+      <a href="/plants"><%= t('plants.breadcrumb') %></a>
+      <span aria-hidden="true">/</span>
+      <% const plantSection = sections.find(function (item) { return item.id === plant.section; }); %>
+      <% if (plantSection) { %>
+        <a href="/plants?section=<%= plantSection.id %>"><%= plantSection.label %></a>
+        <span aria-hidden="true">/</span>
+      <% } %>
+      <span aria-current="page"><%= plant.name %></span>
+    </nav>
+
+    <article>
+      <% if (!plant.isTranslated) { %>
+        <aside class="callout callout--warning fallback-notice">
+          <p><%= t('plant.fallbackNotice') %></p>
+        </aside>
+      <% } %>
+
+      <header class="plant-hero">
+        <div class="plant-hero-body">
+          <p class="eyebrow">
+            <% if (plantSection) { %><%= plantSection.label %> · <% } %><%= plant.type %>
+          </p>
+          <h1><%= plant.name %></h1>
+          <p class="scientific latin" dir="ltr"><%= plant.scientificName %></p>
+          <p class="lead"><%= plant.shortDescription %></p>
+
+          <ul class="quick-facts">
+            <li>
+              <span class="quick-fact-label"><%= t('plant.quickCare') %></span>
+              <strong><%= difficultyLabel(plant.difficulty) %></strong>
+            </li>
+            <li>
+              <span class="quick-fact-label"><%= t('plant.quickLight') %></span>
+              <strong><%= plant.light.level %></strong>
+            </li>
+            <li>
+              <span class="quick-fact-label"><%= t('plant.quickWater') %></span>
+              <strong><%= plant.watering.short %></strong>
+            </li>
+            <% if (plant.growing) { %>
+              <li>
+                <span class="quick-fact-label"><%= t('plant.quickSeason') %></span>
+                <strong><%= plant.growing.season %></strong>
+              </li>
+            <% } %>
+          </ul>
+
+          <div class="tag-row" aria-label="<%= t('plant.tagsAria') %>">
+            <% if (plantSection) { %>
+              <a class="chip chip--small" href="/plants?section=<%= plantSection.id %>">
+                <span aria-hidden="true"><%= plantSection.emoji %></span>
+                <%= plantSection.label %>
+              </a>
+            <% } %>
+            <% (plant.tags || []).forEach(function (tag) { %>
+              <% const category = categories.find(function (item) { return item.id === tag; }); %>
+              <% if (category) { %>
+                <a class="chip chip--small" href="/plants?tag=<%= category.id %>">
+                  <span aria-hidden="true"><%= category.emoji %></span>
+                  <%= category.label %>
+                </a>
+              <% } %>
+            <% }); %>
+          </div>
+        </div>
+
+        <div class="plant-hero-media">
+          <img src="<%= plant.image %>" alt="<%= plant.imageAlt || plant.name %>" width="480" height="360" />
+          <p class="media-note"><%= t('plant.mediaNote', { file: plant.image }) %></p>
+        </div>
+      </header>
+
+      <section class="section section--flush" aria-labelledby="care-heading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><%= t('plant.quickCare') %></p>
+            <h2 id="care-heading"><%= plant.name %></h2>
+          </div>
+        </div>
+
+        <div class="care-grid">
+          <section class="care-card">
+            <h3><span aria-hidden="true">☀️</span> <%= t('plant.lightTitle') %></h3>
+            <p class="care-highlight"><%= plant.light.level %></p>
+            <p><%= plant.light.details %></p>
+          </section>
+
+          <section class="care-card care-card--water">
+            <h3><span aria-hidden="true">💧</span> <%= t('plant.waterTitle') %></h3>
+            <p class="care-highlight"><%= plant.watering.short %></p>
+            <dl class="care-list">
+              <div>
+                <dt><%= (plant.watering.labels && plant.watering.labels.summer) || t('plant.summer') %></dt>
+                <dd><%= plant.watering.summer %></dd>
+              </div>
+              <div>
+                <dt><%= (plant.watering.labels && plant.watering.labels.winter) || t('plant.winter') %></dt>
+                <dd><%= plant.watering.winter %></dd>
+              </div>
+              <div>
+                <dt><%= t('plant.method') %></dt>
+                <dd><%= plant.watering.method %></dd>
+              </div>
+            </dl>
+            <p class="care-note"><%= plant.watering.note || t('plant.waterNote') %></p>
+          </section>
+
+          <section class="care-card">
+            <h3><span aria-hidden="true">🪴</span> <%= t('plant.soilTitle') %></h3>
+            <p><%= plant.soil %></p>
+          </section>
+
+          <section class="care-card">
+            <h3><span aria-hidden="true">🌡️</span> <%= t('plant.climateTitle') %></h3>
+            <p><%= plant.humidity %></p>
+            <p><strong><%= t('plant.difficultyLine', { level: difficultyLabel(plant.difficulty) }) %></strong></p>
+            <p><%= plant.difficultyNote %></p>
+          </section>
+        </div>
+      </section>
+
+      <% if (plant.growing) { %>
+        <section class="section section--flush" aria-labelledby="growing-heading">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow"><%= t('plant.growingEyebrow') %></p>
+              <h2 id="growing-heading"><%= t('plant.growingTitle') %></h2>
+            </div>
+          </div>
+
+          <div class="growing-grid">
+            <div class="growing-card">
+              <span class="growing-label"><%= t('plant.season') %></span>
+              <p><%= plant.growing.season %></p>
+            </div>
+            <div class="growing-card">
+              <span class="growing-label"><%= t('plant.planting') %></span>
+              <p><%= plant.growing.planting %></p>
+            </div>
+            <div class="growing-card">
+              <span class="growing-label"><%= t('plant.harvest') %></span>
+              <p><%= plant.growing.harvest %></p>
+            </div>
+            <div class="growing-card">
+              <span class="growing-label"><%= t('plant.spacing') %></span>
+              <p><%= plant.growing.spacing %></p>
+            </div>
+          </div>
+          <p class="care-note"><%= t('plant.growingNote') %></p>
+        </section>
+      <% } %>
+
+      <%- include('partials/ad-slot', { slot: 'plant-detail', variant: 'inline' }) %>
+
+      <section class="section section--flush" aria-labelledby="problems-heading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><%= t('plant.problemsEyebrow') %></p>
+            <h2 id="problems-heading"><%= t('plant.problemsTitle') %></h2>
+          </div>
+        </div>
+
+        <div class="problems">
+          <% (plant.problems || []).forEach(function (problem) { %>
+            <details class="problem">
+              <summary>
+                <span class="problem-mark" aria-hidden="true">!</span>
+                <span><%= problem.problem %></span>
+              </summary>
+              <p><%= problem.solution %></p>
+            </details>
+          <% }); %>
+        </div>
+      </section>
+
+      <section class="section section--flush" aria-labelledby="tips-heading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><%= t('plant.tipsEyebrow') %></p>
+            <h2 id="tips-heading"><%= t('plant.tipsTitle') %></h2>
+          </div>
+        </div>
+
+        <ul class="tips-list">
+          <% (plant.tips || []).forEach(function (tip) { %>
+            <li><%= tip %></li>
+          <% }); %>
+        </ul>
+      </section>
+
+      <% if (plant.edible) { %>
+        <section class="section section--flush" aria-labelledby="edible-heading">
+          <aside class="callout callout--info">
+            <h2 id="edible-heading"><%= t('plant.edibleTitle') %></h2>
+            <p><%= plant.edibleNote %></p>
+            <p><%= t('plant.edibleNote') %></p>
+          </aside>
+        </section>
+      <% } %>
+
+      <section class="section section--flush" aria-labelledby="pets-heading">
+        <%
+          const pet = plant.petSafety || { status: 'unknown', note: '' };
+          const petClass = pet.status === 'safe' ? 'callout--safe' : (pet.status === 'toxic' ? 'callout--danger' : 'callout--warning');
+        %>
+        <aside class="callout <%= petClass %>">
+          <h2 id="pets-heading"><%= t('plant.petsTitle') %></h2>
+          <% if (pet.status === 'safe') { %>
+            <p><%= t('plant.petsSafe') %></p>
+          <% } else if (pet.status === 'toxic') { %>
+            <p><strong><%= t('plant.petsWarning') %>:</strong> <%= t('plant.petsToxic') %></p>
+          <% } else { %>
+            <p><strong><%= t('plant.petsUnknownLabel') %>.</strong> <%= pet.note || t('plant.petsUnknown') %></p>
+            <p>
+              <a href="https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants" target="_blank" rel="noopener noreferrer">
+                ASPCA
+              </a>
+            </p>
+          <% } %>
+          <% if (pet.note && pet.status !== 'unknown') { %>
+            <p class="callout-extra"><%= pet.note %></p>
+          <% } %>
+        </aside>
+      </section>
+
+      <%- include('partials/ad-slot', { slot: 'plant-detail-2', variant: 'banner' }) %>
+
+      <section class="section section--flush">
+        <aside class="callout callout--info">
+          <h2><%= t('plant.disclaimerTitle') %></h2>
+          <p><%= t('plant.disclaimerText') %></p>
+          <p><a class="link-arrow" href="/terms"><%= t('plant.disclaimerLink') %> <span aria-hidden="true">←</span></a></p>
+        </aside>
+      </section>
+    </article>
+
+    <% if (related.length > 0) { %>
+      <section class="section" aria-labelledby="related-heading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><%= t('plant.relatedEyebrow') %></p>
+            <h2 id="related-heading"><%= t('plant.relatedTitle') %></h2>
+          </div>
+          <a class="link-arrow" href="/plants"><%= t('plants.allTitle') %> <span aria-hidden="true">←</span></a>
+        </div>
+
+        <div class="plant-grid">
+          <% related.forEach(function (item) { %>
+            <%- include('partials/plant-card', { plant: item }) %>
+          <% }); %>
+        </div>
+      </section>
+    <% } %>
+  </div>
+</main>
+
+<%- include('partials/footer') %>

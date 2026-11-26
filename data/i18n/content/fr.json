@@ -1,0 +1,44 @@
+{
+  "sections": {
+    "house": {
+      "label": "Plantes d'intérieur",
+      "description": "Des plantes d'ornement pour le salon, le balcon et le bureau : lumière, arrosage et sol, sans complication."
+    },
+    "vegetables": {
+      "label": "Légumes",
+      "description": "De la tomate et l'oignon à la laitue et la carotte : en pleine terre ou en grand pot."
+    },
+    "fruits": {
+      "label": "Fruits",
+      "description": "Fraise, agrumes, raisin et figue : ce qu'il faut pour obtenir des fruits à la maison ou au jardin."
+    },
+    "herbs": {
+      "label": "Aromatiques",
+      "description": "Menthe, persil, coriandre et thym : les herbes de la cuisine marocaine en pot ou en terre."
+    },
+    "trees": {
+      "label": "Arbres",
+      "description": "Arbres d'ombre, d'ornement et forestiers : choisir l'emplacement et la distance avant de planter."
+    }
+  },
+  "categories": {
+    "beginner": {
+      "label": "Pour débutants",
+      "description": "Des plantes qui pardonnent les petites erreurs et t'aident à apprendre."
+    },
+    "low-water": {
+      "label": "Peu d'arrosage",
+      "description": "Pratique si tu voyages ou si tu oublies d'arroser."
+    },
+    "bright-light": {
+      "label": "Besoin de lumière",
+      "description": "Donne le meilleur près d'une fenêtre lumineuse."
+    },
+    "low-light": {
+      "label": "Tolère l'ombre",
+      "description": "Peut vivre dans un endroit sans soleil direct."
+    }
+  },
+  "plants": {},
+  "articles": {}
+}

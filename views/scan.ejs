@@ -1,0 +1,202 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="<%= t('page.scan') %>">
+        <a href="/"><%= t('nav.home') %></a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page"><%= t('page.scan') %></span>
+      </nav>
+
+      <p class="eyebrow"><%= t('home.scanEyebrow') %></p>
+      <h1><%= t('scan.title') %></h1>
+      <p class="lead"><%= t('scan.lead') %></p>
+    </div>
+  </section>
+
+  <section class="section section--flush">
+    <div class="container">
+      <ol class="scan-steps">
+        <li class="scan-step">
+          <span class="scan-step-icon" aria-hidden="true">📷</span>
+          <span class="scan-step-number" aria-hidden="true">1</span>
+          <h2><%= t('scan.step1Title') %></h2>
+          <p><%= t('scan.step1Text') %></p>
+        </li>
+        <li class="scan-step">
+          <span class="scan-step-icon" aria-hidden="true">⬆️</span>
+          <span class="scan-step-number" aria-hidden="true">2</span>
+          <h2><%= t('scan.step2Title') %></h2>
+          <p><%= t('scan.step2Text') %></p>
+        </li>
+        <li class="scan-step">
+          <span class="scan-step-icon" aria-hidden="true">🔎</span>
+          <span class="scan-step-number" aria-hidden="true">3</span>
+          <h2><%= t('scan.step3Title') %></h2>
+          <p><%= t('scan.step3Text') %></p>
+        </li>
+      </ol>
+
+      <div class="scan-grid">
+        <div class="form-card scan-card">
+          <% if (!scanEnabled) { %>
+            <div class="form-alert form-alert--warning" role="status">
+              <p><strong><%= t('scan.disabledTitle') %></strong></p>
+              <p><%= t('scan.disabledText') %></p>
+            </div>
+          <% } %>
+
+          <% if (errors.length > 0) { %>
+            <div class="form-alert form-alert--error" role="alert">
+              <p><strong><%= t('scan.errorsTitle') %></strong></p>
+              <ul>
+                <% errors.forEach(function (error) { %>
+                  <li><%= error %></li>
+                <% }); %>
+              </ul>
+            </div>
+          <% } %>
+
+          <form action="/scan" method="post" enctype="multipart/form-data" class="scan-form">
+            <div class="field">
+              <label for="photo"><%= t('scan.formLabel') %></label>
+              <input
+                id="photo"
+                name="photo"
+                type="file"
+                accept="image/jpeg,image/png,image/webp"
+                required
+                <%= scanEnabled ? '' : 'disabled' %>
+              />
+              <p class="field-hint"><%= t('scan.step2Text') %></p>
+            </div>
+
+            <button class="btn btn--primary btn--full" type="submit" <%= scanEnabled ? '' : 'disabled' %>>
+              <%= t('scan.submit') %>
+            </button>
+
+            <p class="form-note"><%= t('scan.privacy') %></p>
+          </form>
+
+          <p class="scan-hint"><%= t('scan.hint') %></p>
+        </div>
+
+        <div class="scan-side">
+          <aside class="callout callout--info">
+            <h2><%= t('scan.disclaimerTitle') %></h2>
+            <p><%= t('scan.disclaimer') %></p>
+          </aside>
+
+          <aside class="callout callout--warning">
+            <h2><%= t('plant.petsTitle') %></h2>
+            <p><%= t('plant.petsUnknown') %></p>
+          </aside>
+        </div>
+      </div>
+
+      <%- include('partials/ad-slot', { slot: 'scan', variant: 'inline' }) %>
+
+      <% if (result) { %>
+        <%
+          const confidenceKey = {
+            low: 'scan.confidenceLow',
+            medium: 'scan.confidenceMedium',
+            high: 'scan.confidenceHigh'
+          }[result.confidence] || 'scan.confidenceLow';
+
+          const severityLabels = {
+            low: t('scan.severityLow'),
+            medium: t('scan.severityMedium'),
+            high: t('scan.severityHigh')
+          };
+        %>
+        <section class="scan-result" aria-labelledby="scan-result-title">
+          <div class="scan-result-head">
+            <div>
+              <p class="eyebrow"><%= t('scan.resultTitle') %></p>
+              <h2 id="scan-result-title"><%= result.plantName || t('scan.plantLabel') %></h2>
+              <% if (result.plantScientificName) { %>
+                <p class="scientific latin" dir="ltr"><%= result.plantScientificName %></p>
+              <% } %>
+            </div>
+            <div class="scan-result-badges">
+              <span class="badge badge--easy">
+                <%= t('scan.confidence') %>: <%= t(confidenceKey) %>
+              </span>
+              <% if (result.health) { %>
+                <span class="badge badge--soft"><%= t('scan.health') %>: <%= result.health %></span>
+              <% } %>
+            </div>
+          </div>
+
+          <% if (result.summary) { %>
+            <p class="scan-summary"><%= result.summary %></p>
+          <% } %>
+
+          <h3><%= t('scan.issuesTitle') %></h3>
+          <% if (result.issues && result.issues.length > 0) { %>
+            <div class="scan-issues">
+              <% result.issues.forEach(function (issue) { %>
+                <article class="scan-issue scan-issue--<%= issue.severity %>">
+                  <header class="scan-issue-head">
+                    <h4><%= issue.title %></h4>
+                    <span class="severity-tag severity-tag--<%= issue.severity %>">
+                      <%= t('scan.severity') %>: <%= severityLabels[issue.severity] || t('scan.severityMedium') %>
+                    </span>
+                  </header>
+                  <dl class="scan-issue-list">
+                    <% if (issue.signs) { %>
+                      <div>
+                        <dt><%= t('scan.issuesTitle') %></dt>
+                        <dd><%= issue.signs %></dd>
+                      </div>
+                    <% } %>
+                    <% if (issue.cause) { %>
+                      <div>
+                        <dt><%= t('scan.causes') %></dt>
+                        <dd><%= issue.cause %></dd>
+                      </div>
+                    <% } %>
+                    <% if (issue.fix) { %>
+                      <div>
+                        <dt><%= t('scan.fixes') %></dt>
+                        <dd><%= issue.fix %></dd>
+                      </div>
+                    <% } %>
+                  </dl>
+                </article>
+              <% }); %>
+            </div>
+          <% } else { %>
+            <p><%= t('scan.issuesNone') %></p>
+          <% } %>
+
+          <% if (result.care && result.care.length > 0) { %>
+            <h3><%= t('scan.careTitle') %></h3>
+            <ul class="article-list">
+              <% result.care.forEach(function (tip) { %>
+                <li><%= tip %></li>
+              <% }); %>
+            </ul>
+          <% } %>
+
+          <% if (result.warning) { %>
+            <aside class="callout callout--warning">
+              <h3><%= t('scan.disclaimerTitle') %></h3>
+              <p><%= result.warning %></p>
+            </aside>
+          <% } %>
+
+          <div class="cta-actions">
+            <a class="btn btn--primary" href="/scan"><%= t('scan.retry') %></a>
+            <a class="btn btn--ghost" href="/plants"><%= t('plants.browseAll') %></a>
+          </div>
+        </section>
+      <% } %>
+    </div>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

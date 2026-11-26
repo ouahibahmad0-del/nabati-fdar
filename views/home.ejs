@@ -1,0 +1,214 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<main id="main">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><%= t('home.eyebrow') %></p>
+        <h1><%= t('home.title') %></h1>
+        <p class="lead"><%= t('home.lead') %></p>
+
+        <form class="hero-search" action="/plants" method="get" role="search">
+          <label class="visually-hidden" for="hero-search-input"><%= t('home.searchLabel') %></label>
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            id="hero-search-input"
+            name="q"
+            type="search"
+            placeholder="<%= t('home.searchPlaceholder') %>"
+            maxlength="60"
+            autocomplete="off"
+          />
+          <button class="btn btn--primary" type="submit"><%= t('home.searchButton') %></button>
+        </form>
+
+        <div class="hero-links" aria-label="<%= t('nav.sections') %>">
+          <% sections.forEach(function (section) { %>
+            <a class="chip" href="/plants?section=<%= section.id %>">
+              <span aria-hidden="true"><%= section.emoji %></span>
+              <%= section.label %>
+            </a>
+          <% }); %>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img
+          src="/images/hero.svg"
+          alt="<%= siteName %>"
+          width="560"
+          height="480"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <%- include('partials/ad-slot', { slot: 'home-top', variant: 'banner' }) %>
+  </div>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="stats-band" aria-label="<%= t('home.statsAria') %>">
+        <div>
+          <strong><%= totalPlants %></strong>
+          <span><%= t('home.statsPlants') %></span>
+        </div>
+        <div>
+          <strong><%= sections.length %></strong>
+          <span><%= t('home.statsSections') %></span>
+        </div>
+        <div>
+          <strong><%= totalArticles %></strong>
+          <span><%= t('home.statsArticles') %></span>
+        </div>
+        <div>
+          <strong><%= langLinks.length %></strong>
+          <span><%= t('home.statsLanguages') %></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="sections" aria-labelledby="sections-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><%= t('home.chooseEyebrow') %></p>
+          <h2 id="sections-heading"><%= t('home.chooseTitle') %></h2>
+        </div>
+        <a class="link-arrow" href="/plants"><%= t('home.seeAll') %> <span aria-hidden="true">←</span></a>
+      </div>
+
+      <div class="section-grid">
+        <% sectionCards.forEach(function (section) { %>
+          <article class="section-card">
+            <span class="section-card-emoji" aria-hidden="true"><%= section.emoji %></span>
+            <div class="section-card-body">
+              <div class="section-card-top">
+                <h3><a href="/plants?section=<%= section.id %>"><%= section.label %></a></h3>
+                <span class="section-count"><%= t('home.count', { count: section.count }) %></span>
+              </div>
+              <p><%= section.description %></p>
+              <p class="section-preview">
+                <%= section.preview.map(function (plant) { return plant.name; }).join(' · ') %>
+              </p>
+              <a class="link-arrow" href="/plants?section=<%= section.id %>">
+                <%= t('home.enter') %> <span aria-hidden="true">←</span>
+              </a>
+            </div>
+          </article>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><%= t('home.rulesEyebrow') %></p>
+          <h2><%= t('home.rulesTitle') %></h2>
+        </div>
+        <p class="section-note"><%= t('home.rulesNote') %></p>
+      </div>
+
+      <ol class="rules">
+        <li class="rule">
+          <span class="rule-number" aria-hidden="true">1</span>
+          <h3><%= t('home.rule1Title') %></h3>
+          <p><%= t('home.rule1Text') %></p>
+        </li>
+        <li class="rule">
+          <span class="rule-number" aria-hidden="true">2</span>
+          <h3><%= t('home.rule2Title') %></h3>
+          <p><%= t('home.rule2Text') %></p>
+        </li>
+        <li class="rule">
+          <span class="rule-number" aria-hidden="true">3</span>
+          <h3><%= t('home.rule3Title') %></h3>
+          <p><%= t('home.rule3Text') %></p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="scan-promo">
+        <div class="scan-promo-copy">
+          <p class="eyebrow"><%= t('home.scanEyebrow') %></p>
+          <h2><%= t('home.scanTitle') %></h2>
+          <p><%= t('home.scanText') %></p>
+        </div>
+        <div class="scan-promo-actions">
+          <span class="scan-promo-emoji" aria-hidden="true">📷</span>
+          <a class="btn btn--primary" href="/scan"><%= t('home.scanButton') %></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="beginner-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><%= t('home.suggestEyebrow') %></p>
+          <h2 id="beginner-heading"><%= t('home.suggestTitle') %></h2>
+        </div>
+        <a class="link-arrow" href="/plants?tag=beginner"><%= t('home.suggestAll') %> <span aria-hidden="true">←</span></a>
+      </div>
+
+      <div class="plant-grid">
+        <% plants.forEach(function (plant) { %>
+          <%- include('partials/plant-card', { plant: plant }) %>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <%- include('partials/ad-slot', { slot: 'home-mid', variant: 'inline' }) %>
+  </div>
+
+  <section class="section section--sage" aria-labelledby="articles-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><%= t('home.articlesEyebrow') %></p>
+          <h2 id="articles-heading"><%= t('home.articlesTitle') %></h2>
+        </div>
+        <a class="link-arrow" href="/articles"><%= t('home.articlesAll') %> <span aria-hidden="true">←</span></a>
+      </div>
+
+      <div class="article-grid">
+        <% articles.forEach(function (article) { %>
+          <%- include('partials/article-card', { article: article }) %>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <%- include('partials/ad-slot', { slot: 'home-bottom', variant: 'inline' }) %>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2><%= t('home.ctaTitle') %></h2>
+          <p><%= t('home.ctaText') %></p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn--primary" href="/plants"><%= t('home.ctaBrowse') %></a>
+          <a class="btn btn--ghost" href="/contact"><%= t('home.ctaContact') %></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,29 @@
+<p class="eyebrow"><%= page.eyebrow %></p>
+<h1><%= page.title %></h1>
+<% if (page.updated) { %>
+  <p class="page-date"><%= page.updated %></p>
+<% } %>
+<% if (page.lead) { %>
+  <p class="lead"><%= page.lead %></p>
+<% } %>
+
+<% (page.blocks || []).forEach(function (block) { %>
+  <% if (block.type === 'h2') { %>
+    <h2><%= block.text %></h2>
+  <% } else if (block.type === 'ul') { %>
+    <ul class="article-list">
+      <% (block.items || []).forEach(function (item) { %>
+        <li><%= item %></li>
+      <% }); %>
+    </ul>
+  <% } else if (block.type === 'p') { %>
+    <p><%= block.text %></p>
+  <% } else if (block.type === 'tip') { %>
+    <aside class="callout callout--tip">
+      <% if (block.label) { %><p class="callout-label"><%= block.label %></p><% } %>
+      <p><%- String(block.html || '').replace(/\{\{email\}\}/g, contactEmail) %></p>
+    </aside>
+  <% } else if (block.type === 'html') { %>
+    <p><%- String(block.html || '').replace(/\{\{email\}\}/g, contactEmail) %></p>
+  <% } %>
+<% }); %>

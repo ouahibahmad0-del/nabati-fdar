@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="رسم توضيحي لأوراق سبانخ خضراء">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e7f3e5"/>
+      <stop offset="1" stop-color="#fbfaf6"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe3d4"/>
+      <stop offset="1" stop-color="#a9c9b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="372" cy="82" r="40" fill="#ffffff" opacity="0.55"/>
+  <circle cx="388" cy="72" r="30" fill="#f7d774" opacity="0.8"/>
+  <path d="M0 292c70-26 130-8 200-20s140-38 280-12v100H0Z" fill="url(#ground)"/>
+  <g opacity="0.5" fill="#2f6b46">
+    <path d="M56 302c-18-30-16-54-8-74 18 18 25 42 8 74Z"/>
+    <path d="M92 306c-8-25-3-44 8-58 12 18 14 38-8 58Z"/>
+    <path d="M412 305c12-26 8-46-2-60-14 18-18 40 2 60Z"/>
+  </g>
+  <circle cx="240" cy="178" r="112" fill="#ffffff" opacity="0.62"/>
+  <text x="240" y="230" text-anchor="middle" font-size="148" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🥬</text>
+  <path d="M150 262c26 14 154 14 180 0" stroke="#2f6b46" stroke-width="3" stroke-linecap="round" opacity="0.35" fill="none"/>
+</svg>

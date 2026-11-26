@@ -1,0 +1,221 @@
+{
+  "about": {
+    "eyebrow": "About",
+    "title": "Why “Nabati Fdar” exists",
+    "lead": "A lot of plant information is written in complicated language, or translated word for word from foreign sites, and feels far from everyday life in a Moroccan home and garden. Here we try to write plainly and answer the real questions: from a living-room plant to a tomato on a balcony and a tree in the garden.",
+    "blocks": [
+      { "type": "h2", "text": "What you'll find here" },
+      {
+        "type": "ul",
+        "items": [
+          "Five sections: houseplants, vegetables, fruits, herbs and trees.",
+          "A page for every plant: light, watering, soil, difficulty, and common problems with first fixes.",
+          "For vegetables and fruits: planting season, method, harvest and spacing.",
+          "Articles explaining the general rules: watering, light and reading leaf symptoms.",
+          "Search, sections and filters to quickly find plants that suit your space.",
+          "Photo diagnosis: you photograph your plant and the AI suggests likely problems and advice.",
+          "Four languages: Darija, Arabic, French and English.",
+          "Pet information, with a clear note whenever we have no confirmation."
+        ]
+      },
+      { "type": "h2", "text": "How we write" },
+      {
+        "type": "ul",
+        "items": [
+          "We start from practical questions: what does someone do when they see a yellow leaf? What do they need to know to avoid losing the plant?",
+          "We rely on general horticultural knowledge and on experience caring for plants in Moroccan homes. We don't copy articles or translate them word for word.",
+          "When something isn't confirmed, we say so plainly. For example, we never call a plant pet-safe without a trusted source.",
+          "Information changes over time. If you spot an error or outdated advice, write to us and we'll fix it."
+        ]
+      },
+      { "type": "h2", "text": "What isn't here" },
+      {
+        "type": "ul",
+        "items": [
+          "We don't offer human medical diagnosis or treatment, or veterinary advice.",
+          "We don't claim every plant is pet-safe, or that every piece of advice fits every home.",
+          "We don't guarantee any specific result. Plants depend on climate, light, soil and care.",
+          "We don't claim the site is endorsed by an official body. It is an independent educational resource."
+        ]
+      },
+      { "type": "h2", "text": "Images" },
+      {
+        "type": "p",
+        "text": "The illustrations are original, simplified SVGs made for this project, with no copyrighted photos. You can replace any illustration with your own photo later; the file path is shown on each plant page."
+      },
+      { "type": "h2", "text": "Advertising" },
+      {
+        "type": "p",
+        "text": "The site has reserved ad areas, but no real ads yet. If an ad account is connected later, we'll add the advertising and cookie details to the privacy policy. Approval of any ad account is never guaranteed."
+      },
+      { "type": "h2", "text": "Who runs the site" },
+      {
+        "type": "p",
+        "text": "The site is built by a small team interested in plants and technology. No fake names and no fake credentials: we'd rather publish something useful than sell an image."
+      },
+      {
+        "type": "tip",
+        "label": "Have a suggestion?",
+        "html": "If a plant should be added, an item should be corrected, or you have a question about your own plant, <a href=\"/contact\">write to us from the contact page</a>, or email <a href=\"mailto:{{email}}\" dir=\"ltr\">{{email}}</a>. We read everything, even when we can't reply quickly."
+      }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Legal",
+    "title": "Privacy policy",
+    "updated": "Last updated: 17 November 2026",
+    "lead": "This page explains what information we handle on “Nabati Fdar”, why, and how you can contact us about it. We try to collect as little as possible.",
+    "blocks": [
+      { "type": "h2", "text": "What we handle" },
+      {
+        "type": "p",
+        "text": "The site does not ask you to create an account. The only information collected directly is what you write in the contact form:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The name you choose to give us.",
+          "The email address you enter.",
+          "The message text.",
+          "The date and time the message was sent."
+        ]
+      },
+      { "type": "h2", "text": "Why we use it" },
+      {
+        "type": "ul",
+        "items": [
+          "To read the message and reply if needed.",
+          "To use suggestions and feedback to improve the content.",
+          "We don't sell the information and don't share it with commercial parties."
+        ]
+      },
+      { "type": "h2", "text": "Where information is stored" },
+      {
+        "type": "p",
+        "text": "In this version, messages are stored in data/messages.json on the server hosting the site. Access is limited to the person running the site. If email is enabled, the message is also sent to the site inbox via SMTP. Nothing is absolutely secure on the internet, but we try to protect the information and not use it for anything else."
+      },
+      {
+        "type": "p",
+        "text": "If the site is hosted by an external provider, that provider may log ordinary technical data such as IP address and browser type in server logs, under its own privacy policy."
+      },
+      { "type": "h2", "text": "AI image analysis" },
+      {
+        "type": "p",
+        "text": "On the plant check page, you choose a photo that is sent to Google Gemini for analysis. The photo is not stored on our server, but it is sent to an external service governed by its own privacy policy. Don't upload photos containing people, documents or personal information."
+      },
+      { "type": "h2", "text": "Cookies and analytics" },
+      {
+        "type": "p",
+        "text": "The site uses one small cookie to remember your chosen language. It does not use tracking cookies or analytics tools such as Google Analytics. The ad areas you see are reserved placeholders, not real ads, and they load no external code."
+      },
+      { "type": "h2", "text": "Advertising" },
+      {
+        "type": "p",
+        "text": "The site contains areas intended for advertising. In its current state there is no ad and no tracking code. If an advertising service such as Google AdSense is enabled later, that service and its partners may use cookies or identifiers to show relevant ads. This may require user consent, and we will add the appropriate settings at that time. Approval of any ad account is never guaranteed."
+      },
+      { "type": "h2", "text": "External links" },
+      {
+        "type": "p",
+        "text": "The site contains links to other sites. Those sites have their own privacy policies; we are not responsible for their content or practices."
+      },
+      { "type": "h2", "text": "Your rights" },
+      {
+        "type": "html",
+        "html": "You can ask what information we hold about you, or ask us to delete it. Write to us from the <a href=\"/contact\">contact page</a> using the same email address, or directly at <a href=\"mailto:{{email}}\" dir=\"ltr\">{{email}}</a>, and we'll try to reply within a reasonable time."
+      },
+      { "type": "h2", "text": "Children" },
+      {
+        "type": "p",
+        "text": "The site is educational and general, and does not target children under 13. If a child's information was recorded without consent, contact us so we can delete it."
+      },
+      { "type": "h2", "text": "Changes to this policy" },
+      {
+        "type": "p",
+        "text": "If we change how we collect information, we'll update this page and its date. We suggest checking back from time to time."
+      },
+      { "type": "h2", "text": "Contact" },
+      {
+        "type": "html",
+        "html": "For any privacy question, write to us from the <a href=\"/contact\">contact page</a>, or at <a href=\"mailto:{{email}}\" dir=\"ltr\">{{email}}</a>. Thanks for your trust."
+      }
+    ]
+  },
+  "terms": {
+    "eyebrow": "Legal",
+    "title": "Terms of use",
+    "updated": "Last updated: 17 November 2026",
+    "lead": "By using “Nabati Fdar”, you agree to these terms. Please read them before relying on the information on the site. If you don't agree, don't use the site.",
+    "blocks": [
+      { "type": "h2", "text": "Nature of the content" },
+      {
+        "type": "p",
+        "text": "The site provides general educational information on caring for plants, vegetables, fruits, herbs and trees. The content is not medical, veterinary or nutritional advice, is not a diagnosis, and is not a substitute for a qualified professional. If you have a health problem, a pet has eaten a plant, or you suspect a plant disease, contact a professional."
+      },
+      { "type": "h2", "text": "Accuracy" },
+      {
+        "type": "ul",
+        "items": [
+          "We try to write practical, accurate information, but we don't guarantee it is complete or valid for every situation.",
+          "Plants depend on light, temperature, humidity, soil and pot. The same plant can behave differently.",
+          "Watering numbers are approximate and need adjusting for season, climate and soil.",
+          "We don't claim a plant is pet-safe without a trusted source.",
+          "Food and usage information for vegetables and fruits is general and does not replace a doctor or nutritionist."
+        ]
+      },
+      { "type": "h2", "text": "AI image analysis" },
+      {
+        "type": "p",
+        "text": "The photo analysis result is approximate and can be wrong. It is not a final diagnosis and does not replace a professional. If a pet has eaten a plant, or you suspect a contagious disease, contact a professional quickly."
+      },
+      { "type": "h2", "text": "Advertising" },
+      {
+        "type": "p",
+        "text": "The site has reserved ad areas. There are no real ads in its current state, and no guarantee that any ad account will be accepted. If ads are enabled later, we are not responsible for the products or services shown, and we don't endorse their content."
+      },
+      { "type": "h2", "text": "Your responsibility" },
+      {
+        "type": "p",
+        "text": "You are responsible for the decisions you make about your plants. Use the information as a guide, observe the plant, and adjust to the situation. We are not liable for losing a plant or for damage caused by misuse of the information."
+      },
+      { "type": "h2", "text": "Acceptable use" },
+      {
+        "type": "ul",
+        "items": [
+          "Don't use the site to send spam, illegal content or abusive content.",
+          "Don't try to break into the server or load the site in a way that harms the service.",
+          "Don't republish the whole site content as if it were yours."
+        ]
+      },
+      { "type": "h2", "text": "Intellectual property" },
+      {
+        "type": "p",
+        "text": "The texts and SVG illustrations on the site were created for this project and are protected by copyright. You may quote a short excerpt with the source and a page link. You may not republish the whole content or sell it without written permission. Scientific plant names and general care information are not private property."
+      },
+      { "type": "h2", "text": "External links" },
+      {
+        "type": "p",
+        "text": "The site links to other sites. We don't monitor them and are not responsible for their content or changes."
+      },
+      { "type": "h2", "text": "Limitation of liability" },
+      {
+        "type": "p",
+        "text": "The site is provided “as is”. To the extent permitted by applicable law, we are not liable for any direct or indirect damage arising from using the site or being unable to use it."
+      },
+      { "type": "h2", "text": "Changes" },
+      {
+        "type": "p",
+        "text": "We may change these terms from time to time. Changes apply from the date they are published on this page. Continuing to use the site after a change means you accept the new terms."
+      },
+      { "type": "h2", "text": "Applicable law" },
+      {
+        "type": "p",
+        "text": "These terms are governed by the law in force in the Kingdom of Morocco. Any dispute will first be addressed amicably before any legal action."
+      },
+      { "type": "h2", "text": "Contact" },
+      {
+        "type": "html",
+        "html": "For any question about these terms, write to us from the <a href=\"/contact\">contact page</a>, or at <a href=\"mailto:{{email}}\" dir=\"ltr\">{{email}}</a>. Please also read the <a href=\"/privacy\">privacy policy</a>."
+      }
+    ]
+  }
+}

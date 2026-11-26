@@ -1,0 +1,17 @@
+<article class="article-card">
+  <div class="article-card-top">
+    <span class="article-kicker"><%= t('articles.kicker') %></span>
+    <span class="article-meta">
+      <span><%= t('common.minutes', { n: article.minutes }) %></span>
+      <span aria-hidden="true">·</span>
+      <time datetime="<%= article.date %>"><%= article.dateLabel %></time>
+    </span>
+  </div>
+  <h3>
+    <a href="/articles/<%= article.slug %>"><%= article.title %></a>
+  </h3>
+  <p><%= article.excerpt %></p>
+  <a class="link-arrow" href="/articles/<%= article.slug %>">
+    <%= t('common.readMore') %> <span aria-hidden="true">←</span>
+  </a>
+</article>

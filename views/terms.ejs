@@ -1,0 +1,18 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<main id="main">
+  <div class="container container--narrow">
+    <nav class="breadcrumb" aria-label="<%= t('page.terms') %>">
+      <a href="/"><%= t('nav.home') %></a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page"><%= t('page.terms') %></span>
+    </nav>
+
+    <article class="prose prose--page">
+      <%- include('partials/page-blocks', { page: page }) %>
+    </article>
+  </div>
+</main>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">السنسيفيريا — أوراق طويلة خضراء في أصيص طيني</title>
+  <rect width="480" height="360" fill="#f4f9f5"/>
+  <circle cx="240" cy="168" r="128" fill="#e7f2ea"/>
+  <ellipse cx="240" cy="334" rx="86" ry="9" fill="#d8e8dd"/>
+
+  <!-- الأوراق -->
+  <path d="M240 258C231 208 227 146 239 72c12 74 9 136 1 186Z" fill="#2f6b46"/>
+  <path d="M231 258c-13-48-30-102-32-159 16 56 29 109 39 159Z" fill="#4c9a6c"/>
+  <path d="M249 258c13-46 29-98 35-154-13 54-29 108-41 154Z" fill="#3c8a5a"/>
+  <path d="M224 258c-18-34-35-74-40-115 14 43 30 81 47 115Z" fill="#35684a"/>
+  <path d="M256 258c18-36 33-74 40-110-14 40-30 76-49 110Z" fill="#4c9a6c"/>
+
+  <!-- خطوط فاتحة على الأوراق -->
+  <g stroke="#b7d2bc" stroke-width="2" fill="none" opacity="0.55" stroke-linecap="round">
+    <path d="M233 200q7 4 14 0"/>
+    <path d="M235 166q6 3 12 0"/>
+    <path d="M237 132q5 3 10 0"/>
+    <path d="M216 176q6 4 11 1"/>
+    <path d="M265 180q6 3 11 0"/>
+    <path d="M206 152q5 3 9 1"/>
+    <path d="M279 154q5 3 9 0"/>
+  </g>
+
+  <!-- الأصيص -->
+  <rect x="168" y="248" width="144" height="22" rx="8" fill="#c98a55"/>
+  <path d="M176 270h128l-13 52a10 10 0 0 1-10 8h-82a10 10 0 0 1-10-8Z" fill="#d9a06c"/>
+  <path d="M186 270h18l-6 58h-8a10 10 0 0 1-10-8Z" fill="#e3b183" opacity="0.65"/>
+  <rect x="196" y="288" width="88" height="3" rx="1.5" fill="#bc7c47" opacity="0.45"/>
+</svg>

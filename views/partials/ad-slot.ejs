@@ -1,0 +1,23 @@
+<%#
+  مساحة إعلانية قابلة لإعادة الاستعمال.
+  - كتعرض بلاصة واضحة بلا ما تدّعي أن فيها إعلان حقيقي.
+  - باش تحط AdSense: بدل محتوى .ad-slot-box بكود الإعلان ديالك،
+    ولا حط الكود فـ <head> وحدّد data-ad-slot هنا.
+  - variant: banner | inline | box (اختياري، للتحكم فالحجم).
+  - ما تحطش إعلانات على صفحة 404 ولا داخل الفورم.
+%>
+<%
+  const adSlotName = typeof slot !== 'undefined' ? slot : 'general';
+  const adVariant = typeof variant !== 'undefined' && variant ? variant : '';
+%>
+<aside
+  class="ad-slot<%= adVariant ? ' ad-slot--' + adVariant : '' %>"
+  data-ad-slot="<%= adSlotName %>"
+  aria-label="<%= t('ads.aria') %>"
+>
+  <div class="ad-slot-box">
+    <span class="ad-slot-label"><%= t('ads.label') %></span>
+    <p class="ad-slot-text"><%= t('ads.text') %></p>
+    <p class="ad-slot-hint"><%= t('ads.hint') %></p>
+  </div>
+</aside>

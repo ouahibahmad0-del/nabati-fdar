@@ -1,0 +1,18 @@
+<% (article.blocks || []).forEach(function (block) { %>
+  <% if (block.type === 'h2') { %>
+    <h2><%= block.text %></h2>
+  <% } else if (block.type === 'ul') { %>
+    <ul class="article-list">
+      <% (block.items || []).forEach(function (item) { %>
+        <li><%= item %></li>
+      <% }); %>
+    </ul>
+  <% } else if (block.type === 'tip') { %>
+    <aside class="callout callout--tip">
+      <p class="callout-label"><%= t('article.tipLabel') %></p>
+      <p><%= block.text %></p>
+    </aside>
+  <% } else if (block.type === 'p') { %>
+    <p><%= block.text %></p>
+  <% } %>
+<% }); %>

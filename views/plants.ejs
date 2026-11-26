@@ -1,0 +1,88 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="<%= t('plants.breadcrumb') %>">
+        <a href="/"><%= t('nav.home') %></a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page"><%= t('plants.breadcrumb') %></span>
+      </nav>
+
+      <%
+        const activeCategory = categories.find(function (category) { return category.id === tag; });
+        const activeSection = sections.find(function (item) { return item.id === section; });
+        let heading = t('plants.allTitle');
+        if (activeSection) heading = activeSection.label;
+        if (activeCategory) heading = activeCategory.label;
+        if (q) heading = t('plants.searchTitle', { q: q });
+      %>
+
+      <h1><%= heading %></h1>
+      <p class="lead">
+        <% if (q) { %>
+          <%= t('plants.leadSearch') %>
+        <% } else if (activeSection && activeCategory) { %>
+          <%= t('plants.leadSectionTag', { description: activeSection.description }) %>
+        <% } else if (activeSection) { %>
+          <%= activeSection.description %>
+        <% } else if (activeCategory) { %>
+          <%= activeCategory.description %>
+        <% } else { %>
+          <%= t('plants.leadDefault') %>
+        <% } %>
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--flush">
+    <div class="container">
+      <%- include('partials/filters') %>
+
+      <div class="results-bar" aria-live="polite">
+        <p><%= t('plants.showing', { shown: plants.length, total: totalPlants }) %></p>
+        <% if (q || tag || section) { %>
+          <a class="link-arrow" href="/plants"><%= t('common.clearFilters') %> <span aria-hidden="true">←</span></a>
+        <% } %>
+      </div>
+
+      <% if (plants.length > 0) { %>
+        <div class="plant-grid">
+          <% plants.forEach(function (plant) { %>
+            <%- include('partials/plant-card', { plant: plant }) %>
+          <% }); %>
+        </div>
+
+        <%- include('partials/ad-slot', { slot: 'plants-list', variant: 'inline' }) %>
+
+        <div class="cta-band cta-band--soft">
+          <div>
+            <h2><%= t('home.ctaTitle') %></h2>
+            <p><%= t('home.ctaText') %></p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn--primary" href="/contact"><%= t('plants.emptySuggest') %></a>
+            <a class="btn btn--ghost" href="/scan"><%= t('home.scanButton') %></a>
+          </div>
+        </div>
+
+        <%- include('partials/ad-slot', { slot: 'plants-list-2', variant: 'banner' }) %>
+      <% } else { %>
+        <div class="empty-state">
+          <p class="empty-icon" aria-hidden="true">🌿</p>
+          <h2><%= t('plants.emptyTitle') %></h2>
+          <p><%= t('plants.emptyText') %></p>
+          <div class="cta-actions">
+            <a class="btn btn--primary" href="/plants"><%= t('plants.browseAll') %></a>
+            <a class="btn btn--ghost" href="/contact"><%= t('plants.emptySuggest') %></a>
+          </div>
+        </div>
+
+        <%- include('partials/ad-slot', { slot: 'plants-list', variant: 'inline' }) %>
+      <% } %>
+    </div>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

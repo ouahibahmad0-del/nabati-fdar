@@ -1,0 +1,158 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="<%= t('page.contact') %>">
+        <a href="/"><%= t('nav.home') %></a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page"><%= t('page.contact') %></span>
+      </nav>
+
+      <h1><%= t('page.contact') %></h1>
+      <p class="lead"><%= t('contact.lead') %></p>
+    </div>
+  </section>
+
+  <section class="section section--flush">
+    <div class="container">
+      <div class="contact-direct">
+        <div>
+          <p class="eyebrow"><%= t('contact.directEyebrow') %></p>
+          <h2><a href="mailto:<%= contactEmail %>" dir="ltr"><%= contactEmail %></a></h2>
+          <p><%= t('contact.directText') %></p>
+        </div>
+        <a class="btn btn--primary" href="mailto:<%= contactEmail %>?subject=<%= encodeURIComponent(t('contact.subject')) %>">
+          <%= t('contact.directButton') %>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flush">
+    <div class="container form-layout">
+      <div class="form-card">
+        <% if (sent) { %>
+          <div class="form-alert form-alert--success" role="status">
+            <% if (mailed) { %>
+              <p><strong><%= t('contact.sentTitle') %></strong></p>
+              <p><%= t('contact.sentMailed') %></p>
+            <% } else if (mailFailed) { %>
+              <p><strong><%= t('contact.sentTitle') %></strong></p>
+              <p><%= t('contact.sentFailed') %></p>
+              <p><a href="mailto:<%= contactEmail %>"><%= contactEmail %></a></p>
+            <% } else { %>
+              <p><strong><%= t('contact.sentTitle') %></strong></p>
+              <p>
+                <%= t('contact.sentLocal') %>
+                <a href="mailto:<%= contactEmail %>"><%= contactEmail %></a>.
+              </p>
+            <% } %>
+          </div>
+        <% } %>
+
+        <% if (errors.length > 0) { %>
+          <div class="form-alert form-alert--error" role="alert">
+            <p><strong><%= t('contact.errorsTitle') %></strong></p>
+            <ul>
+              <% errors.forEach(function (error) { %>
+                <li><%= error %></li>
+              <% }); %>
+            </ul>
+          </div>
+        <% } %>
+
+        <form action="/contact" method="post" novalidate>
+          <div class="field">
+            <label for="name"><%= t('contact.name') %> <span class="required" aria-hidden="true">*</span></label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              value="<%= values.name || '' %>"
+              maxlength="80"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="email"><%= t('contact.email') %> <span class="required" aria-hidden="true">*</span></label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              value="<%= values.email || '' %>"
+              maxlength="120"
+              autocomplete="email"
+              dir="ltr"
+              required
+            />
+            <p class="field-hint"><%= t('contact.emailHint') %></p>
+          </div>
+
+          <div class="field">
+            <label for="message"><%= t('contact.message') %> <span class="required" aria-hidden="true">*</span></label>
+            <textarea
+              id="message"
+              name="message"
+              rows="7"
+              maxlength="2000"
+              required
+              placeholder="<%= t('contact.placeholder') %>"
+            ><%= values.message || '' %></textarea>
+            <p class="field-hint"><%= t('contact.messageHint') %></p>
+          </div>
+
+          <!-- حقل مخفي للروبوتات. الإنسان ما كيشوفوش وما كيعمروش. -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="website"><%= t('contact.required') %></label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <button
+            class="btn btn--primary btn--full"
+            type="submit"
+            data-sending-label="<%= t('contact.sending') %>"
+          ><%= t('contact.submit') %></button>
+
+          <p class="form-note">
+            <%= t('contact.notePrivacy') %>
+            <a href="/privacy"><%= t('footer.privacy') %></a>.
+            <% if (mailEnabled) { %>
+              <%= t('contact.noteMailOn') %>
+            <% } else { %>
+              <%= t('contact.noteMailOff') %>
+              <a href="mailto:<%= contactEmail %>"><%= contactEmail %></a>.
+            <% } %>
+          </p>
+        </form>
+      </div>
+
+      <aside class="form-aside">
+        <h2><%= t('contact.asideTitle') %></h2>
+        <ul class="article-list">
+          <li><%= t('contact.aside1') %></li>
+          <li><%= t('contact.aside2') %></li>
+          <li><%= t('contact.aside3') %></li>
+          <li><%= t('contact.aside4') %></li>
+        </ul>
+
+        <h2><%= t('contact.notesTitle') %></h2>
+        <ul class="article-list">
+          <li><%= t('contact.note1') %></li>
+          <li><%= t('contact.note2') %></li>
+          <li><%= t('contact.note3') %></li>
+        </ul>
+
+        <h2><%= t('contact.emailTitle') %></h2>
+        <p class="contact-email-line">
+          <a href="mailto:<%= contactEmail %>" dir="ltr"><%= contactEmail %></a>
+        </p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

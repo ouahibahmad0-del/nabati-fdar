@@ -1,0 +1,5 @@
+# ملف ads.txt — خاصو يكون فجذر الموقع بعد ما تربط AdSense.
+# فهاد المشروع، انسخو لـ public/ads.txt وبدّل pub-XXXXXXXXXXXXXXXX بالمعرف ديالك.
+# ما كاين حتى ads.txt حقيقي دابا، وما كاين حتى ضمان للقبول.
+
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">الزاميوكولكاس — أوراق لامعة على سيقان خضراء</title>
+  <rect width="480" height="360" fill="#f4f9f5"/>
+  <circle cx="240" cy="168" r="128" fill="#e7f2ea"/>
+  <ellipse cx="240" cy="334" rx="86" ry="9" fill="#d8e8dd"/>
+
+  <!-- السيقان -->
+  <g fill="none" stroke="#2f6b46" stroke-width="3.5" stroke-linecap="round">
+    <path d="M236 258c-4-40-14-80-30-116"/>
+    <path d="M245 258c5-40 13-78 27-112"/>
+    <path d="M240 258c0-42-3-78-3-124"/>
+  </g>
+
+  <!-- أوراق الساق اليسرى -->
+  <g fill="#2f6b46">
+    <ellipse cx="218" cy="214" rx="10" ry="17" transform="rotate(-40 218 214)"/>
+    <ellipse cx="212" cy="194" rx="10" ry="17" transform="rotate(-40 212 194)"/>
+    <ellipse cx="207" cy="174" rx="9" ry="16" transform="rotate(-40 207 174)"/>
+    <ellipse cx="203" cy="154" rx="8" ry="14" transform="rotate(-40 203 154)"/>
+  </g>
+  <g fill="#4c9a6c">
+    <ellipse cx="238" cy="210" rx="10" ry="17" transform="rotate(38 238 210)"/>
+    <ellipse cx="232" cy="190" rx="10" ry="17" transform="rotate(38 232 190)"/>
+    <ellipse cx="227" cy="170" rx="9" ry="15" transform="rotate(38 227 170)"/>
+    <ellipse cx="222" cy="152" rx="8" ry="13" transform="rotate(38 222 152)"/>
+  </g>
+
+  <!-- أوراق الساق اليمنى -->
+  <g fill="#57a876">
+    <ellipse cx="262" cy="212" rx="10" ry="17" transform="rotate(38 262 212)"/>
+    <ellipse cx="269" cy="191" rx="10" ry="17" transform="rotate(38 269 191)"/>
+    <ellipse cx="275" cy="171" rx="9" ry="16" transform="rotate(38 275 171)"/>
+    <ellipse cx="280" cy="152" rx="8" ry="14" transform="rotate(38 280 152)"/>
+  </g>
+  <g fill="#2f6b46">
+    <ellipse cx="248" cy="214" rx="9" ry="16" transform="rotate(-38 248 214)"/>
+    <ellipse cx="254" cy="194" rx="9" ry="15" transform="rotate(-38 254 194)"/>
+    <ellipse cx="259" cy="175" rx="8" ry="14" transform="rotate(-38 259 175)"/>
+  </g>
+
+  <!-- أوراق الساق الوسطى -->
+  <g fill="#3c8a5a">
+    <ellipse cx="224" cy="168" rx="8" ry="15" transform="rotate(-34 224 168)"/>
+    <ellipse cx="256" cy="168" rx="8" ry="15" transform="rotate(34 256 168)"/>
+    <ellipse cx="225" cy="142" rx="7" ry="13" transform="rotate(-34 225 142)"/>
+    <ellipse cx="255" cy="142" rx="7" ry="13" transform="rotate(34 255 142)"/>
+    <ellipse cx="237" cy="124" rx="7" ry="12" transform="rotate(-20 237 124)"/>
+  </g>
+
+  <!-- لمعان -->
+  <g fill="#ffffff" opacity="0.22">
+    <ellipse cx="215" cy="210" rx="2.5" ry="7" transform="rotate(-40 215 210)"/>
+    <ellipse cx="265" cy="207" rx="2.5" ry="7" transform="rotate(38 265 207)"/>
+    <ellipse cx="230" cy="188" rx="2.5" ry="7" transform="rotate(38 230 188)"/>
+    <ellipse cx="244" cy="140" rx="2" ry="6" transform="rotate(-34 244 140)"/>
+  </g>
+
+  <!-- الأصيص -->
+  <rect x="168" y="248" width="144" height="22" rx="8" fill="#c98a55"/>
+  <path d="M176 270h128l-13 52a10 10 0 0 1-10 8h-82a10 10 0 0 1-10-8Z" fill="#d9a06c"/>
+  <path d="M186 270h18l-6 58h-8a10 10 0 0 1-10-8Z" fill="#e3b183" opacity="0.65"/>
+  <rect x="196" y="288" width="88" height="3" rx="1.5" fill="#bc7c47" opacity="0.45"/>
+</svg>

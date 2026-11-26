@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">صورة تجريبية مؤقتة</title>
+  <desc id="desc">إطار متقطع مع رسم بسيط لنبتة، مكان صورة حقيقية لاحقاً.</desc>
+  <rect width="480" height="360" fill="#f4f9f5"/>
+  <rect x="18" y="18" width="444" height="324" rx="22" fill="#eef7f0" stroke="#c7ddce" stroke-width="2.5" stroke-dasharray="10 9"/>
+  <ellipse cx="240" cy="296" rx="78" ry="8" fill="#d8e8dd"/>
+  <path d="M240 288V196" stroke="#2f6b46" stroke-width="5" stroke-linecap="round"/>
+  <path d="M240 218c-30 0-52-22-52-52 30 0 52 22 52 52Z" fill="#4caf76"/>
+  <path d="M240 202c22 0 38-18 38-42-22 0-38 18-38 42Z" fill="#2f6b46"/>
+  <path d="M206 288h68l-9 24a9 9 0 0 1-9 7h-32a9 9 0 0 1-9-7Z" fill="#d9a06c"/>
+  <rect x="198" y="278" width="84" height="14" rx="6" fill="#c98a55"/>
+  <g fill="#a3c9b1">
+    <circle cx="118" cy="92" r="6"/>
+    <circle cx="362" cy="112" r="4"/>
+    <circle cx="382" cy="76" r="8"/>
+  </g>
+</svg>

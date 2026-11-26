@@ -1,0 +1,20 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<main id="main">
+  <div class="container container--narrow">
+    <div class="empty-state empty-state--page">
+      <p class="empty-icon" aria-hidden="true">🌵</p>
+      <p class="eyebrow">404</p>
+      <h1><%= t('notfound.title') %></h1>
+      <p><%= t('notfound.text') %></p>
+      <div class="cta-actions">
+        <a class="btn btn--primary" href="/"><%= t('notfound.home') %></a>
+        <a class="btn btn--ghost" href="/plants"><%= t('notfound.allPlants') %></a>
+        <a class="btn btn--ghost" href="/articles"><%= t('notfound.articles') %></a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<%- include('partials/footer') %>
