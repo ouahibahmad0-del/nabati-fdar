@@ -4289,5 +4289,2423 @@
         "solution": "كثرة الماء وعدم التصريف المزيان."
       }
     ]
+  },
+  {
+    "id": "nerium-oleander",
+    "section": "trees",
+    "name": "الدِفلى",
+    "scientificName": "Nerium oleander",
+    "type": "شجرة مزهرة",
+    "aliases": [
+      "diffla"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجرة الدفلى المزهرة في المغرب",
+    "shortDescription": "شجرة قوية كاتحمل العطش والحرارة، معروفة بوردها لحمر ولا الأبيض فزنقي وجنانات المغرب.",
+    "light": {
+      "level": "متوسطة إلى عالية",
+      "short": "شمس مباشرة",
+      "details": "كاتبغى الشمس المباشرة باش تعطي الورد بكثرة."
+    },
+    "watering": {
+      "short": "قليلة",
+      "summer": "مرة فالسيموكة",
+      "winter": "غير الا مطاتش الشتا",
+      "method": "سقي عادي من الفوق"
+    },
+    "soil": "تربة عادية كاعرفوها فالمغرب، كاتصبر حتى للتربة الفقيرة",
+    "difficulty": 1,
+    "difficultyNote": "سهلة بزاف وكتنبت بوحدها فجل المدن المغربية",
+    "humidity": "عادية",
+    "tags": [
+      "outdoor",
+      "resistant"
+    ],
+    "problems": [
+      {
+        "problem": "صفوريان الورق",
+        "solution": "نقص من الما ولا تأكد من تصريف مزيان"
+      }
+    ]
+  },
+  {
+    "id": "bitter-orange",
+    "section": "fruits",
+    "name": "الترنج / النيرم",
+    "scientificName": "Citrus aurantium",
+    "type": "شجرة مثمرة",
+    "aliases": [
+      "l-limon-l-messar",
+      "zahr"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجرة النارنج أو الليمون الحامض البلدي",
+    "shortDescription": "شجرة الزهر ولمصار، أساسية فكل درب ورياض مغربي ريحتها كتعبق فالفصل.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس كاملة",
+      "details": "كاتبغي الشمس مباشرة باش تفضل وتعطي لغلة مزيان."
+    },
+    "watering": {
+      "short": "متوسطة",
+      "summer": "جوج مرات فالسيمانة",
+      "winter": "مرة فالسيمانة",
+      "method": "سقي داير بالجذر"
+    },
+    "soil": "تربة رطبة وغنية بالمواد العضوية",
+    "difficulty": 2,
+    "difficultyNote": "خصها شوية العناية والتسميد فربيع",
+    "humidity": "متوسطة",
+    "tags": [
+      "fruit",
+      "traditional"
+    ],
+    "problems": [
+      {
+        "problem": "طيوح الورد بكري",
+        "solution": "تجنب العطش المفرط ولا التيارات الهوائية القوية"
+      }
+    ]
+  },
+  {
+    "id": "opuntia-ficus-indica",
+    "section": "fruits",
+    "name": "الهندية (الكرموس الهندي)",
+    "scientificName": "Opuntia ficus-indica",
+    "type": "صبار مثمر",
+    "aliases": [
+      "l-hendiya",
+      "karmous-l-hendi"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة الهندية أو الصبر المعمر فالمغرب",
+    "shortDescription": "الصبار المعروف بلغلتو اللذيذة (الهندية)، كايتحمل الجفاف وقاصح بزاف فالطبيعة المغربية.",
+    "light": {
+      "level": "عالية بزاف",
+      "short": "شمس مباشرة",
+      "details": "كاتبغي الشمس الحارقة باش تكبر وتطيب الغلة."
+    },
+    "watering": {
+      "short": "منعدمة تقريباً",
+      "summer": "مرة كل شهرين",
+      "winter": "شتا كافيها",
+      "method": "سقي غير الا نشفت بزاف"
+    },
+    "soil": "تربة رملية ولا صخرية كاتصرف الما دغيا",
+    "difficulty": 1,
+    "difficultyNote": "كتصبر للنسيان و ما كتموتش بسهولة",
+    "humidity": "منخفضة",
+    "tags": [
+      "succulent",
+      "fruit"
+    ],
+    "problems": [
+      {
+        "problem": "حشرة القرمزية",
+        "solution": "استعمل مبيب حشري خاص الا هاجماتها الكرمزية"
+      }
+    ]
+  },
+  {
+    "id": "artemisia-herba-alba",
+    "section": "herbs",
+    "name": "الشيح",
+    "scientificName": "Artemisia herba-alba",
+    "type": "عشبة طبية",
+    "aliases": [
+      "chih"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "عشبة الشيح الصحراوية",
+    "shortDescription": "عشبة مغربية أصيلة ريحتها مجهدة، كادخل فالتصاور والبراد داتاي فالمناطق الجبلية.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "كاتبغى البلايص الحارين والمشمشين."
+    },
+    "watering": {
+      "short": "قليلة بزاف",
+      "summer": "مرة فالعشر ايام",
+      "winter": "شتا كافيها",
+      "method": "رش خفيف"
+    },
+    "soil": "تربة جافة، كلسية ولا صخرية",
+    "difficulty": 1,
+    "difficultyNote": "مكتطلبش ماء ولا عناية كبيرة",
+    "humidity": "منخفضة",
+    "tags": [
+      "herbs",
+      "medicinal"
+    ],
+    "problems": [
+      {
+        "problem": "تعفن الڭريصات",
+        "solution": "قلل من السقي و حطها فبلاصة مشمشة"
+      }
+    ]
+  },
+  {
+    "id": "myrtus-communis",
+    "section": "trees",
+    "name": "الريحان (المرتيرة)",
+    "scientificName": "Myrtus communis",
+    "type": "شجيرة عطرية",
+    "aliases": [
+      "rayhan",
+      "mrtira"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجيرة الريحان المغربية",
+    "shortDescription": "شجيرة دائمية الخضرة بريحتها الطيبة، معروفة فالمغرب ببركتها واستعمالاتها التقليدية.",
+    "light": {
+      "level": "متوسطة إلى عالية",
+      "short": "شمس أو ظل خفيف",
+      "details": "كاتفضل شمس الصباح وشوية الظل فالعشية الحارة."
+    },
+    "watering": {
+      "short": "متوسطة",
+      "summer": "جوج مرات فالسيمانة",
+      "winter": "مرة فالسيمانة",
+      "method": "سقي منتظم"
+    },
+    "soil": "تربة خفيفة و كاتصرف الما مزيان",
+    "difficulty": 2,
+    "difficultyNote": "خصها سقي منتظم فاش تكون صغيرة",
+    "humidity": "متوسطة",
+    "tags": [
+      "aromatic",
+      "outdoor"
+    ],
+    "problems": [
+      {
+        "problem": "جفاف الاطراف",
+        "solution": "رشش الورق بالما فايام الحرارة"
+      }
+    ]
+  },
+  {
+    "id": "coriandrum-sativum",
+    "section": "herbs",
+    "name": "القزبر البلدي (جلجلان)",
+    "scientificName": "Coriandrum sativum",
+    "type": "عشبة ورقية",
+    "aliases": [
+      "quasbour-beldi"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة القزبر",
+    "shortDescription": "ما كاينش شي دار مغربية ما فيهاش القزبر فالحريرة والطهين اليومي.",
+    "light": {
+      "level": "متوسطة",
+      "short": "شمس جزئية",
+      "details": "كاتبغي 4 ل 6 ساعات ديال الشمس فنهار."
+    },
+    "watering": {
+      "short": "منتظمة",
+      "summer": "نهار اه نهار لا",
+      "winter": "جوج مرات فالسيمانة",
+      "method": "سقي خفيف باش ما يطيحش التراب"
+    },
+    "soil": "تربة غنية وخفيفة",
+    "difficulty": 1,
+    "difficultyNote": "دغيا كايطلع من الزريعة",
+    "humidity": "متوسطة",
+    "tags": [
+      "kitchen",
+      "herbs"
+    ],
+    "problems": [
+      {
+        "problem": "طلوع الساق للازهار بسرعة (البولطاج)",
+        "solution": "قص الراس لفوق باش يبقى يخرج الورق"
+      }
+    ]
+  },
+  {
+    "id": "apium-graveolens",
+    "section": "vegetables",
+    "name": "الكرافس البلدي",
+    "scientificName": "Apium graveolens",
+    "type": "خضار ورقي",
+    "aliases": [
+      "kerfs-beldi"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة الكرافس للحريرة",
+    "shortDescription": "رفيق الحريرة المغربية لا غنى عنه، كيعطي بنة ومذاق مميز.",
+    "light": {
+      "level": "متوسطة",
+      "short": "شمس أو ظل جزئي",
+      "details": "كايتحمل الظل شوية ولكن كيبغي الحرارة المعتدلة."
+    },
+    "watering": {
+      "short": "عالية",
+      "summer": "كل نهار فاش تكون سخونة الحال",
+      "winter": "جوج مرات فالسيمانة",
+      "method": "سقي بالزاف حيت كيبغي الرطوبة"
+    },
+    "soil": "تربة رطبة وغنية بالسماد الطبيعي",
+    "difficulty": 2,
+    "difficultyNote": "كيبغي الما ديما ما قطعتيش عليه كينشف",
+    "humidity": "عالية",
+    "tags": [
+      "kitchen",
+      "soup"
+    ],
+    "problems": [
+      {
+        "problem": "صفوريان العروق",
+        "solution": "زيد ليه السماد الغني بالازوت"
+      }
+    ]
+  },
+  {
+    "id": "punica-granatum",
+    "section": "fruits",
+    "name": "الرمان (فصيلة الس, صفري)",
+    "scientificName": "Punica granatum",
+    "type": "شجرة مثمرة",
+    "aliases": [
+      "romman-zri3a"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجرة الرمان المغربية",
+    "shortDescription": "شجرة مباركة معروفة بغلتها الحلوة وحبها لحمر لي كيلمع فالخريف.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "ضروري من الشمس طول النهار باش تطيب الرمانة مزيان."
+    },
+    "watering": {
+      "short": "متوسطة",
+      "summer": "مرتين فالسيمانة",
+      "winter": "بالشتا",
+      "method": "سقي مزيان ففترة الغلة"
+    },
+    "soil": "تربة طينية خفيفة ومزيانة التصريف",
+    "difficulty": 2,
+    "difficultyNote": "كاتحتاج تقليم سنوي فاش توقف الغلة",
+    "humidity": "متوسطة",
+    "tags": [
+      "fruit",
+      "tree"
+    ],
+    "problems": [
+      {
+        "problem": "تشقق الرمان فاش يقرب يطيب",
+        "solution": "حافظ على سقي منتظم وما تبدلش وتيرة الما فجأة"
+      }
+    ]
+  },
+  {
+    "id": "ficus-carica",
+    "section": "fruits",
+    "name": "الكرموس (التين البرتقالي/الاسود)",
+    "scientificName": "Ficus carica",
+    "type": "شجرة مثمرة",
+    "aliases": [
+      "karmous-zin",
+      "tin"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجرة التين الكرموس",
+    "shortDescription": "شجرة كبرنا فظلها، كتعطينا كرموس حلو ولذيذ فصيف فجميع نواحي المغرب.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس كاملة",
+      "details": "كاتبغى الشمس المجهدة باش يعسل الكرموس."
+    },
+    "watering": {
+      "short": "قليلة الى متوسطة",
+      "summer": "مرة فالسيمانة",
+      "winter": "معتمدة على الشتا",
+      "method": "سقي بعيد على الجذع"
+    },
+    "soil": "تربة كلسية ولا رملية عميقة",
+    "difficulty": 1,
+    "difficultyNote": "قوية وكتصبر للحرارة الكبيرة",
+    "humidity": "منخفضة",
+    "tags": [
+      "fruit",
+      "traditional"
+    ],
+    "problems": [
+      {
+        "problem": "طيوح الكرموس باقي خضر",
+        "solution": "نقص من كثرة الما المفاجئ"
+      }
+    ]
+  },
+  {
+    "id": "prunus-dulcis",
+    "section": "fruits",
+    "name": "شجرة اللوز",
+    "scientificName": "Prunus dulcis",
+    "type": "شجرة مثمرة",
+    "aliases": [
+      "louz-atlas"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجرة اللوز المزهرة فالأطلس",
+    "shortDescription": "أول شجرة كتزهر ففصل الربيع فالمغرب، بوردها الأبيض والوردي الجميل.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "كاتبغي الحرارة والشمس باش تكمل نمو اللوز."
+    },
+    "watering": {
+      "short": "قليلة",
+      "summer": "مرة فالعشر ايام فاش تكون صغيرة",
+      "winter": "بالشتا",
+      "method": "سقي عادي"
+    },
+    "soil": "تربة جافة، صخرية ولا كلسية",
+    "difficulty": 2,
+    "difficultyNote": "كتأقلم دغيا مع المناخ الجاف",
+    "humidity": "منخفضة",
+    "tags": [
+      "fruit",
+      "spring"
+    ],
+    "problems": [
+      {
+        "problem": "ديدان قشرة اللوز",
+        "solution": "استعمل مبيد وقائي ففترة العقد"
+      }
+    ]
+  },
+  {
+    "id": "phoenix-dactylifera",
+    "section": "trees",
+    "name": "نخلة التمر (الخلط/المجهول)",
+    "scientificName": "Phoenix dactylifera",
+    "type": "نخلة مثمرة",
+    "aliases": [
+      "nakhl",
+      "tamer"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نخلة التمر فواحات المغرب",
+    "shortDescription": "سيدة الواحات المغربية، رمز الكرم والعطاء فجنوبنا العزيز.",
+    "light": {
+      "level": "عالية بزاف",
+      "short": "شمس حارقة",
+      "details": "عاشقة للشمس والحرارة المفرطة."
+    },
+    "watering": {
+      "short": "منتظمة",
+      "summer": "جوج مرات فالسيمانة",
+      "winter": "مرة فالسيمانة",
+      "method": "سقي غارق فالحوض"
+    },
+    "soil": "تربة رملية عميقة جيدة التصريف",
+    "difficulty": 1,
+    "difficultyNote": "كتتحمل العطش والملوحة بشكل عجيب",
+    "humidity": "منخفضة",
+    "tags": [
+      "tree",
+      "oasis"
+    ],
+    "problems": [
+      {
+        "problem": "سوسة النخل",
+        "solution": "مراقبة دورية ورش مبيد خاص بالوقاية"
+      }
+    ]
+  },
+  {
+    "id": "prunus-persica",
+    "section": "fruits",
+    "name": "الخوخ البلدي",
+    "scientificName": "Prunus persica",
+    "type": "شجرة مثمرة",
+    "aliases": [
+      "khokh-moulay"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجرة الخوخ المزهرة",
+    "shortDescription": "شجرة مثمرة كتعطينا خوخ معسل ورطب فصيف فالمناطق المعتدلة.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "خصها الشمس مزيان باش تحلى الغلة."
+    },
+    "watering": {
+      "short": "منتظمة",
+      "summer": "جوج لثلاث مرات فالسيمانة",
+      "winter": "مرة فالسيمانة",
+      "method": "سقي دائرى"
+    },
+    "soil": "تربة خفيفة غنية وجيدة التصريف",
+    "difficulty": 3,
+    "difficultyNote": "كتأثر بالبرد القارس فالربيع وكتطلب عناية بالتقليم",
+    "humidity": "متوسطة",
+    "tags": [
+      "fruit",
+      "summer"
+    ],
+    "problems": [
+      {
+        "problem": "تجعد الورق (لابلوك)",
+        "solution": "رش مبيد نحاسي قبل خروج الورق فالفترة الباردة"
+      }
+    ]
+  },
+  {
+    "id": "citrus-reticulata",
+    "section": "fruits",
+    "name": "المندلينا (اللوسيس)",
+    "scientificName": "Citrus reticulata",
+    "type": "شجرة مثمرة",
+    "aliases": [
+      "mandarina",
+      "l-carmous-sghir"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجرة المندلينا المحملة بالثمار",
+    "shortDescription": "فاكهة الشتاء بامتياز، ريحة زهرها كتحمق وفيتامين سي ديالها حاضر ديما.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس كاملة",
+      "details": "كاتبغي الشمس باش تطيب الحبة وتولي حلوة."
+    },
+    "watering": {
+      "short": "منتظمة",
+      "summer": "جوج مرات فالسيمانة",
+      "winter": "مرة فالسيمانة",
+      "method": "سقي منتظم ومزيان"
+    },
+    "soil": "تربة طينية رملية غنية وخفيفة",
+    "difficulty": 2,
+    "difficultyNote": "كتطلب تسميد منتظم وري دائم",
+    "humidity": "متوسطة",
+    "tags": [
+      "fruit",
+      "winter"
+    ],
+    "problems": [
+      {
+        "problem": "تساقط الاوراق الصغار",
+        "solution": "تأكد من نقص الحديد وضيف سيلاتي الحديد للتربة"
+      }
+    ]
+  },
+  {
+    "id": "chamaerops-humilis",
+    "section": "trees",
+    "name": "الدوم (النخيل القزمي)",
+    "scientificName": "Chamaerops humilis",
+    "type": "نخلة برية",
+    "aliases": [
+      "doum",
+      "jmar"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة الدوم البرية المغربية",
+    "shortDescription": "النخل البري البلدي لي كينبت بوحده فالغابات والجبال، معروف بأوراقه المجدولة (القفاف والصرامي).",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "كاتصبر للشمس المجهدة والجفاف الشديد."
+    },
+    "watering": {
+      "short": "منعدمة",
+      "summer": "طبيعية بالشتا",
+      "winter": "طبيعية",
+      "method": "ما كتحتاجش سقي بشري تقريبا"
+    },
+    "soil": "أي نوع تربة، حتى القاسية والصخرية",
+    "difficulty": 1,
+    "difficultyNote": "نبتة برية صلبة جداً وماكتمرضش بسهولة",
+    "humidity": "منخفضة",
+    "tags": [
+      "native",
+      "wild"
+    ],
+    "problems": [
+      {
+        "problem": "تعفن الجذور من كثرة الما",
+        "solution": "تجنب سقيها وخلها تاخد المطر الطبيعي فقط"
+      }
+    ]
+  },
+  {
+    "id": "salvia-officinalis",
+    "section": "herbs",
+    "name": "السالسية / المريمية",
+    "scientificName": "Salvia officinalis",
+    "type": "عشبة عطرية",
+    "aliases": [
+      "salmiya"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "عشبة السالمية المغربية",
+    "shortDescription": "السالمية الحبيبة ديال اتاي فالمغرب، ريحتها طيبة وفوائدها الطبية كتيرة.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "كاتبغى الشمس طوال النهار باش تخرج الزيوت العطرية."
+    },
+    "watering": {
+      "short": "قليلة",
+      "summer": "مرة فالسيمانة",
+      "winter": "غير الا نشفت الارض",
+      "method": "سقي خفيف فجنب النبتة"
+    },
+    "soil": "تربة رملية جافة وخفيفة",
+    "difficulty": 1,
+    "difficultyNote": "كاتحمل العطش مزيان وما كاتبغيش الغرق",
+    "humidity": "منخفضة",
+    "tags": [
+      "herbs",
+      "tea"
+    ],
+    "problems": [
+      {
+        "problem": "صفوريان وموت الساق",
+        "solution": "قلل السقي وتأكد بلي التراب كتصرف الما دغيا"
+      }
+    ]
+  },
+  {
+    "id": "artemisia-absinthium",
+    "section": "herbs",
+    "name": "الشيبة",
+    "scientificName": "Artemisia absinthium",
+    "type": "عشبة عطرية",
+    "aliases": [
+      "chiba"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "عشبة الشيبة لتاي",
+    "shortDescription": "سيدة أتاي ففصل الشتاء فالمغرب، بريحتها القوية والدافية لي كتسخن العظام.",
+    "light": {
+      "level": "متوسطة إلى عالية",
+      "short": "شمس جزئية",
+      "details": "كاتفضل الشمس ولكن ماشي الحارقة بزاف فصيف."
+    },
+    "watering": {
+      "short": "قليلة",
+      "summer": "جوج مرات فالسيمانة باعتدال",
+      "winter": "شتا كافيها",
+      "method": "سقي بحذر"
+    },
+    "soil": "تربة خفيفة ومزيانة التصريف",
+    "difficulty": 2,
+    "difficultyNote": "كتأثر بزاف بالما الكتير وكتموت دغيا الا غرقت",
+    "humidity": "منخفضة",
+    "tags": [
+      "herbs",
+      "winter"
+    ],
+    "problems": [
+      {
+        "problem": "ذبول النبتة كاملة (تعفن)",
+        "solution": "توقف عن السقي فوراً وقطع لغصان الميتة"
+      }
+    ]
+  },
+  {
+    "id": "thymus-vulgaris",
+    "section": "herbs",
+    "name": "الزعتر البلدي",
+    "scientificName": "Thymus vulgaris",
+    "type": "عشبة عطرية طبية",
+    "aliases": [
+      "zaatar-beldi"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "عشبة الزعتر البري الجبلي",
+    "shortDescription": "عشبة جبلية مغربية بامتياز، دوا لكل مرض ومذاقها رائع فالأكل وأتاي.",
+    "light": {
+      "level": "عالية بزاف",
+      "short": "شمس مباشرة",
+      "details": "كاتبغى الحرارة والشمس باش تقوى وتطلق الريحة."
+    },
+    "watering": {
+      "short": "منعدمة لقلة",
+      "summer": "مرة فالعشر ايام",
+      "winter": "بالشتا فقط",
+      "method": "سقي خفيف فاش تنشف الارض بالكامل"
+    },
+    "soil": "تربة فقيرة، جافة وصخرية",
+    "difficulty": 1,
+    "difficultyNote": "كاتصبر للجفاف ومكتطلبش بزاف دالجهد",
+    "humidity": "منخفضة",
+    "tags": [
+      "herbs",
+      "mountain"
+    ],
+    "problems": [
+      {
+        "problem": "تعفن الجذور",
+        "solution": "نقلها لتربة رملية ونقص السقي"
+      }
+    ]
+  },
+  {
+    "id": "rosmarinus-officinalis",
+    "section": "herbs",
+    "name": "الأزير (إكليل الجبل)",
+    "scientificName": "Salvia rosmarinus",
+    "type": "عشبة عطرية",
+    "aliases": [
+      "azir",
+      "romarin-sauvage"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة الأزير البرية",
+    "shortDescription": "عشبة دائمة الخضرة كتنبت بوحدها فجبال المغرب، ريحتها كاتنعش وكتدخل فعدة وصفات.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "عاشقة للشمس ومكتصبرش للظل الداكن."
+    },
+    "watering": {
+      "short": "قليلة جدا",
+      "summer": "مرة فالسيمانة فاش تكون صغيرة",
+      "winter": "بالطبيعة",
+      "method": "سقي باعتدال"
+    },
+    "soil": "تربة خفيفة رملية أو كلسية",
+    "difficulty": 1,
+    "difficultyNote": "ساهلة بزاف وماكتطلبش عناية",
+    "humidity": "منخفضة",
+    "tags": [
+      "herbs",
+      "aromatic"
+    ],
+    "problems": [
+      {
+        "problem": "موت الاغصان التحتانية",
+        "solution": "قم بتقليم خفيف لفوق باش يدخل الضوء للداخل"
+      }
+    ]
+  },
+  {
+    "id": "pelargonium-graveolens",
+    "section": "house",
+    "name": "العطرشة المغربية",
+    "scientificName": "Pelargonium graveolens",
+    "type": "نبتة عطرية منزلية",
+    "aliases": [
+      "l3atrcha",
+      "atrchah"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة العطرشة فالشجم فالمغرب",
+    "shortDescription": "النبتة لي ما ختاتش شي شجم فالمغرب، ريحتها كتحمق وكتسم أتاي وتطرد الناموس.",
+    "light": {
+      "level": "متوسطة إلى عالية",
+      "short": "شمس الصباح أو ظل خفيف",
+      "details": "كاتبغى الضوء الساطع بلا شمس حارقة فصيف."
+    },
+    "watering": {
+      "short": "متوسطة",
+      "summer": "جوج مرات فالسيمانة",
+      "winter": "مرة فالسيمانة",
+      "method": "سقي حتى يبدا يخرج الما من التحت"
+    },
+    "soil": "تربة خفيفة وغنية بالسماد",
+    "difficulty": 1,
+    "difficultyNote": "ساهلة فالتكثار وكتعيش سنين",
+    "humidity": "متوسطة",
+    "tags": [
+      "house",
+      "aromatic"
+    ],
+    "problems": [
+      {
+        "problem": "صفوريان الورق التحتاني",
+        "solution": "حيد الورق الميت ونقص شوية من الما"
+      }
+    ]
+  },
+  {
+    "id": "jasminum-polyanthum",
+    "section": "house",
+    "name": "الياسمين البلدي (الـْـفُـول)",
+    "scientificName": "Jasminum polyanthum",
+    "type": "متسلقة مزهرة",
+    "aliases": [
+      "yasmin",
+      "foul-maghrebi"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "متسلقة الياسمين الأبيض",
+    "shortDescription": "ملكة البالكونات المغربية، بريحتها العطرة البيضاء لي كتسحر العشية.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة لجزئية",
+      "details": "كاتبغي الشمس باش تدير الورد بكثرة."
+    },
+    "watering": {
+      "short": "منتظمة",
+      "summer": "جوج لثلاث مرات فالسيمانة",
+      "winter": "مرة فالسيمانة",
+      "method": "سقي منتظم ومزيان"
+    },
+    "soil": "تربة رطبة وغنية بالسماد العضوي",
+    "difficulty": 2,
+    "difficultyNote": "كاتحتاج دعامة أو صور باش تسلق عليه",
+    "humidity": "متوسطة",
+    "tags": [
+      "climber",
+      "fragrant"
+    ],
+    "problems": [
+      {
+        "problem": "قلة الازهار",
+        "solution": "تأكد بلي النبتة كتاخد شمس كافية فنهار"
+      }
+    ]
+  },
+  {
+    "id": "bougainvillea-glabra",
+    "section": "house",
+    "name": "البوجنفيلية (الـْمُـلَـيْـحَـة)",
+    "scientificName": "Bougainvillea glabra",
+    "type": "متسلقة مزهرة",
+    "aliases": [
+      "bougainvillea",
+      "moulay-brahim"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة البوجنفيلية الوردية فديور المغرب",
+    "shortDescription": "الزينة الحاضرة فجدران الديور المغربية بواناتها الزاهية (موف، وردي، أحمر).",
+    "light": {
+      "level": "عالية بزاف",
+      "short": "شمس مباشرة طوال اليوم",
+      "details": "كل ما كانت الشمس، كل ما عطات الورد كتر."
+    },
+    "watering": {
+      "short": "متوسطة",
+      "summer": "مرتين فالسيمانة",
+      "winter": "مرة فالسيمانة",
+      "method": "سقي غارق وعميق"
+    },
+    "soil": "تربة عادية ومزيانة التصريف",
+    "difficulty": 1,
+    "difficultyNote": "قوية وكتتحمل الحرارة والعطش",
+    "humidity": "منخفضة",
+    "tags": [
+      "climber",
+      "colorful"
+    ],
+    "problems": [
+      {
+        "problem": "طيوح الورد دغيا",
+        "solution": "تجنب تحريك النبتة بزاف ولا تغير بلاصتها فجأة"
+      }
+    ]
+  },
+  {
+    "id": "lippia-citriodora",
+    "section": "herbs",
+    "name": "اللويزة",
+    "scientificName": "Aloysia citrodora",
+    "type": "عشبة عطرية",
+    "aliases": [
+      "lwiza"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة اللويزة الطرية",
+    "shortDescription": "عشبة الهدوء والنعاس فالمغرب، كاس ديال اللويزة بالليل كيحيد التعب والعياء.",
+    "light": {
+      "level": "متوسطة إلى عالية",
+      "short": "شمس مباشرة أو ظل خفيف",
+      "details": "كاتبغي الشمس ولكن تحميها من الحرارة المفرطة فصيف."
+    },
+    "watering": {
+      "short": "منتظمة",
+      "summer": "جوج لثلاث مرات فالسيمانة",
+      "winter": "فترة السبات كتقلل الما",
+      "method": "سقي غارق فاش ينشف السطح"
+    },
+    "soil": "تربة غنية ورطبة شيئاً ما",
+    "difficulty": 2,
+    "difficultyNote": "كتطيح ورقها فالفصل البارد ولكن كتنوض من جديد فربيع",
+    "humidity": "متوسطة",
+    "tags": [
+      "herbs",
+      "relaxing"
+    ],
+    "problems": [
+      {
+        "problem": "جفاف الاوراق فصيف",
+        "solution": "زيد من وتيرة السقي ورشها برذاذ الما فالعشية"
+      }
+    ]
+  },
+  {
+    "id": "hibiscus-rosa-sinensis",
+    "section": "house",
+    "name": "الهيبسيسكوس (الورد الصيني)",
+    "scientificName": "Hibiscus rosa-sinensis",
+    "type": "شجيرة مزهرة",
+    "aliases": [
+      "hibiscus",
+      "ward-sini"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجيرة الورد الصيني الحمراء",
+    "shortDescription": "وردة بواناتها الكبيرة والحمراء أو الصفراء، كتعطي جمالية كبيرة للجنان والبالكون.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "كاتبغى الشمس الساطع باش تدير الورد بكثرة."
+    },
+    "watering": {
+      "short": "عالية",
+      "summer": "كل نهار فايام الحر",
+      "winter": "جوج مرات فالسيمانة",
+      "method": "سقي غارق"
+    },
+    "soil": "تربة غنية بالسماد وخفيفة",
+    "difficulty": 2,
+    "difficultyNote": "كتطلب سقي منتظم وتسميد ففترة النمو",
+    "humidity": "عالية",
+    "tags": [
+      "house",
+      "flower"
+    ],
+    "problems": [
+      {
+        "problem": "سقوط البراعم قبل ما تحل",
+        "solution": "حافظ على رطوبة ثابتة وما تخليهاش تعطش نهائياً"
+      }
+    ]
+  },
+  {
+    "id": "lavandula-angustifolia",
+    "section": "herbs",
+    "name": "الخزامى (اللافندر)",
+    "scientificName": "Lavandula angustifolia",
+    "type": "عشبة عطرية",
+    "aliases": [
+      "lavande",
+      "khuzama"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "حقل الخزامى البنفسجي",
+    "shortDescription": "عشبة بنفسجية بريحتها المهدئة، معروفة فالمغرب للاستعمالات العطرة ولحفظ الحوايج.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة كاملة",
+      "details": "عاشقة للشمس والهواء الطري الجبلي."
+    },
+    "watering": {
+      "short": "قليلة جدا",
+      "summer": "مرة فالسيمانة",
+      "winter": "شتا كافيها",
+      "method": "سقي خفيف من التحت"
+    },
+    "soil": "تربة جافة، رملية ومزيانة التصريف",
+    "difficulty": 1,
+    "difficultyNote": "مكتتحملش الغرق نهائياً، خص تراب ناشف",
+    "humidity": "منخفضة",
+    "tags": [
+      "herbs",
+      "fragrant"
+    ],
+    "problems": [
+      {
+        "problem": "موت النبتة من الوسط",
+        "solution": "قم بتقليم النبتة مور ما تسالي الورد باش تجدد"
+      }
+    ]
+  },
+  {
+    "id": "laurus-nobilis",
+    "section": "trees",
+    "name": "سيدنا موسى (رند)",
+    "scientificName": "Laurus nobilis",
+    "type": "شجرة عطرية",
+    "aliases": [
+      "sidna-moussa",
+      "rend"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجرة سيدنا موسى أو الرند",
+    "shortDescription": "ورق سيدنا موسى أساسي فالطاجين والمرقة المغربية، شجرة قوية ودائمة الخضرة.",
+    "light": {
+      "level": "متوسطة إلى عالية",
+      "short": "شمس أو ظل جزئي",
+      "details": "كاتصبر للشمس والظل بجوج."
+    },
+    "watering": {
+      "short": "متوسطة",
+      "summer": "مرة لمرتين فالسيمانة",
+      "winter": "بالشتا",
+      "method": "سقي عادي"
+    },
+    "soil": "تربة عادية متوازنة التصريف",
+    "difficulty": 1,
+    "difficultyNote": "ساهلة بزاف فالعناية ومكتمرضش دغيا",
+    "humidity": "متوسطة",
+    "tags": [
+      "kitchen",
+      "tree"
+    ],
+    "problems": [
+      {
+        "problem": "بقع سوداء فالعفن",
+        "solution": "نقص من الما وتأكد من تهوية الشجرة"
+      }
+    ]
+  },
+  {
+    "id": "phoenix-canariensis",
+    "section": "trees",
+    "name": "النخل الكناري (العرسة)",
+    "scientificName": "Phoenix canariensis",
+    "type": "نخلة زينة",
+    "aliases": [
+      "nakhl-kanari",
+      "3arsa"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نخلة الزينة الكنارية الكبيرة",
+    "shortDescription": "النخلة الكبيرة اللي كتزين الشوارع والحدائق الكبرى فالمجد والابهة المغربية.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "كاتبغي الشمس المفتوحة والواسعة."
+    },
+    "watering": {
+      "short": "منتظمة",
+      "summer": "مرتين فالسيمانة",
+      "winter": "مرة فالسيمانة",
+      "method": "سقي غارق فالحوض"
+    },
+    "soil": "تربة عميقة وصالحة لكلشي",
+    "difficulty": 1,
+    "difficultyNote": "قوية جداً وكتتحمل حتى البرد المعتدل",
+    "humidity": "متوسطة",
+    "tags": [
+      "tree",
+      "gardens"
+    ],
+    "problems": [
+      {
+        "problem": "اصفرار السعف التحتاني",
+        "solution": "عادي، قم بقطع السعف الميت من القاعدة بقصاصة خاصة"
+      }
+    ]
+  },
+  {
+    "id": "cupressus-sempervirens",
+    "section": "trees",
+    "name": "السرو (العرعار الرفيع)",
+    "scientificName": "Cupressus sempervirens",
+    "type": "شجرة صنوبرية",
+    "aliases": [
+      "sarw",
+      "arar"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجار السرو العمودي فالمقابر والحدائق",
+    "shortDescription": "شجرة طويلة عامودية كتعطي هيبة للحدائق والمقابر فالمغرب، دائمية الخضرة.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "كاتبغى الشمس باش تبقا عامودية وقوية."
+    },
+    "watering": {
+      "short": "قليلة",
+      "summer": "مرة فالسيمانة فاش تكون صغيرة",
+      "winter": "معتمدة على المطر",
+      "method": "سقي عادي بعيد على الجذع"
+    },
+    "soil": "تربة عادية، رملية ولا كلسية",
+    "difficulty": 1,
+    "difficultyNote": "شجرة صبورة ومكتطلبش بزاف دالمجهود",
+    "humidity": "منخفضة",
+    "tags": [
+      "tree",
+      "evergreen"
+    ],
+    "problems": [
+      {
+        "problem": "جفاف الجانب فاش تكون متقاطعة",
+        "solution": "قم بتقليم الفروع الميتة وحافظ على مسافة بين الأشجار"
+      }
+    ]
+  },
+  {
+    "id": "mentha-pulegium",
+    "section": "herbs",
+    "name": "الفليو البلدي",
+    "scientificName": "Mentha pulegium",
+    "type": "عشبة عطرية طبية",
+    "aliases": [
+      "fliyow"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "عشبة الفليو لبرد الشتاء",
+    "shortDescription": "الدوا ديال البرد والسعال فالمغرب، أتاي بالفليو كيدفي الصدر ويحيد الضيق.",
+    "light": {
+      "level": "متوسطة",
+      "short": "شمس الصباح أو ظل جزئي",
+      "details": "كاتفضل البلايص الرطبة والمضللة شيئاً ما."
+    },
+    "watering": {
+      "short": "عالية",
+      "summer": "كل نهار فاش تكون سخونة الحال",
+      "winter": "مرتين فالسيمانة",
+      "method": "سقي غارق ححيت كيبغي الرطوبة بحال النعناع"
+    },
+    "soil": "تربة غنية، رطبة وثقيلة شوية",
+    "difficulty": 1,
+    "difficultyNote": "دغيا كينتشر بحال النعناع الا صاب الما",
+    "humidity": "عالية",
+    "tags": [
+      "herbs",
+      "medicinal"
+    ],
+    "problems": [
+      {
+        "problem": "هجوم المن (البق)",
+        "solution": "رش النبتة بالما وصابون بلدي خفيف"
+      }
+    ]
+  },
+  {
+    "id": "allium-sativum-green",
+    "section": "vegetables",
+    "name": "الثومة الخضراء (الْبَـازُول)",
+    "scientificName": "Allium sativum",
+    "type": "خضار بصلي",
+    "aliases": [
+      "touma-khadra"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة الثوم الأخضر الطري",
+    "shortDescription": "أوراق الثوم الطرية لي كتعطي بنة خيالية فالطواجن والمرقة المغربية.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "كاتبغي الشمس باش البصلة لتحت تكبر مزيان."
+    },
+    "watering": {
+      "short": "متوسطة",
+      "summer": "مرتين فالسيمانة",
+      "winter": "حسب المطر",
+      "method": "سقي باعتدال ونقص مع قرب الحصاد"
+    },
+    "soil": "تربة خفيفة ومزيانة التصريف",
+    "difficulty": 1,
+    "difficultyNote": "سهلة الزراعة من فصوص الثوم مباشرة",
+    "humidity": "متوسطة",
+    "tags": [
+      "kitchen",
+      "vegetables"
+    ],
+    "problems": [
+      {
+        "problem": "تعفن الرأس لتحت",
+        "solution": "قلل السقي فاش تبان لك النبتة كبرات"
+      }
+    ]
+  },
+  {
+    "id": "punica-granatum-nana",
+    "section": "house",
+    "name": "الرمان الصغير (رمان الزينة)",
+    "scientificName": "Punica granatum nana",
+    "type": "شجيرة زينة مصغرة",
+    "aliases": [
+      "rommana-sghira"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجيرة الرمان الصغير فالمركن",
+    "shortDescription": "نسخة مصغرة من شجرة الرمان، كاتعيش فالماركن فالبلكون وكتعطي رمان صغير وزوين.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس مباشرة",
+      "details": "ضروري من الشمس باش تزهر وتعطي لغلة فالبلكون."
+    },
+    "watering": {
+      "short": "متوسطة",
+      "summer": "جوج مرات فالسيمانة",
+      "winter": "مرة فالسيمانة",
+      "method": "سقي حتى ينشف السطح"
+    },
+    "soil": "تربة مركن غنية ومزيانة التصريف",
+    "difficulty": 2,
+    "difficultyNote": "ممتازة للمبتدئين لي عندهم بلكون مشمش",
+    "humidity": "متوسطة",
+    "tags": [
+      "house",
+      "balcony"
+    ],
+    "problems": [
+      {
+        "problem": "سقوط الورق فالفصل البارد",
+        "solution": "عادي، راه شجيرة كتساقط ورقها فالفصل البارد وكترجع تنوض فربيع"
+      }
+    ]
+  },
+  {
+    "id": "golden-pothos",
+    "section": "house",
+    "name": "البوتس الذهبي",
+    "scientificName": "Epipremnum aureum 'Golden'",
+    "type": "نبتة متسلقة داخلية",
+    "aliases": [
+      "البوتس المذهب"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة البوتس الذهبي بأوراقها القلبية الملونة",
+    "shortDescription": "نبتة داخلية ساهلة بزاف فالعناية وأوراقها كاطيح بحال شي شلال زوين.",
+    "light": {
+      "level": "متوسطة",
+      "short": "كاتبغي ضوء ساطع ماشي مباشر",
+      "details": "كتبغي بلاصة ضاوية مزيان ولكن بعيدة على الشمس الحارقة باش ما يتحرقوش ورقاتها."
+    },
+    "watering": {
+      "short": "سقيها ملي تنشف الأرض مزيان",
+      "details": "فالصيف سقيها مرة فالسيمانة وفالشتوة قلال السقي حتى تنشف التربة تماماً."
+    },
+    "soil": "تربة خفيفة ومزيانة التصريف بحال الخليط ديال البيتموت البيرلايت.",
+    "difficulty": 1,
+    "difficultyNote": "ساهلة بزاف للمبتدئين وما كاتموتش دغيا.",
+    "humidity": "متوسطة، وكاتعجبها الرشيشة بالماء فالصيف.",
+    "tags": [
+      "beginner",
+      "indoor",
+      "air-purifying"
+    ],
+    "problems": [
+      {
+        "problem": "صفوريان الوراق",
+        "solution": "الزيادة فالسقي، نقص من الما وخلي التربة تنشف."
+      }
+    ]
+  },
+  {
+    "id": "english-ivy",
+    "section": "house",
+    "name": "اللبلاب الإنجليزي",
+    "scientificName": "Hedera helix",
+    "type": "نبتة متسلقة",
+    "aliases": [
+      "اللباب",
+      "عشبة اللبلاب"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة اللبلاب الإنجليزي المتسلقة بأوراق مفصصة",
+    "shortDescription": "نبتة متسلقة كادير ديكور واعر فوق الحيوط ولا فالبلكونات.",
+    "light": {
+      "level": "ساطع",
+      "short": "ضوء غير مباشر",
+      "details": "كاتبغي الضوء بزاف ولكن بعيد على الشمس المباشرة باش تحافظ على اللون ديالها."
+    },
+    "watering": {
+      "short": "تربة رطبة بلا غرق",
+      "details": "سقيها ملي تبان ليك الطبقة الفوقانية تنشات."
+    },
+    "soil": "تربة غنية بالمواد العضوية وخفيفة.",
+    "difficulty": 2,
+    "difficultyNote": "كاتبغي مراقبة شوية باش ما تنشفش ليها التربة بزاف.",
+    "humidity": "عالية، كاتبغي الرش بالماء فالفصول الساخنة.",
+    "tags": [
+      "indoor",
+      "climbing"
+    ],
+    "problems": [
+      {
+        "problem": "سقوط الأوراق",
+        "solution": "نقص فالحرارة ولا الجفاف ديال التربة."
+      }
+    ]
+  },
+  {
+    "id": "peace-lily",
+    "section": "house",
+    "name": "زنبق السلام",
+    "scientificName": "Spathiphyllum wallisii",
+    "type": "نبتة أزهار داخلية",
+    "aliases": [
+      "سباتيفيلوم",
+      "الوردة البيضاء"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة زنبق السلام بأوراقها الخضراء وأزهارها البيضاء",
+    "shortDescription": "نبتة كتفاجئك بورد بيض زوين وكتقول ليك وقتاش خاصها الما ملي كتطيح راسها.",
+    "light": {
+      "level": "منخفضة إلى متوسطة",
+      "short": "ظل خفيف وضوء خافت",
+      "details": "كتعيش مزيان فالإضاءة القليلة وكاتهرب من الشمس المباشرة."
+    },
+    "watering": {
+      "short": "بانتظام بلا غرق",
+      "details": "سقيها ملي تبدا تدلى شوية راه ديك الساعة كتعلمك أنها عطشانة."
+    },
+    "soil": "تربة خفيفة ومغذية تحافظ على الرطوبة شوية.",
+    "difficulty": 1,
+    "difficultyNote": "كاتعبر على راسها فالعطش داكشي علااش ساهلة فالفهم.",
+    "humidity": "عالية، مزيان ترش بالما من حين لأخر.",
+    "tags": [
+      "beginner",
+      "flowering",
+      "air-purifying"
+    ],
+    "problems": [
+      {
+        "problem": "أوراق صفراء",
+        "solution": "إما كتر بزاف ديال الما ولا الضوء زايد على اللزوم."
+      }
+    ]
+  },
+  {
+    "id": "zz-raven",
+    "section": "house",
+    "name": "الزاميوكولكاس الأسود",
+    "scientificName": "Zamioculcas zamiifolia 'Raven'",
+    "type": "نبتة داخلية",
+    "aliases": [
+      "الزاميا الكحلة"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة الزاميوكولكاس بأوراقها السوداء اللامعة",
+    "shortDescription": "نسخة كحلة وفخمة ديال الزاميا، صبارية وكتصبر لظروف الصعيبة.",
+    "light": {
+      "level": "منخفضة إلى ساطع",
+      "short": "كاتصبر لجميع أنواع الضوء",
+      "details": "مزيان فالبلايص اللي فيها الضوء قليل بحال الصالونات والمكاتب."
+    },
+    "watering": {
+      "short": "قليلة بزاف",
+      "details": "سقيها مرة فالعام ولا فالشهر، المهم تنشف الأرض مزيان عاد سقيها."
+    },
+    "soil": "تربة صبارية مخلطة مزيان وكتصرف الما دغيا.",
+    "difficulty": 1,
+    "difficultyNote": "صعييبة تموت، خاصك تتعمد تغرقها باش تمرض.",
+    "humidity": "منخفضة، ما كتهمش الرطوبة بزاف.",
+    "tags": [
+      "beginner",
+      "low-light",
+      "indoor"
+    ],
+    "problems": [
+      {
+        "problem": "تعفن الجذور",
+        "solution": "كثرة السقي، قطع العفونة وخليها تنشف."
+      }
+    ]
+  },
+  {
+    "id": "croton",
+    "section": "house",
+    "name": "الكروتون",
+    "scientificName": "Codiaeum variegatum",
+    "type": "نبتة ملونة",
+    "aliases": [
+      "كروتون",
+      "أوراق النار"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة الكروتون بأوراق ملونة بالأصفر والأحمر والأخضر",
+    "shortDescription": "نبتة بأوراق مخلطة بالألوان بحال الطلما, كتعطي جمالية واصالة للدار.",
+    "light": {
+      "level": "ساطع",
+      "short": "ضوء ساطع بزاف باش تحافظ على الألوان",
+      "details": "كل ما لقات الضوء الساطع، كل ما كانت الألوان ديالها زاهية ومشرقة."
+    },
+    "watering": {
+      "short": "بانتظام دون إفراط",
+      "details": "سقيها ملي تنشف النص الفوقاني ديال التربة."
+    },
+    "soil": "تربة غنية وخفيفة ومزيانة التصريف.",
+    "difficulty": 3,
+    "difficultyNote": "كتطلب عناية مستمرة وما كتحملش تبدل بلاصتها دغيا.",
+    "humidity": "عالية بزاف، خاصها الرش ديما بالما.",
+    "tags": [
+      "colorful",
+      "indoor"
+    ],
+    "problems": [
+      {
+        "problem": "طيحان الوراق",
+        "solution": "تغيير البلاصة فجأة ولا التيرا جو بارد بزاف."
+      }
+    ]
+  },
+  {
+    "id": "calathea",
+    "section": "house",
+    "name": "كالايثيا",
+    "scientificName": "Calathea ornata",
+    "type": "نبتة ورقية",
+    "aliases": [
+      "نبتة الصلاة"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة كالايثيا بخطوط وردية على أوراقها",
+    "shortDescription": "كتجمع وراقها بالليل بحال الا كتصلي، ووراقها مزوقين بخطوط فنانة.",
+    "light": {
+      "level": "متوسطة",
+      "short": "ظل خفيف وبعيد على الشمس",
+      "details": "الشمس المحرقة كتحرق ليها دوك الخطوط الزوينين فوراقها."
+    },
+    "watering": {
+      "short": "تربة رطبة بلا ما تغرق",
+      "details": "سقيها بماء نقي (خال من الكلور إلا أمكن) وبانتظام."
+    },
+    "soil": "تربة خفيفة غنية بالبيتموت.",
+    "difficulty": 4,
+    "difficultyNote": "كاتشرط شوية فنوعية الما والجو ديال الدار.",
+    "humidity": "عالية جداً، كاتحتاج بخاخ ماء ديما.",
+    "tags": [
+      "pet-friendly",
+      "indoor"
+    ],
+    "problems": [
+      {
+        "problem": "حواف ناشفة وبنية",
+        "solution": "نقص الرطوبة فجو البيت أو الماء فيه الكلو."
+      }
+    ]
+  },
+  {
+    "id": "radish",
+    "section": "vegetables",
+    "name": "الفجل",
+    "scientificName": "Raphanus sativus",
+    "type": "خضار جذرية",
+    "aliases": [
+      "الفجل الأحمر"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "جذور الفجل الأحمر الطازجة",
+    "shortDescription": "خضرة دغيا كتوجد، ما كتعطلش فالتكبير وكتعطي مذاق حار زوين فالسلطات.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة",
+      "details": "كاتحتاج الشمس المباشرة مدة 6 ساعات فنهار على الأقل."
+    },
+    "watering": {
+      "short": "منتظم ومستمر",
+      "details": "سقيها باعتدال باش ما تشققش الحبة ديال الفجل فالتكبير."
+    },
+    "soil": "تربة رملية خفيفة وسهلة باش تكبر فيها الجذور بسلام.",
+    "difficulty": 1,
+    "difficultyNote": "من أسرع الخضار فالحصاد (حوالي 3 أسابيع).",
+    "humidity": "عادية",
+    "tags": [
+      "fast-growing",
+      "edible"
+    ],
+    "problems": [
+      {
+        "problem": "الجذور ما كبراتش وبقات غي الوراق",
+        "solution": "الظل بزاف أو الزرعة متقاربة بزاف."
+      }
+    ]
+  },
+  {
+    "id": "turnip",
+    "section": "vegetables",
+    "name": "اللفت",
+    "scientificName": "Brassica rapa",
+    "type": "خضار جذرية",
+    "aliases": [
+      "اللفت الأبيض",
+      "اللفت الأصفر"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "حبات اللفت الطازجة",
+    "shortDescription": "خضرة أساسية فالمطبخ المغربي وبالخصوص فالكسكس والحريرة.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس كاملة",
+      "details": "كتبغي البلايص المشمشة مزيان باش تعطي محصول زوين."
+    },
+    "watering": {
+      "short": "سقي منتظم",
+      "details": "خاص التربة تبقى شابعة ما باعتدال بلا غرق."
+    },
+    "soil": "تربة عميقة ومزيانة التصريف.",
+    "difficulty": 2,
+    "difficultyNote": "ساهلة فالزراعة فالفصول الباردة.",
+    "humidity": "عادية",
+    "tags": [
+      "edible",
+      "winter-crop"
+    ],
+    "problems": [
+      {
+        "problem": "طعم مر",
+        "solution": "العطش بزاف أثناء فترة النمو."
+      }
+    ]
+  },
+  {
+    "id": "cauliflower",
+    "section": "vegetables",
+    "name": "القرنبيط",
+    "scientificName": "Brassica oleracea var. botrytis",
+    "type": "خضار ورقية وزهرية",
+    "aliases": [
+      "الشيفلور"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة القرنبيط أو الشيفلور الأبيض",
+    "shortDescription": "الشيفلور الغني بالفيتامينات، كيعشق البرد وكيكبر مزيان فالشتوة.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة",
+      "details": "كتبغي الشمس المباشرة باش تتفرع الراس ديالها مزيان."
+    },
+    "watering": {
+      "short": "سقي وافر ومنتظم",
+      "details": "خاصها تشرب الما مزيان حيت كبرها كيحتاج السقي ديما."
+    },
+    "soil": "تربة غنية بالسماد العดوي ومحفورة مزيان.",
+    "difficulty": 3,
+    "difficultyNote": "كتأخد وقت طويل شوية فالتكبير مقارنة بالخضار الاخرى.",
+    "humidity": "متوسطة إلى عالية",
+    "tags": [
+      "edible",
+      "winter-crop"
+    ],
+    "problems": [
+      {
+        "problem": "ظهور دود فالوراق",
+        "solution": "استعمل مبيدات طبيعية بحال الصابون البلدي والما."
+      }
+    ]
+  },
+  {
+    "id": "broccoli",
+    "section": "vegetables",
+    "name": "البروكلي",
+    "scientificName": "Brassica oleracea var. italica",
+    "type": "خضار زهرية",
+    "aliases": [
+      "البروكولي"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "رؤوس البروكلي الخضراء الطازجة",
+    "shortDescription": "الخضار الخارقة المفيدة لصحة والجسم، كتعشق الطقس البارد.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة",
+      "details": "6 ساعات فنهار ديال الشمس كافية باش يعطيك رؤوس ممتازة."
+    },
+    "watering": {
+      "short": "ري منتظم",
+      "details": "ما تخليش التربة تنشف ليها بزاف باش ما تنشفش الوردة."
+    },
+    "soil": "تربة خصبة، غنية وجيدة التصريف.",
+    "difficulty": 2,
+    "difficultyNote": "ساهلة إلا تدارت فالفصل المناسب (الخريف والشتوة).",
+    "humidity": "معتدلة",
+    "tags": [
+      "edible",
+      "healthy"
+    ],
+    "problems": [
+      {
+        "problem": "تفتح الوردة بالزربة",
+        "solution": "الحرارة المرتفعة بزاف."
+      }
+    ]
+  },
+  {
+    "id": "sweet-corn",
+    "section": "vegetables",
+    "name": "الذرة الحلوة",
+    "scientificName": "Zea mays",
+    "type": "حبوب / خضار",
+    "aliases": [
+      "الكوما",
+      "الذرة"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبات الذرة بأكحاله الذهبية",
+    "shortDescription": "نبتة طويلة كتعطينا عرانين الذرة الحلوة اللذيذة.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس كاملة وقوية",
+      "details": "كتبغي الشمس الحية طيلة النهار باش تنضج الحبوب مزيان."
+    },
+    "watering": {
+      "short": "سقي مكثف وقت الإزهار",
+      "details": "ضروري تشرب مزيان خصوصاً فاش تبغي تعمر العرانين."
+    },
+    "soil": "تربة عميقة وغنية بزاف بالمواد المغذية.",
+    "difficulty": 2,
+    "difficultyNote": "كتطلب مساحة شوية واسعة فالزراعة.",
+    "humidity": "عادية",
+    "tags": [
+      "edible",
+      "summer-crop"
+    ],
+    "problems": [
+      {
+        "problem": "ضعف التلقيح والعرانين خاوية",
+        "solution": "زرعها فمجموعات متقاربة ماشي فصف واحد طويل باش يوقع التلقيح بالرياح."
+      }
+    ]
+  },
+  {
+    "id": "pumpkin",
+    "section": "vegetables",
+    "name": "القرع العسلي",
+    "scientificName": "Cucurbita moschata",
+    "type": "خضار زاحفة",
+    "aliases": [
+      "القرعة الحمراء",
+      "اليقطين"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "قرع عسلي كبير ولونه برتقالي",
+    "shortDescription": "قرعة حمراء كبيرة كتفرش فالأرض وتعطينا حبات لذاذ بزاف.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة",
+      "details": "كتبغي بلاصة واسعة ومشمشة مزيان."
+    },
+    "watering": {
+      "short": "سقي وفير وثقيل",
+      "details": "وراقها الكبار كيطلبوا كمية مهمة ديال الما."
+    },
+    "soil": "تربة غنية جداً ومدعمة بالسماد البلدي.",
+    "difficulty": 2,
+    "difficultyNote": "كاتحتاج مساحة كبيرة فالتوساع.",
+    "humidity": "متوسطة",
+    "tags": [
+      "edible",
+      "vining"
+    ],
+    "problems": [
+      {
+        "problem": "تعفن القرعة الصغيرة",
+        "solution": "عدم وجود تهوية مزيان أو ملامستها للتربة الرطبة مباشرة (حط تحتها لوحة ولا بلاستيك)."
+      }
+    ]
+  },
+  {
+    "id": "plum",
+    "section": "fruits",
+    "name": "البرقوق",
+    "scientificName": "Prunus domestica",
+    "type": "شجرة مثمرة",
+    "aliases": [
+      "العاصمي",
+      "النجاصة"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "ثمار البرقوق البنفسجية على الشجرة",
+    "shortDescription": "شجرة البرقوق المثمرة بغلة بنين وحموضة خفيفة منعشة.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة",
+      "details": "كتبغي الضوء والشمس باش تحمر الثمار وتطيب مزيان."
+    },
+    "watering": {
+      "short": "سقي منتظم ففترة الإثمار",
+      "details": "تجنب تعطيش الشجرة فاش تكون كبرت الغلة."
+    },
+    "soil": "تربة خصبة، عميقة وخالية من الملوحة الزائدة.",
+    "difficulty": 2,
+    "difficultyNote": "ساهلة فالتكيف مع المناخ المغربي.",
+    "humidity": "معتدلة",
+    "tags": [
+      "fruit-tree",
+      "edible"
+    ],
+    "problems": [
+      {
+        "problem": "دود الثمار",
+        "solution": "استعمال المصائد الفرمونية أو العلاج الوقائي فالساعة المناسبة."
+      }
+    ]
+  },
+  {
+    "id": "pear",
+    "section": "fruits",
+    "name": "الإجاص",
+    "scientificName": "Pyrus communis",
+    "type": "شجرة مثمرة",
+    "aliases": [
+      "البارودي",
+      "التشامل"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "ثمار الإجاص الناضجة على الأغصان",
+    "shortDescription": "شجرة الإجاص العريقة اللي كتنتج فاكهة حلوة وغنية بالماء.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة",
+      "details": "تفضل البلايص المشمشة والمحمية من الرياح القوية."
+    },
+    "watering": {
+      "short": "منتظم ومتوازن",
+      "details": "ما كتحملش الجفاف الطويل ولا الغرق الزائد."
+    },
+    "soil": "تربة طينية خصبة ورطبة بلا ما تكون غارقة.",
+    "difficulty": 3,
+    "difficultyNote": "كتطلب عناية ضد بعض الأمراض الفطرية ففصل الربيع.",
+    "humidity": "متوسطة",
+    "tags": [
+      "fruit-tree",
+      "edible"
+    ],
+    "problems": [
+      {
+        "problem": "اللفحة النارية",
+        "solution": "قص الأغصان المصابة وتعقيم المقص بانتظام."
+      }
+    ]
+  },
+  {
+    "id": "cherry",
+    "section": "fruits",
+    "name": "الكرز",
+    "scientificName": "Prunus avium",
+    "type": "شجرة مثمرة",
+    "aliases": [
+      "الخوخ السعيد",
+      "حب الملوك"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "ثمار الكرز الحمراء اللامعة",
+    "shortDescription": "شجرة حب الملوك، فاكهة فاخرة بلون أحمر جذاب ומذاق لذيذ.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة",
+      "details": "كتبغي شمس الصباح والنهار كامل باش تحمر الحبات مزيان."
+    },
+    "watering": {
+      "short": "ري منتظم بدون انقطاع",
+      "details": "العطش كيهبط الغلة وكخلي الحبات يشقاو فاش يطيبو."
+    },
+    "soil": "تربة غنية، خفيفة ومزيانة التصريف.",
+    "difficulty": 3,
+    "difficultyNote": "تحتاج ساعات برودة فالفصل البارد باش تخرج الورد مزيان.",
+    "humidity": "معتدلة",
+    "tags": [
+      "fruit-tree",
+      "edible"
+    ],
+    "problems": [
+      {
+        "problem": "الطيور كتكل الكرز",
+        "solution": "استعمل شبك واقي فوق الشجرة فاش يطيب الحبا."
+      }
+    ]
+  },
+  {
+    "id": "loquat",
+    "section": "fruits",
+    "name": "البشملة",
+    "scientificName": "Eriobotrya japonica",
+    "type": "شجرة مثمرة",
+    "aliases": [
+      "الميزمور",
+      "الزعبول"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "ثمار البشملة الصفراء الناضجة على الشجرة",
+    "shortDescription": "شجرة الزعبول بأوراقها الكبار وثمارها الصفراء الحلوة والحامضة فبداية الربيع.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس كاملة",
+      "details": "كتتحمل حتى الظل الخفيف ولكن الشمس كتعطي غلة أحسن."
+    },
+    "watering": {
+      "short": "متوسط إلى منتظم",
+      "details": "مقاومة للجفاف نسبياً فالمناطق اللي فيها رطوبة طبيعية."
+    },
+    "soil": "تربة متكيّفة مع جل الأنواع بشرط التصريف المزيان.",
+    "difficulty": 1,
+    "difficultyNote": "من أسهل الأشجار المثمرة فالعناية ومقاومة للأمراض.",
+    "humidity": "متوسطة",
+    "tags": [
+      "fruit-tree",
+      "evergreen"
+    ],
+    "problems": [
+      {
+        "problem": "بقع بنية فالثمار",
+        "solution": "زيادة رطوبة الجو أو نقص في التهوية."
+      }
+    ]
+  },
+  {
+    "id": "walnut",
+    "section": "fruits",
+    "name": "الجوز",
+    "scientificName": "Juglans regia",
+    "type": "شجرة مثمرة ضخمة",
+    "aliases": [
+      "الاعكاعك",
+      "الكركاع"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "ثمار الجوز بقشرتها الخضراء واليابسة",
+    "shortDescription": "شجرة الكركاع العملاقة، غنية بالمواد المفيدة للذات والدماغ.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة بالكامل",
+      "details": "كتبغي مساحة فين تفرع وتضربها الشمس من كل جهة."
+    },
+    "watering": {
+      "short": "سقي وفير فالسنوات الأولى وبعدها تعتمد على الجذور العميقة",
+      "details": "كتبغي الما بزاف وقت تكبير الكركاع."
+    },
+    "soil": "تربة عميقة، خصبة وخالية من الملوحة.",
+    "difficulty": 2,
+    "difficultyNote": "كتطلب الصبر حيت كتاخد وقت باش تبدا تعطي الغلة.",
+    "humidity": "معتدلة",
+    "tags": [
+      "tree",
+      "nuts"
+    ],
+    "problems": [
+      {
+        "problem": "صفران الأوراق فقمة الشجرة",
+        "solution": "نقص مادة الزنك فالتبربة."
+      }
+    ]
+  },
+  {
+    "id": "dill",
+    "section": "herbs",
+    "name": "الشبت",
+    "scientificName": "Anethum graveolens",
+    "type": "عشبة عطرية",
+    "aliases": [
+      "الشبت",
+      "البسباس الكاذب"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "أوراق الشبت الخضراء الرفيعة",
+    "shortDescription": "عشبة برائحة مميزة وأوراق رقيقة بحال الريش، زوينة فالحوت والمشاوي.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة",
+      "details": "كتبغي 6 ساعات ديال الشمس فالنهار باش تعطي رغوة وعطر قوي."
+    },
+    "watering": {
+      "short": "سقي منتظم ومعتدل",
+      "details": "ما تخليش التربة تنشف بزاف باش ما تنشفش العشبة بالزربة."
+    },
+    "soil": "تربة خفيفة ومزيانة التصريف.",
+    "difficulty": 1,
+    "difficultyNote": "دغيا كتنبت من البذرة وساهلة فالبلكون.",
+    "humidity": "معتدلة",
+    "tags": [
+      "herb",
+      "aromatic"
+    ],
+    "problems": [
+      {
+        "problem": "ميلان الساق وضعفه",
+        "solution": "نقص ضوء الشمس."
+      }
+    ]
+  },
+  {
+    "id": "marjoram",
+    "section": "herbs",
+    "name": "المردقوش",
+    "scientificName": "Origanum majorana",
+    "type": "عشبة عطرية",
+    "aliases": [
+      "الدوش",
+      "المرزنجوش"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "أوراق المردقوش العطرية الخضراء",
+    "shortDescription": "عشبة الدوش المغربية الأصيلة، ريحتها طاغية ومفيدة فالشاي والتهدئة.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس كاملة",
+      "details": "كتبغي البلايص الحارة والمشمشة مزيان."
+    },
+    "watering": {
+      "short": "قليل إلى متوسط",
+      "details": "كاتحمل العطش مزيان، سقيها غير ملي تنشف الأرض تماماً."
+    },
+    "soil": "تربة رملية جافة ومزيانة التصريف.",
+    "difficulty": 1,
+    "difficultyNote": "صبارية وماتحتاجش كثرة الما.",
+    "humidity": "منخفضة",
+    "tags": [
+      "herb",
+      "medicinal"
+    ],
+    "problems": [
+      {
+        "problem": "تعفن الجذور ورائحة كريهة",
+        "solution": "كثرة السقي والماء الراكد فالتربة."
+      }
+    ]
+  },
+  {
+    "id": "lemongrass",
+    "section": "herbs",
+    "name": "عشب الليمون",
+    "scientificName": "Cymbopogon citratus",
+    "type": "عشبة عطرية معمرة",
+    "aliases": [
+      "الويزة الهندية",
+      "عشبة اللويزة"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "أوراق عشبة الليمون الطويلة الطازجة",
+    "shortDescription": "عشبة طويلة برائحة الحامض والليمون، ممتازة للشاي وديتوكس.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة",
+      "details": "كاتعشق الشمس القوية والحرارة."
+    },
+    "watering": {
+      "short": "سقي وفير ومنتظم",
+      "details": "حيت كتكبر بزاف، كاتبغي الما يكفيها خصوصاً فايام الصيف."
+    },
+    "soil": "تربة غنية، رطبة ومزيانة التصريف.",
+    "difficulty": 1,
+    "difficultyNote": "ساهلة فالتكبير وكاتكبر بسرعة فالمناخ الدافئ.",
+    "humidity": "متوسطة إلى عالية",
+    "tags": [
+      "herb",
+      "aromatic"
+    ],
+    "problems": [
+      {
+        "problem": "أوراق ناشفة من التحت",
+        "solution": "قص دوك الوراق الناشفين وخلي الشجيرة تتنفس."
+      }
+    ]
+  },
+  {
+    "id": "tarragon",
+    "section": "herbs",
+    "name": "الطرخون",
+    "scientificName": "Artemisia dracunculus",
+    "type": "عشبة عطرية",
+    "aliases": [
+      "الطرخون الفرنسي"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "أوراق الطرخون الخضراء الرفيعة",
+    "shortDescription": "عشبة عندها مذاق كيشبه لليانسون، كتعطي نكهة خاصة للأطباق والصلصات.",
+    "light": {
+      "level": "متوسطة إلى ساطع",
+      "short": "شمس معتدلة",
+      "details": "كتفضل الشمس فالصباح وظل خفيف فالعشية فالمناطق الحارة بزاف."
+    },
+    "watering": {
+      "short": "معتدل عند جفاف التربة",
+      "details": "تجنب غرق التربة بالماء."
+    },
+    "soil": "تربة رملية خفيفة وجيدة التصريف.",
+    "difficulty": 2,
+    "difficultyNote": "خصها تربة ناشفة شوية باش تعيش مزيان.",
+    "humidity": "منخفضة",
+    "tags": [
+      "herb",
+      "culinary"
+    ],
+    "problems": [
+      {
+        "problem": "اصفرار الأوراق",
+        "solution": "التربة فيها ما بزاف ولا ما كاتصرفش."
+      }
+    ]
+  },
+  {
+    "id": "oregano",
+    "section": "herbs",
+    "name": "الأوريجانو",
+    "scientificName": "Origanum vulgare",
+    "type": "عشبة عطرية",
+    "aliases": [
+      "الزعتر البري الحقيقي",
+      "أوريغانو"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "أوراق الأوريجانو الخضراء الصغيرة",
+    "shortDescription": "عشبة عطرية لا غنى عنها فوق البيتزا والمشاوي، ريحتها مجهدة وزوينة.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة طوال اليوم",
+      "details": "كل ما كانت الشمس، كل ما تركزات الريحة الطيبة فالعشبة."
+    },
+    "watering": {
+      "short": "قليل، خليها حتى تنشف الأرض عاد سقيها",
+      "details": "مقاومة للجفاف وماكاتحملش الغرق."
+    },
+    "soil": "تربة فقيرة أو عادية ولكن ضروري تكون كاتصرف الما دغيا.",
+    "difficulty": 1,
+    "difficultyNote": "قوية بزاف وماكاتطلبش جهد كبير.",
+    "humidity": "منخفضة",
+    "tags": [
+      "herb",
+      "aromatic"
+    ],
+    "problems": [
+      {
+        "problem": "ساق طويل وضعيف بدون ورق",
+        "solution": "نقص ضوء الشمس."
+      }
+    ]
+  },
+  {
+    "id": "peppermint",
+    "section": "herbs",
+    "name": "النعناع الفلفلي",
+    "scientificName": "Mentha × piperita",
+    "type": "عشبة عطرية",
+    "aliases": [
+      "النعناع الحار",
+      "النعناع الأسود"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "أوراق النعناع الفلفلي الخضراء الداكنة",
+    "shortDescription": "نوع قوي ديال النعناع بريحة المنثول المنعشة بزاف، ممتاز للشاي والوصفات.",
+    "light": {
+      "level": "متوسطة إلى ساطع",
+      "short": "شمس جزئية",
+      "details": "كاتعيش مزيان فالشمس وحتى فالظلال الخفيفة."
+    },
+    "watering": {
+      "short": "سقي مكثف وديما رطب",
+      "details": "عاشق للما، ما تحاولش تخلي التربة تنشف عليه بزاف."
+    },
+    "soil": "تربة غنية، رطبة ومزيانة بالمغذيات.",
+    "difficulty": 1,
+    "difficultyNote": "كينتشر بسرعة فائقة بحال العشب.",
+    "humidity": "عالية",
+    "tags": [
+      "herb",
+      "aromatic"
+    ],
+    "problems": [
+      {
+        "problem": "هجوم الحشرات المنية",
+        "solution": "رش الأوراق بماء وصابون طبيعي."
+      }
+    ]
+  },
+  {
+    "id": "eucalyptus",
+    "section": "trees",
+    "name": "اليوكاسبتوس",
+    "scientificName": "Eucalyptus globulus",
+    "type": "شجرة غابوية معمرة",
+    "aliases": [
+      "الكالبتوس",
+      "ايكاليبتوس"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "أغصان وأوراق شجرة اليوكاسبتوس الطويلة",
+    "shortDescription": "شجرة عملاقة برائحة نفاذة مفيدة للجهاز التنفسي، كطرد الحشرات.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة كاملة",
+      "details": "كتبغي البلايص المفتوحة والشمس القوية."
+    },
+    "watering": {
+      "short": "وفير فالصغر ومعتمد على الجذور فالببر",
+      "details": "كاتشرب الما بزاف وتعتبر مصفاة طبيعية للمناطق الرطبة."
+    },
+    "soil": "تتأقلم مع جل أنواع التربة حتى القاسية منها.",
+    "difficulty": 1,
+    "difficultyNote": "قوية بزاف وكتكبر بصورة سريعة.",
+    "humidity": "منخفضة إلى معتدلة",
+    "tags": [
+      "tree",
+      "medicinal"
+    ],
+    "problems": [
+      {
+        "problem": "النمو السريع والسيطرة الصعبة",
+        "solution": "ازرعها فمكان واسع بعيد على أنابيب الماء."
+      }
+    ]
+  },
+  {
+    "id": "olive-tree",
+    "section": "trees",
+    "name": "شجرة الزيتون البري",
+    "scientificName": "Olea europaea var. sylvestris",
+    "type": "شجرة مباركة",
+    "aliases": [
+      "الزبوج",
+      "الزيتون البري"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "أغصان شجرة الزيتون البري بأوراقها الفضية",
+    "shortDescription": "الزبوج المغربي الأصيل، شجرة صبارية ومباركة كتحمل أقسى الظروف.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة طوال النهار",
+      "details": "عاشقة للشمس والحرارة وما عندها مشكل مع الجو الناشف."
+    },
+    "watering": {
+      "short": "قليل جداً بعد التجذر",
+      "details": "مقاومة ممتازة للجفاف، كيكفيها ما الشتوية."
+    },
+    "soil": "تربة رملية أو كلسية جافة وجيدة التصريف.",
+    "difficulty": 1,
+    "difficultyNote": "من أصلب وأعمر الأشجار فالمغرب.",
+    "humidity": "منخفضة",
+    "tags": [
+      "tree",
+      "mediterranean"
+    ],
+    "problems": [
+      {
+        "problem": "ذبابة الزيتون",
+        "solution": "مكافحة وقائية فرمونية فالفصل المناسب."
+      }
+    ]
+  },
+  {
+    "id": "acacia",
+    "section": "trees",
+    "name": "السنط أو الأكاسيا",
+    "scientificName": "Acacia tortilis",
+    "type": "شجرة ظل",
+    "aliases": [
+      "الطلح",
+      "أكاسيا"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "شجرة الأكاسيا الصحراوية بأغصانها المفرودة",
+    "shortDescription": "شجرة مقاومة للجفاف والحرارة، كتعطي ظل كبير وشكل صحراوي جميل.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس قوية ومباشرة",
+      "details": "متأقلمة تماماً مع الشمس الحارقة."
+    },
+    "watering": {
+      "short": "قليل جداً",
+      "details": "ما كاتحتاجش السقي نهائياً من غير مياه الأمطار فاش تكبر."
+    },
+    "soil": "تربة رملية، قاسية أو حصوية.",
+    "difficulty": 1,
+    "difficultyNote": "مستدامة وماتحتاجش أي مجهود بشري فالعناية.",
+    "humidity": "منخفضة",
+    "tags": [
+      "tree",
+      "drought-tolerant"
+    ],
+    "problems": [
+      {
+        "problem": "الأشواك الحادة",
+        "solution": "حذر فاش تقرب ليها ولا تقلمها."
+      }
+    ]
+  },
+  {
+    "id": "willow-tree",
+    "section": "trees",
+    "name": "الصفصاف الباكي",
+    "scientificName": "Salix babylonica",
+    "type": "شجرة مائية وزينة",
+    "aliases": [
+      "الصفصاف",
+      "شجرة الوادي"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "أغصان شجرة الصفصاف المنسدلة قرب الماء",
+    "shortDescription": "شجرة رومانسية بأغصان طويلة منسدلة نحو الأرض، كتعشق البلايص القريبة من الما.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس كاملة إلى ظل خفيف",
+      "details": "كتبغي البلايص الضاوية بزاف قرب الوديان والبحيرات."
+    },
+    "watering": {
+      "short": "وفير وكثير باستمرار",
+      "details": "عاشقة للرطوبة والماء والتربة الفازكة ديما."
+    },
+    "soil": "تربة رطبة، طينية وغنية بالمواد العضوية.",
+    "difficulty": 2,
+    "difficultyNote": "خصها ديما السقى وتكون قريبة لشي مصدر ماء.",
+    "humidity": "عالية",
+    "tags": [
+      "tree",
+      "water-loving"
+    ],
+    "problems": [
+      {
+        "problem": "الجذور كتحفر وتقطع أنابيب الصرف",
+        "solution": "لا تزرعها قرب قنوات الماء أو أساسات الدار."
+      }
+    ]
+  },
+  {
+    "id": "fig-tree-wild",
+    "section": "trees",
+    "name": "التين البري",
+    "scientificName": "Ficus carica var. caprificus",
+    "type": "شجرة مثمرة وبرية",
+    "aliases": [
+      "الذكور",
+      "الكرموس البري"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "أوراق ثمار التين البري",
+    "shortDescription": "نوع بري ديال التين، أساسي لتلقيح الكرموس العادي ومقاوم للظروف القاسية.",
+    "light": {
+      "level": "ساطع",
+      "short": "شمس مباشرة بالكامل",
+      "details": "كتبغي الشمس الحارقة وما عندها مشكل."
+    },
+    "watering": {
+      "short": "قليل جداً",
+      "details": "تعتمد على الأمطار وقادرة تتحمل الجفاف العطش."
+    },
+    "soil": "تتأقلم مع جميع أنواع التربة حتى الصخرية والصلبة.",
+    "difficulty": 1,
+    "difficultyNote": "قوية بزاف وكاتنبت بوحدها فالمناطق الجبلية المغربية.",
+    "humidity": "منخفضة",
+    "tags": [
+      "tree",
+      "wild"
+    ],
+    "problems": [
+      {
+        "problem": "كثرة الأفرع العشوائية",
+        "solution": "تقليم خفيف كل عام لتنظيم شكل الشجرة."
+      }
+    ]
+  },
+  {
+    "id": "chinese-money-plant",
+    "section": "house",
+    "name": "نبتة العملة الصينية",
+    "scientificName": "Pilea peperomioides",
+    "type": "نبتة داخلية",
+    "aliases": [
+      "بايليا",
+      "نبتة الفلوس"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة العملة الصينية بأوراقها الدائرية",
+    "shortDescription": "نبتة زوينة بأوراق دائرية كتشبه للعملات المعدنية، كاتحتاج إضاءة مزيانة وتتسقى فاش تنشف الأرض.",
+    "light": {
+      "level": "متوسطة إلى ساطعة",
+      "short": "إضاءة غير مباشرة",
+      "details": "كتعشق الضوء الساطع ولكن بلا شمس مباشرة باش ما تحرقش أوراقها."
+    },
+    "watering": {
+      "short": "فاش تنشف الأرض",
+      "summer": "مرة كل أسبوع",
+      "winter": "مرة كل أسبوعين",
+      "method": "سقيها مزيان حتي يخرج الماء من قاع الاصيص."
+    },
+    "soil": "تربة خفيفة ومزيانة التصريف ديال الماء.",
+    "difficulty": 2,
+    "difficultyNote": "سهلة للعناية ولكن خاص الرد البال للسقي.",
+    "humidity": "متوسطة",
+    "tags": [
+      "beginner",
+      "indoor"
+    ],
+    "problems": [
+      {
+        "problem": "سقوط الأوراق",
+        "solution": "قلل من السقي وتأكد أن الأرض كتنشف بين السقية والأخرى."
+      }
+    ]
+  },
+  {
+    "id": "dracaena-marginata",
+    "section": "house",
+    "name": "الدراكينا مرجيناتا",
+    "scientificName": "Dracaena marginata",
+    "type": "نبتة داخلية",
+    "aliases": [
+      "شجرة التنين"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة الدراكينا مرجيناتا بأوراقها الطويلة المخططة",
+    "shortDescription": "شجرة داخلية طويلة بأوراق رقيقة محددة بالأحمر، كتضيف لمسة جمالية وعصرية للدار.",
+    "light": {
+      "level": "متوسطة",
+      "short": "ضوء ساطع غير مباشر",
+      "details": "كاتصبر حتى للضوء القليل ولكن كتعيش حسن فضوء مزيان."
+    },
+    "watering": {
+      "short": "ناشفة شوية",
+      "summer": "مرة كل أسبوعين",
+      "winter": "مرة كل 3 أسابيع",
+      "method": "تتسقى بانتظام وتخلي الأرض تنشف مزيان فالفترات الفاصلة."
+    },
+    "soil": "تربة رملية جيدة التصريف.",
+    "difficulty": 1,
+    "difficultyNote": "كاتتحمل بزاف ومكتطلبش بزاف ديال المقابل.",
+    "humidity": "منخفضة إلى متوسطة",
+    "tags": [
+      "beginner",
+      "air-purifying"
+    ],
+    "problems": [
+      {
+        "problem": "صفار الأوراق",
+        "solution": "غالباً بسبب كثرة الماء، نقص من السقي."
+      }
+    ]
+  },
+  {
+    "id": "areca-palm",
+    "section": "house",
+    "name": "نخلة الأريكا",
+    "scientificName": "Dypsis lutescens",
+    "type": "نبتة داخلية",
+    "aliases": [
+      "نخلة الصالة"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نخلة الأريكا الخضراء",
+    "shortDescription": "نخلة داخلية معروفة بأوراقها الموزعة بحال الريش، كتنقي الهواء وكتعطي جو طري فالدور.",
+    "light": {
+      "level": "ساطعة",
+      "short": "ضوء قوي ومباشر شوية",
+      "details": "كتفضل الضوء القوي ولكن بعيد على الشمس الحارقة."
+    },
+    "watering": {
+      "short": "رطبة دائماً",
+      "summer": "مرتين في الأسبوع",
+      "winter": "مرة في الأسبوع",
+      "method": "حافظ على التربة رطبة بلا ما تغرق."
+    },
+    "soil": "تربة غنية بالسماد العضوي.",
+    "difficulty": 3,
+    "difficultyNote": "كتحتاج شوية ديال المراقبة فالسقي والرطوبة.",
+    "humidity": "عالية",
+    "tags": [
+      "indoor",
+      "large"
+    ],
+    "problems": [
+      {
+        "problem": "احتراق أطراف الأوراق",
+        "solution": "نقص من الرطوبة الجافة ورش الأوراق بالماء."
+      }
+    ]
+  },
+  {
+    "id": "dieffenbachia",
+    "section": "house",
+    "name": "الديفنباخية",
+    "scientificName": "Dieffenbachia seguine",
+    "type": "نبتة داخلية",
+    "aliases": [
+      "نبتة الصمت",
+      "دمعة البكاء"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة الديفنباخية بأوراقها المزركشة",
+    "shortDescription": "نبتة داخلية بأوراق كبيرة مزركشة بالأخضر والأبيض، زوينة بزاف للصالونات.",
+    "light": {
+      "level": "متوسطة",
+      "short": "ضوء غير مباشر",
+      "details": "كتبغي الضوء الساطع بلا شمس مباشرة باش تبقا الألوان زاهية."
+    },
+    "watering": {
+      "short": "عند جفاف السطح",
+      "summer": "مرة كل أسبوع",
+      "winter": "مرة كل 10 أيام",
+      "method": "سقيها باعتدال وخلي الطبقة لفوق تنشف."
+    },
+    "soil": "تربة خصبة وجيدة التصريف.",
+    "difficulty": 2,
+    "difficultyNote": "سهلة ولكن العصارة ديالها سامة خاص الرد البال من الولاد والحيوانات.",
+    "humidity": "متوسطة إلى عالية",
+    "tags": [
+      "indoor",
+      "toxic"
+    ],
+    "problems": [
+      {
+        "problem": "بهتان الألوان",
+        "solution": "النبتة كتحتاج ضوء أكثر، قربها للشجم."
+      }
+    ]
+  },
+  {
+    "id": "rosemary-bush",
+    "section": "herbs",
+    "name": "الأزير البري",
+    "scientificName": "Salvia rosmarinus 'Prostratus'",
+    "type": "عشبة",
+    "aliases": [
+      "اليازير المتسلق"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "نبتة الأزير المتدلية",
+    "shortDescription": "نوع من الأزير كينمو بشكل متدلي، ممتاز لتزيين الجدران والبلكونات بريحة زكية.",
+    "light": {
+      "level": "عالية",
+      "short": "شمس كاملة",
+      "details": "كتعشق الشمس المباشرة طوال النهار."
+    },
+    "watering": {
+      "short": "جاف إلى معتدل",
+      "summer": "مرة أسبوعياً",
+      "winter": "نادراً",
+      "method": "تتسقى غير فاش تنشف الأرض تماماً."
+    },
+    "soil": "تربة رملية وجافة ومزيانة التصريف.",
+    "difficulty": 1,
+    "difficultyNote": "مقاوم ممتاز للعطش والشمس القوية.",
+    "humidity": "منخفضة",
+    "tags": [
+      "herbs",
+      "drought-tolerant"
+    ],
+    "problems": [
+      {
+        "problem": "تعفن الجذور",
+        "solution": "زيادة في الماء، اترك التربة تجف تماماً."
+      }
+    ]
+  },
+  {
+    "id": "lemon-verbena",
+    "section": "herbs",
+    "name": "لويزة الحامض",
+    "scientificName": "Aloysia triphylla",
+    "type": "عشبة",
+    "aliases": [
+      "اللويزة العطرية"
+    ],
+    "image": "/images/placeholder.svg",
+    "imageAlt": "أوراق اللويزة الخضراء العطرية",
+    "shortDescription": "عشبة غنية عن التعريف فالمغرب، أوراقها كتصنع أحلى وألذ تاي مهدي للأعصاب.",
+    "light": {
+      "level": "ساطعة",
+      "short": "شمس مباشرة",
+      "details": "كتعشق الشمس والضوء القوي باش تعطي أوراق كثيفة."
+    },
+    "watering": {
+      "short": "منتظم",
+      "summer": "مرتين أسبوعياً",
+      "winter": "قليل",
+      "method": "سقي بانتظام وماتخليش الأرض تعطش بزاف فالفصل الحار."
+    },
+    "soil": "تربة خصبة و رطبة وجيدة التصريف.",
+    "difficulty": 2,
+    "difficultyNote": "كتفقد أوراقها فالفصل البارد ولكن كتساقط وتعاود تنبت فربيع.",
+    "humidity": "متوسطة",
+    "tags": [
+      "herbs",
+      "tea"
+    ],
+    "problems": [
+      {
+        "problem": "تساقط الأوراق فالبدية",
+        "solution": "عادي فالفصل البارد، ستعود للنمو قريباً."
+      }
+    ]
   }
 ]
