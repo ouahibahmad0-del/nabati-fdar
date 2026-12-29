@@ -31,6 +31,13 @@
           <h1><%= plant.name %></h1>
           <p class="scientific latin" dir="ltr"><%= plant.scientificName %></p>
           <p class="lead"><%= plant.shortDescription %></p>
+          <% const shareUrl = 'https://nabati-fdar.vercel.app/plants/' + plant.id; %>
+          <% const shareText = plant.name + ' - ' + plant.shortDescription; %>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin:14px 0">
+            <a href="https://wa.me/?text=<%= encodeURIComponent(shareText + ' ' + shareUrl) %>" target="_blank" rel="noopener" style="background:#25D366;color:#fff;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700">【entity-WhatsApp¦canonical_name=WhatsApp】</a>
+            <a href="https://www.facebook.com/sharer/sharer.php?u=<%= encodeURIComponent(shareUrl) %>" target="_blank" rel="noopener" style="background:#1877F2;color:#fff;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700">Facebook</a>
+            <button type="button" onclick="navigator.clipboard.writeText('<%= shareUrl %>');this.textContent='Tcopia ✓'" style="padding:10px 16px;border-radius:999px;border:1px solid #ccc;background:#fff;font-weight:700;cursor:pointer">Copier lien</button>
+          </div>
 
           <ul class="quick-facts">
             <li>
