@@ -3,13 +3,11 @@
     <div class="footer-brand">
       <a class="brand brand--footer" href="/">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
-            <path d="M16 28V15" stroke="#e8f3ec" stroke-width="2.2" stroke-linecap="round" />
-            <path d="M16 17C11 17 7 13 7 7c5.5 0 9 3.5 9 8.5Z" fill="#8fd3a8" />
-            <path d="M16 15c4.5 0 8-3.5 8-9-5 0-8 3.5-8 8.5Z" fill="#ffffff" />
-            <path d="M9 27h14" stroke="#e0b58a" stroke-width="2.2" stroke-linecap="round" />
-          </svg>
-        </span>
+        <% const _logo=((siteSettings||{}).site||{}).logo||''; %>
+        <% if(/^https?:\/\//.test(_logo)){ %><img src="<%= _logo %>" alt="" style="width:38px;height:38px;object-fit:contain;border-radius:10px">
+        <% } else if(_logo && _logo.length<=4){ %><span style="font-size:30px"><%= _logo %></span>
+        <% } else { %>🌿<% } %>
+      </span>
         <span class="brand-text">
           <strong><%= siteName %></strong>
           <small><%= siteTagline %></small>

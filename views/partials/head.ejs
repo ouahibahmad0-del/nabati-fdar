@@ -26,5 +26,28 @@
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="/css/style.css" />
   <meta name="theme-color" content="#2f6b46" />
+  <% const _site=(siteSettings&&siteSettings.site)||{}; const _col=_site.colors||{};
+     const _codes=(siteSettings&&siteSettings.codes)||{};
+     const _hex=v=>/^#[0-9a-fA-F]{6}$/.test(v||'')?v:null; %>
+  <style>:root{
+    <% if(_hex(_col.primary)){ %>--green-700:<%= _col.primary %>;--green-600:<%= _col.primary %>;<% } %>
+    <% if(_hex(_col.background)){ %>--bg:<%= _col.background %>;<% } %>
+    <% if(_hex(_col.text)){ %>--ink:<%= _col.text %>;<% } %>
+    <% if(_hex(_col.card)){ %>--surface:<%= _col.card %>;<% } %>
+    <% if(_hex(_col.accent)){ %>--accent:<%= _col.accent %>;<% } %>
+    <% if(_hex(_col.border)){ %>--line:<%= _col.border %>;<% } %>
+    <% if(_hex(_col.footer)){ %>--green-900:<%= _col.footer %>;<% } %>
+  }
+  <% if(_hex(_col.button)){ %>.btn-primary,button[type=submit]{background:<%= _col.button %>!important}<% } %>
+  <% if(_hex(_col.link)){ %>a{color:<%= _col.link %>}<% } %>
+  <% if(_hex(_col.header)){ %>.site-header{background:<%= _col.header %>!important}<% } %>
+  </style>
+  <% if(/^G-[A-Z0-9]+$/i.test(_codes.analytics||'')){ %>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=<%= _codes.analytics %>"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','<%= _codes.analytics %>');</script>
+  <% } %>
+  <% if(_codes.adsense){ %><%- _codes.adsense %><% } %>
+  <% if(_codes.head){ %><%- _codes.head %><% } %>
+
 </head>
 <body>

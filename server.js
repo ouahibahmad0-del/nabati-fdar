@@ -205,6 +205,7 @@ app.use((req, res, next) => {
   res.locals.ogLocale = meta.ogLocale;
   res.locals.localeMeta = meta;
   res.locals.siteName = tr('meta.siteName');
+  res.locals.siteSettings = siteSettings;
   res.locals.siteTagline = tr('meta.tagline');
   res.locals.t = tr;
   res.locals.langLinks = links;

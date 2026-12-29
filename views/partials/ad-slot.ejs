@@ -4,13 +4,14 @@
   const nativeSlots = ['home-mid','plant-detail-2','plants-list-2','articles-list','article-bottom'];
   const bannerSlots = ['home-top','plant-detail','plants-list','articles-top','article','scan'];
 %>
-<% if (nativeSlots.includes(adSlotName)) { %>
+<% const adsOn=!siteSettings||!siteSettings.codes||siteSettings.codes.adsterra!==false; %>
+<% if (adsOn && nativeSlots.includes(adSlotName)) { %>
 <aside class="ad-slot<%= adVariant ? ' ad-slot--' + adVariant : '' %>" data-ad-slot="<%= adSlotName %>" aria-label="<%= t('ads.aria') %>">
   <span class="ad-slot-label"><%= t('ads.label') %></span>
   <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/84d8be33383571e37e17e07448c9c6fe"></script>
   <div id="container-84d8be33383571e37e17e07448c9c6fe"></div>
 </aside>
-<% } else if (bannerSlots.includes(adSlotName)) { %>
+<% } else if (adsOn && bannerSlots.includes(adSlotName)) { %>
 <aside class="ad-slot<%= adVariant ? ' ad-slot--' + adVariant : '' %>" data-ad-slot="<%= adSlotName %>" aria-label="<%= t('ads.aria') %>" style="text-align:center">
   <span class="ad-slot-label"><%= t('ads.label') %></span>
   <script>
