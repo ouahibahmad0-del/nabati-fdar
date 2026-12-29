@@ -23,7 +23,17 @@
   <meta property="og:locale" content="<%= ogLocale %>" />
   <meta property="og:url" content="<%= currentUrl %>" />
 
+  <link rel="icon" href="/images/favicon.png" type="image/png" sizes="512x512" />
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/images/icon-192.png" />
+  <meta property="og:image" content="<%= baseUrl %>/images/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="<%= baseUrl %>/images/og.png" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"نباتي فالدار",
+   "alternateName":"Nabati Fdar","url":"<%= baseUrl %>/",
+   "logo":"<%= baseUrl %>/images/favicon.png"}
+  </script>
   <link rel="stylesheet" href="/css/style.css" />
   <meta name="theme-color" content="#2f6b46" />
   <% const _site=(siteSettings&&siteSettings.site)||{}; const _col=_site.colors||{};

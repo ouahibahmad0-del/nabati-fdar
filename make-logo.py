@@ -1,0 +1,21 @@
+from PIL import Image,ImageDraw,ImageFont
+def leaf(d,cx,cy,s):
+ d.rounded_rectangle([cx-s,cy-s,cx+s,cy+s],radius=s//3,fill=(230,241,233))
+ d.line([cx,cy+s*0.7,cx,cy-s*0.1],fill=(47,107,70),width=max(4,s//12))
+ d.pieslice([cx-s*0.75,cy-s*0.75,cx,cy],90,270,fill=(76,175,118))
+ d.pieslice([cx,cy-s*0.85,cx+s*0.7,cy-s*0.05],270,90,fill=(47,107,70))
+ d.line([cx-s*0.5,cy+s*0.72,cx+s*0.5,cy+s*0.72],fill=(196,136,79),width=max(4,s//12))
+img=Image.new('RGB',(512,512),(230,241,233));leaf(ImageDraw.Draw(img),256,256,230)
+img.save('public/images/favicon.png')
+img.resize((192,192)).save('public/images/icon-192.png')
+og=Image.new('RGB',(1200,630),(23,48,29));d=ImageDraw.Draw(og)
+leaf(d,300,315,190)
+try:f1=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Bold.ttf',92)
+except:f1=ImageFont.load_default()
+try:f2=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf',44)
+except:f2=f1
+d.text((560,220),'Nabati Fdar',font=f1,fill=(255,255,255))
+d.text((565,340),'Plants in Darija',font=f2,fill=(190,220,195))
+d.text((565,410),'nabati-fdar.vercel.app',font=f2,fill=(233,161,59))
+og.save('public/images/og.png')
+print('OK')
