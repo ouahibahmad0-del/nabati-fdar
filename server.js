@@ -24,9 +24,31 @@ const i18n = require('./lib/i18n');
 const gemini = require('./lib/gemini');
 
 // البيانات: كل نبتة ومقالة كتزاد هنا كتبان فالموقع أوتوماتيكياً.
-const plants = require('./data/plants.json');
-const categories = require('./data/categories.json');
-const sections = require('./data/sections.json');
+let plants = require('./data/plants.json');
+let categories = require('./data/categories.json');
+let sections = require('./data/sections.json');
+let siteSettings = {};
+// Supabase: ila kan mربوط, nabatat kayjiw mn base de donnees, w ila wa9a3 mochkil kayب9a fichier
+async function loadFromSupabase() {
+  const url = process.env.SUPABASE_URL;
+  const key = process.env.SUPABASE_PUBLISHABLE_KEY;
+  if (!url || !key) return;
+  try {
+    const h = { apikey: key, Authorization: `Bearer ${key}` };
+    const [pr, cr, sr] = await Promise.all([
+      fetch(`${url}/rest/v1/plants?select=data&published=eq.true&order=sort`, { headers: h }),
+      fetch(`${url}/rest/v1/categories?select=*&order=sort`, { headers: h }),
+      fetch(`${url}/rest/v1/settings?select=*`, { headers: h })
+    ]);
+    if (pr.ok) { const rows = await pr.json(); if (rows.length) plants = rows.map(r => r.data); }
+    if (cr.ok) { const rows = await cr.json(); if (rows.length) sections = rows.map(r => ({ id: r.id, emoji: r.emoji, label: r.label.ar || r.id, description: r.label.description || '' })); }
+    if (sr.ok) { const rows = await sr.json(); siteSettings = Object.fromEntries(rows.map(r => [r.key, r.value])); if (siteSettings.tags) categories = siteSettings.tags; }
+    console.log('Supabase OK:', plants.length, 'plants');
+  } catch (e) { console.log('Supabase fallback fichier:', e.message); }
+}
+loadFromSupabase();
+setInterval(loadFromSupabase, 60000);
+
 const articles = require('./data/articles.json');
 
 const { LOCALES, DEFAULT_LOCALE, META, t, resolveLang, langLinks, pages, localizePlant, localizeSection, localizeCategory, localizeArticle, formatDate } = i18n;
