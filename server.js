@@ -601,7 +601,7 @@ app.get('/api/plants', (req, res) => {
 
 // خريطة الموقع: كتعاون محركات البحث يلقاو الصفحات كاملة أوتوماتيكياً
 app.get('/sitemap.xml', (req, res) => {
-  const base = `${req.protocol}://${req.get('host')}`;
+  const base = `${req.get('host').includes('localhost') ? 'http' : 'https'}://${req.get('host')}`;
   const paths = [
     '/',
     '/plants',
@@ -638,7 +638,7 @@ ${paths
 
 // robots.txt: كيسمح للزوار الآليين يتصفحو الموقع وكيدلهم على خريطة الموقع
 app.get('/robots.txt', (req, res) => {
-  const base = `${req.protocol}://${req.get('host')}`;
+  const base = `${req.get('host').includes('localhost') ? 'http' : 'https'}://${req.get('host')}`;
   res.type('text/plain').send(`User-agent: *\nAllow: /\nSitemap: ${base}/sitemap.xml\n`);
 });
 
