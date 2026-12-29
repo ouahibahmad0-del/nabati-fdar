@@ -1,23 +1,20 @@
-<%#
-  مساحة إعلانية قابلة لإعادة الاستعمال.
-  - كتعرض بلاصة واضحة بلا ما تدّعي أن فيها إعلان حقيقي.
-  - باش تحط AdSense: بدل محتوى .ad-slot-box بكود الإعلان ديالك،
-    ولا حط الكود فـ <head> وحدّد data-ad-slot هنا.
-  - variant: banner | inline | box (اختياري، للتحكم فالحجم).
-  - ما تحطش إعلانات على صفحة 404 ولا داخل الفورم.
-%>
 <%
   const adSlotName = typeof slot !== 'undefined' ? slot : 'general';
   const adVariant = typeof variant !== 'undefined' && variant ? variant : '';
+  const nativeSlots = ['home-mid','plant-detail-2','plants-list-2','articles-list','article-bottom'];
 %>
-<aside
-  class="ad-slot<%= adVariant ? ' ad-slot--' + adVariant : '' %>"
-  data-ad-slot="<%= adSlotName %>"
-  aria-label="<%= t('ads.aria') %>"
->
+<% if (nativeSlots.includes(adSlotName)) { %>
+<aside class="ad-slot<%= adVariant ? ' ad-slot--' + adVariant : '' %>" data-ad-slot="<%= adSlotName %>" aria-label="<%= t('ads.aria') %>">
+  <span class="ad-slot-label"><%= t('ads.label') %></span>
+  <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/84d8be33383571e37e17e07448c9c6fe"></script>
+  <div id="container-84d8be33383571e37e17e07448c9c6fe"></div>
+</aside>
+<% } else { %>
+<aside class="ad-slot<%= adVariant ? ' ad-slot--' + adVariant : '' %>" data-ad-slot="<%= adSlotName %>" aria-label="<%= t('ads.aria') %>">
   <div class="ad-slot-box">
     <span class="ad-slot-label"><%= t('ads.label') %></span>
     <p class="ad-slot-text"><%= t('ads.text') %></p>
     <p class="ad-slot-hint"><%= t('ads.hint') %></p>
   </div>
 </aside>
+<% } %>
