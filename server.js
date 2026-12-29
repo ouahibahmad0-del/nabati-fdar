@@ -334,11 +334,26 @@ app.get('/plants/:id', (req, res, next) => {
     .slice(0, 3)
     .map((item) => item.plant);
 
+
+  const articleKeys={
+   'pothos-yellow-leaves':['pothos','بوتس'],
+   'mint-care-home':['mint','نعناع'],
+   'tomato-balcony':['tomato','طماطم'],
+   'aloe-vera-care':['aloe','ألوة'],
+   'lemon-tree-pot':['lemon','ليمون'],
+   'basil-care':['basil','حبق','ريحان']};
+  const relatedArticles=articles.map(a=>{
+   const keys=articleKeys[a.slug]||[];
+   const specific=keys.some(k=>plant.id.includes(k)||plant.name.includes(k));
+   return {article:localizeArticle(a,lang),score:specific?10:1};
+  }).sort((a,b)=>b.score-a.score).slice(0,3).map(x=>x.article);
+
   res.render('plant', {
     pageTitle: `${plant.name} — ${tr('plant.quickCare')}`,
     pageDescription: plant.shortDescription.slice(0, 155),
     plant,
     related,
+    relatedArticles,
   });
 });
 

@@ -249,6 +249,23 @@
       </section>
     </article>
 
+
+    <% if (relatedArticles && relatedArticles.length) { %>
+      <section class="section">
+        <div class="section-head"><div>
+          <p class="eyebrow">📖</p><h2>مقالات غادي تعاونك</h2>
+        </div><a class="link-arrow" href="/articles">كل المقالات ←</a></div>
+        <div class="plant-grid">
+          <% relatedArticles.forEach(function(a){ %>
+            <article class="plant-card"><div class="plant-card-body">
+              <h3><a href="/articles/<%= a.slug %>"><%= a.title %></a></h3>
+              <p class="plant-card-desc"><%= a.excerpt %></p>
+            </div></article>
+          <% }); %>
+        </div>
+      </section>
+    <% } %>
+
     <% if (related.length > 0) { %>
       <section class="section" aria-labelledby="related-heading">
         <div class="section-head">
