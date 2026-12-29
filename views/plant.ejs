@@ -30,7 +30,7 @@
           </p>
           <h1><%= plant.name %></h1>
           <p class="scientific latin" dir="ltr"><%= plant.scientificName %></p>
-          <p class="lead"><%= plant.shortDescription %></p>
+          <div class="lead"><%- plant.shortDescription %></div>
           <% const shareUrl = 'https://nabati-fdar.vercel.app/plants/' + plant.id; %>
           <% const shareText = plant.name + ' - ' + plant.shortDescription; %>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin:14px 0">

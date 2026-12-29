@@ -85,6 +85,8 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 // باش نقدر نقرا بيانات الفورم (urlencoded = الفورم العادي)
 app.use(express.urlencoded({ extended: true, limit: '64kb' }));
+app.use(express.json({ limit: '1mb' }));
+require('./lib/admin')(app, loadFromSupabase);
 
 // ===== أدوات صغيرة كنستعملوها فبزاف من البلاصات =====
 

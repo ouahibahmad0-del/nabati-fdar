@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Admin</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui;background:#f4f7f2;color:#17301d}
+header{background:#1d5c33;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;position:sticky;top:0}
+main{max-width:1100px;margin:auto;padding:16px}.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 14px #0001}
+input,select,textarea{width:100%;padding:12px;border:1px solid #cbd8cc;border-radius:10px;margin:6px 0 12px;font:inherit}
+button{background:#1d5c33;color:#fff;border:0;padding:12px 18px;border-radius:999px;font-weight:700;cursor:pointer}
+.ghost{background:#e7efe7;color:#17301d}.danger{background:#b3261e}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{background:#dfeadd;color:#17301d}.tabs button.on{background:#1d5c33;color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.plant{display:flex;justify-content:space-between;gap:10px;padding:10px;border-bottom:1px solid #eee;align-items:center}
+.plant img{width:52px;height:52px;object-fit:cover;border-radius:10px}.hidden{display:none}
+.msg{padding:12px;border-radius:10px;background:#e7f4e7;margin:10px 0}
+@media(max-width:700px){.grid{grid-template-columns:1fr}main{padding:10px}}
+</style><link href="https://cdn.jsdelivr.net/npm/quill@2/dist/quill.snow.css" rel="stylesheet"></head><body>
+<header><strong>🌿 Admin نباتي فالدار</strong><% if(logged){ %><button class="ghost" onclick="logout()">خروج</button><% } %></header>
+<main>
+<% if(!logged){ %>
+<div class="card" style="max-width:420px;margin:40px auto"><h1>دخول الأدمن</h1>
+<input id="em" type="email" placeholder="Email" dir="ltr"><input id="pw" type="password" placeholder="Mot de passe">
+<button onclick="login()" style="width:100%">دخول</button><button class="ghost" onclick="recover()" style="width:100%;margin-top:8px">نسيت mot de passe</button><div id="msg"></div></div>
+<% } else { %>
+<div class="tabs">
+<button class="on" onclick="tab('plants',this)">🌱 النباتات</button>
+<button onclick="tab('cats',this)">🗂 التصنيفات</button>
+<button onclick="tab('pages',this)">📄 الصفحات</button>
+<button onclick="tab('design',this)">🎨 التصميم</button>
+<button onclick="tab('codes',this)">💰 الكودات</button></div>
+<div id="msg"></div>
+<section id="tab-plants"><div class="card"><h2 id="plantTitle">زيد نبتة</h2>
+<div class="grid">
+<div><label>id بالإنجليزية</label><input id="p_id" dir="ltr"></div>
+<div><label>التصنيف</label><select id="p_section"></select></div>
+<div><label>الاسم</label><input id="p_name"></div>
+<div><label>الاسم العلمي</label><input id="p_sci" dir="ltr"></div>
+<div><label>النوع</label><input id="p_type"></div>
+<div><label>الصورة</label><input id="p_image" dir="ltr" placeholder="lien wla rfe3 l-te7t">
+<input id="p_file" type="file" accept="image/*" onchange="uploadImage(this)">
+<img id="p_preview" style="max-width:160px;border-radius:12px;display:none"></div>
+<div><label>الصعوبة</label><select id="p_diff"><option value="easy">سهلة</option><option value="medium">متوسطة</option><option value="hard">صعيبة</option></select></div>
+<div><label>الضو</label><input id="p_light"></div>
+<div><label>السقي</label><input id="p_water"></div>
+<div><label><input id="p_pub" type="checkbox" checked style="width:auto"> منشورة</label></div>
+</div><label>الوصف</label><div id="p_editor" dir="rtl" style="background:#fff;min-height:160px"></div>
+<div class="row"><button onclick="savePlant()">💾 حفظ</button><button class="ghost" onclick="newPlant()">جديدة</button></div></div>
+<div class="card"><input id="search" placeholder="🔎 قلب..." oninput="drawPlants()"><div id="plantList"></div></div></section>
+<section id="tab-cats" class="hidden"><div class="card"><h2>تصنيف</h2>
+<div class="grid">
+<div><label>id</label><input id="c_id" dir="ltr"></div>
+<div><label>الاسم</label><input id="c_label"></div>
+<div><label>Emoji wla icon</label><input id="c_emoji" value="🌿">
+<input type="file" accept="image/*" onchange="uploadTo(this,'c_emoji')"></div>
+<div><label>الترتيب</label><input id="c_sort" type="number" value="99"></div></div>
+<label>الوصف</label><div id="c_editor" dir="rtl" style="background:#fff;min-height:120px"></div>
+<button onclick="saveCat()">💾 حفظ التصنيف</button></div>
+<div class="card" id="catList"></div></section>
+<section id="tab-pages" class="hidden"><div class="card"><h2>صفحة</h2>
+<label>slug</label><input id="pg_slug" dir="ltr">
+<label>العنوان</label><input id="pg_title">
+<label>المحتوى</label><div id="pg_editor" dir="rtl" style="background:#fff;min-height:200px"></div>
+<button onclick="savePage()">💾 حفظ الصفحة</button>
+<div id="pageList"></div></div></section>
+<section id="tab-design" class="hidden"><div class="card"><h2>🎨 Template</h2>
+<div class="grid">
+<div><label>اسم الموقع</label><input id="s_name"></div>
+<div><label>Logo</label><input id="s_logo">
+<input type="file" accept="image/*" onchange="uploadTo(this,'s_logo')">
+<img id="logo_preview" style="max-height:60px;display:none"></div>
+<div><label>اللون الرئيسي</label><input id="s_primary" type="color" value="#1d5c33"></div>
+<div><label>الخلفية</label><input id="s_bg" type="color" value="#f4f7f2"></div>
+<div><label>الأزرار</label><input id="s_btn" type="color" value="#1d5c33"></div>
+<div><label>النص</label><input id="s_text" type="color" value="#17301d"></div>
+<div><label>Header</label><input id="s_header" type="color" value="#ffffff"></div>
+<div><label>Footer</label><input id="s_footer" type="color" value="#17301d"></div>
+<div><label>Cartes</label><input id="s_card" type="color" value="#ffffff"></div>
+<div><label>Accent</label><input id="s_accent" type="color" value="#e9a13b"></div>
+<div><label>Liens</label><input id="s_link" type="color" value="#1d5c33"></div>
+<div><label>Bordures</label><input id="s_border" type="color" value="#d8e2d8"></div>
+<button onclick="saveDesign()">💾 حفظ التصميم</button></div></section>
+<section id="tab-codes" class="hidden"><div class="card"><h2>💰 الكودات</h2>
+<label>Analytics ID</label><input id="code_ga" dir="ltr">
+<label>AdSense</label><textarea id="code_adsense" rows="4" dir="ltr"></textarea>
+<label><input id="code_adsterra" type="checkbox" style="width:auto"> Adsterra خدامة</label>
+<label>كود head</label><textarea id="code_head" rows="4" dir="ltr"></textarea>
+<button onclick="saveCodes()">💾 حفظ الكودات</button></div></section>
+<% } %>
+</main>
+<script>
+let DB={plants:[],categories:[],settings:{},pages:[]},current=null;
+const $=id=>document.getElementById(id);
+function msg(t){$('msg').innerHTML='<div class="msg">'+t+'</div>'}
+async function api(u,b){const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b||{})});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||r.status);return j}
+async function login(){try{await api('/admin/login',{email:$('em').value,password:$('pw').value});location.reload()}catch(e){msg('❌ '+e.message)}}
+async function logout(){await api('/admin/logout');location.reload()}
+function tab(n,btn){document.querySelectorAll('section').forEach(s=>s.classList.add('hidden'));$('tab-'+n).classList.remove('hidden');document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('on'));btn.classList.add('on')}
+async function load(){const r=await fetch('/admin/api/data');if(!r.ok)return;DB=await r.json();
+$('p_section').innerHTML=DB.categories.map(c=>'<option value="'+c.id+'">'+c.emoji+' '+(c.label.ar||c.id)+'</option>').join('');
+drawPlants();drawCats();drawPages();
+const s=DB.settings.site||{},col=s.colors||{};
+$('s_name').value=s.name||'';$('s_logo').value=s.logo||'';
+if(col.primary)$('s_primary').value=col.primary;if(col.background)$('s_bg').value=col.background;
+if(col.button)$('s_btn').value=col.button;if(col.text)$('s_text').value=col.text;
+['header','footer','card','accent','link','border'].forEach(k=>{if(col[k])$('s_'+k).value=col[k]});
+const c=DB.settings.codes||{};$('code_ga').value=c.analytics||'';
+$('code_adsense').value=c.adsense||'';$('code_adsterra').checked=c.adsterra!==false;$('code_head').value=c.head||''}
+function drawPlants(){const q=($('search').value||'').toLowerCase();
+$('plantList').innerHTML=DB.plants.filter(p=>!q||(p.data.name||'').toLowerCase().includes(q)||p.id.includes(q))
+.map(p=>'<div class="plant"><div class="row">'+(p.data.image?'<img src="'+p.data.image+'">':'🌿')+'<div><strong>'+p.data.name+'</strong><br><small>'+p.id+' · '+p.section+'</small></div></div><div class="row"><button class="ghost" onclick="editPlant(\''+p.id+'\')">✏️</button><button class="danger" onclick="delPlant(\''+p.id+'\')">🗑</button></div></div>').join('')}
+function newPlant(){current=null;['p_id','p_name','p_sci','p_type','p_image','p_light','p_water'].forEach(i=>$(i).value='');$('p_pub').checked=true;$('plantTitle').textContent='زيد نبتة'}
+function editPlant(id){const p=DB.plants.find(x=>x.id===id);current=p;$('plantTitle').textContent='بدل: '+p.data.name;
+$('p_id').value=p.id;$('p_section').value=p.section;$('p_name').value=p.data.name||'';
+$('p_sci').value=p.data.scientificName||'';$('p_type').value=p.data.type||'';
+$('p_image').value=p.data.image||'';$('p_diff').value=p.data.difficulty||'easy';
+$('p_light').value=(p.data.light||{}).level||'';$('p_water').value=(p.data.watering||{}).short||'';
+quill.setContents(quill.clipboard.convert({html:p.data.shortDescription||''}));$('p_pub').checked=p.published;scrollTo({top:0,behavior:'smooth'})}
+async function savePlant(){const d=current?JSON.parse(JSON.stringify(current.data)):{tags:[],aliases:[]};
+Object.assign(d,{name:$('p_name').value,scientificName:$('p_sci').value,type:$('p_type').value,image:$('p_image').value,difficulty:$('p_diff').value,shortDescription:quill.getSemanticHTML()});
+d.light={...(d.light||{}),level:$('p_light').value};d.watering={...(d.watering||{}),short:$('p_water').value};
+try{await api('/admin/api/plant',{id:$('p_id').value.trim(),section:$('p_section').value,data:d,published:$('p_pub').checked,sort:current?current.sort:999});msg('✅ تحفظات');await load()}catch(e){msg('❌ '+e.message)}}
+async function delPlant(id){if(!confirm('تحيد '+id+'؟'))return;await api('/admin/api/plant/delete',{id});msg('🗑 تحيدات');await load()}
+function drawCats(){$('catList').innerHTML=DB.categories.map(c=>'<div class="plant"><span>'+c.emoji+' <strong>'+(c.label.ar||c.id)+'</strong> <small>'+c.id+'</small></span><span class="row"><button class="ghost" onclick="editCat(\''+c.id+'\')">✏️</button><button class="danger" onclick="delCat(\''+c.id+'\')">🗑</button></span></div>').join('')}
+async function saveCat(){try{await api('/admin/api/category',{id:$('c_id').value.trim(),label:$('c_label').value,emoji:$('c_emoji').value,sort:+$('c_sort').value,description:cQuill.getSemanticHTML()});msg('✅ تحفظ');await load()}catch(e){msg('❌ '+e.message)}}
+async function delCat(id){if(!confirm('تحيد '+id+'؟'))return;try{await api('/admin/api/category/delete',{id});await load()}catch(e){msg('❌ '+e.message)}}
+function drawPages(){$('pageList').innerHTML=DB.pages.map(p=>'<div class="plant"><strong>'+((p.title||{}).ar||p.slug)+'</strong><small>/'+p.slug+'</small><button class="ghost" onclick="editPage(\''+p.slug+'\')">✏️</button></div>').join('')}
+async function savePage(){try{await api('/admin/api/page',{slug:$('pg_slug').value.trim(),title:$('pg_title').value,content:pgQuill.getSemanticHTML()});msg('✅ تحفظات');await load()}catch(e){msg('❌ '+e.message)}}
+async function saveDesign(){try{await api('/admin/api/settings',{site:{name:$('s_name').value,logo:$('s_logo').value,colors:{primary:$('s_primary').value,background:$('s_bg').value,button:$('s_btn').value,text:$('s_text').value,header:$('s_header').value,footer:$('s_footer').value,card:$('s_card').value,accent:$('s_accent').value,link:$('s_link').value,border:$('s_border').value}}});msg('✅ تحفظ التصميم')}catch(e){msg('❌ '+e.message)}}
+async function saveCodes(){try{await api('/admin/api/settings',{codes:{analytics:$('code_ga').value.trim(),adsense:$('code_adsense').value,adsterra:$('code_adsterra').checked,head:$('code_head').value}});msg('✅ تحفظو الكودات')}catch(e){msg('❌ '+e.message)}}
+if($('plantList'))load();
+async function recover(){if(!$('em').value)return msg('Kteb email l-ouwel');
+await api('/admin/recover',{email:$('em').value});
+msg('📧 Ila email s7i7, ghadi yوصلك lien bach tbeddel mot de passe')}
+if(location.hash.includes('type=recovery')){
+ const t=new URLSearchParams(location.hash.slice(1)).get('access_token');
+ const np=prompt('Kteb mot de passe jdid:');
+ if(np)api('/admin/reset',{token:t,password:np})
+  .then(()=>{alert('✅ Tbdel! Dkhol daba b jdid');location.hash=''})
+  .catch(e=>alert('❌ '+e.message));
+}
+async function uploadImage(input){
+ if(!input.files[0])return;msg('⏳ Kanrfe3 tsawira...');
+ const fd=new FormData();fd.append('image',input.files[0]);
+ const r=await fetch('/admin/api/upload',{method:'POST',body:fd});
+ const j=await r.json().catch(()=>({}));
+ if(!r.ok)return msg('❌ '+(j.error||r.status));
+ $('p_image').value=j.url;
+ $('p_preview').src=j.url;$('p_preview').style.display='block';
+ msg('✅ Trf3at tsawira, daba werrek حفظ');
+}
+function fmt(c){document.execCommand(c,false,null);$('p_desc').focus()}
+function addLink(){const u=prompt('Lien:');if(u)document.execCommand('createLink',false,u)}
+</script><script src="https://cdn.jsdelivr.net/npm/quill@2/dist/quill.js"></script><script>let quill=null;
+if($('p_editor')){quill=new Quill('#p_editor',{theme:'snow',placeholder:'Kteb l-wasf hna...',
+modules:{toolbar:[[{header:[1,2,3,false]}],[{size:['small',false,'large','huge']}],
+['bold','italic','underline','strike'],[{color:[]},{background:[]}],
+[{list:'ordered'},{list:'bullet'}],[{align:[]}],[{direction:'rtl'}],
+['link','image','blockquote','code-block'],['clean']]}})}
+</script><script>function makeQuill(id){return new Quill(id,{theme:'snow',modules:{toolbar:[
+[{header:[1,2,3,false]}],[{size:['small',false,'large','huge']}],
+['bold','italic','underline','strike'],[{color:[]},{background:[]}],
+[{list:'ordered'},{list:'bullet'}],[{align:[]}],[{direction:'rtl'}],
+['link','image','blockquote','code-block'],['clean']]}})}
+let cQuill=null,pgQuill=null;
+if($('c_editor'))cQuill=makeQuill('#c_editor');
+if($('pg_editor'))pgQuill=makeQuill('#pg_editor');
+async function uploadTo(input,target){
+ if(!input.files[0])return;msg('⏳ Kanrfe3...');
+ const fd=new FormData();fd.append('image',input.files[0]);
+ const r=await fetch('/admin/api/upload',{method:'POST',body:fd});
+ const j=await r.json().catch(()=>({}));
+ if(!r.ok)return msg('❌ '+(j.error||r.status));
+ $(target).value=j.url;msg('✅ Trf3at, werrek حفظ');
+ if(target==='s_logo'){$('logo_preview').src=j.url;$('logo_preview').style.display='block'}
+}
+function editCat(id){const c=DB.categories.find(x=>x.id===id);
+ $('c_id').value=c.id;$('c_label').value=c.label.ar||'';$('c_emoji').value=c.emoji||'';
+ $('c_sort').value=c.sort||99;
+ cQuill.setContents(cQuill.clipboard.convert({html:c.label.description||''}));scrollTo({top:0,behavior:'smooth'})}
+function editPage(slug){const pg=DB.pages.find(x=>x.slug===slug);
+ $('pg_slug').value=pg.slug;$('pg_title').value=(pg.title||{}).ar||'';
+ pgQuill.setContents(pgQuill.clipboard.convert({html:(pg.content||{}).ar||''}));scrollTo({top:0,behavior:'smooth'})}
+</script></body></html>

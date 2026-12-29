@@ -16,7 +16,7 @@
     </h3>
     <p class="scientific latin" dir="ltr"><%= plant.scientificName %></p>
 
-    <p class="plant-card-desc"><%= plant.shortDescription %></p>
+    <p class="plant-card-desc"><%= String(plant.shortDescription||'').replace(/<[^>]*>/g,'') %></p>
 
     <ul class="plant-facts" aria-label="<%= t('plant.quickCare') %>">
       <li>
